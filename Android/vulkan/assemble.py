@@ -47,7 +47,9 @@ def patch_smali():
     iget-object v6, p0, Lcom/nakpaaiyaa/rbo/LauncherActivity;->removeThai:Landroid/widget/Button;
     iget-object v7, p0, Lcom/nakpaaiyaa/rbo/LauncherActivity;->widescreen:Landroid/widget/Button;
     move-object v8, p1
-    invoke-static/range {v0 .. v8}, Lcom/nakpaaiyaa/rbo/LauncherMenus;->install(Landroid/app/Activity;Landroid/widget/LinearLayout;Landroid/widget/Button;Landroid/widget/Button;Landroid/widget/Button;Landroid/widget/Button;Landroid/widget/Button;Landroid/widget/Button;Landroid/view/View;)Lcom/nakpaaiyaa/rbo/LauncherMenus;
+    new-instance v9, Lcom/nakpaaiyaa/rbo/GameFolderRefresh;
+    invoke-direct {v9, p0}, Lcom/nakpaaiyaa/rbo/GameFolderRefresh;-><init>(Lcom/nakpaaiyaa/rbo/LauncherActivity;)V
+    invoke-static/range {v0 .. v9}, Lcom/nakpaaiyaa/rbo/LauncherMenus;->install(Landroid/app/Activity;Landroid/widget/LinearLayout;Landroid/widget/Button;Landroid/widget/Button;Landroid/widget/Button;Landroid/widget/Button;Landroid/widget/Button;Landroid/widget/Button;Landroid/view/View;Ljava/lang/Runnable;)Lcom/nakpaaiyaa/rbo/LauncherMenus;
     move-result-object v0
     iput-object v0, p0, Lcom/nakpaaiyaa/rbo/LauncherActivity;->menus:Lcom/nakpaaiyaa/rbo/LauncherMenus;""")
     anchor = "    invoke-super {p0, p1, p2, p3}, Landroid/app/Activity;->onActivityResult(IILandroid/content/Intent;)V"
@@ -73,6 +75,55 @@ def patch_smali():
         original_label = old.encode("unicode_escape").decode("ascii").replace(r"\x", r"\u00")
         anchor = f'const-string v8, "{original_label}"'
         code = replace_once(code, anchor, f'const-string v8, "{label}"')
+    code = replace_once(code, '"\\u0e15\\u0e49\\u0e2d\\u0e07\\u0e43\\u0e0a\\u0e49\\u0e0a\\u0e38\\u0e14\\u0e40\\u0e01\\u0e21\\u0e0d\\u0e35\\u0e48\\u0e1b\\u0e38\\u0e48\\u0e19\\u0e1e\\u0e23\\u0e49\\u0e2d\\u0e21 Extra Scenario 1\\u20133 \\u0e17\\u0e35\\u0e48\\u0e40\\u0e02\\u0e49\\u0e32\\u0e01\\u0e31\\u0e19\\u0e44\\u0e14\\u0e49 \\u0e41\\u0e2d\\u0e1b\\u0e08\\u0e30\\u0e41\\u0e01\\u0e49\\u0e40\\u0e09\\u0e1e\\u0e32\\u0e30\\u0e2a\\u0e33\\u0e40\\u0e19\\u0e32\\u0e40\\u0e01\\u0e21\\u0e17\\u0e35\\u0e48\\u0e19\\u0e33\\u0e40\\u0e02\\u0e49\\u0e32 \\u0e44\\u0e1f\\u0e25\\u0e4c\\u0e19\\u0e35\\u0e49\\u0e08\\u0e30\\u0e40\\u0e01\\u0e47\\u0e1a Widescreen \\u0e44\\u0e27\\u0e49\\u0e40\\u0e21\\u0e37\\u0e48\\u0e2d RBO_Ex3.exe \\u0e21\\u0e35\\u0e41\\u0e1e\\u0e15\\u0e0a\\u0e4c\\u0e08\\u0e2d\\u0e01\\u0e27\\u0e49\\u0e32\\u0e07\\u0e2d\\u0e22\\u0e39\\u0e48\\u0e41\\u0e25\\u0e49\\u0e27"', '"Requires a compatible Japanese game with Extra Scenarios 1\\u20133. This patches files in the selected game folder. An existing widescreen patch is preserved."')
+    folder_root = "Lcom/nakpaaiyaa/rbo/GameFiles;->root(Ljava/io/File;)Ljava/io/File;"
+    selected_root = "Lcom/nakpaaiyaa/rbo/GameFolder;->root(Ljava/io/File;)Ljava/io/File;"
+    code = code.replace(folder_root, selected_root)
+    code = code.replace('"Import game folder"', '"Select Game Folder"')
+    code = code.replace('"Import another copy"', '"Change Game Folder"')
+    code = replace_once(code, ".method private refresh()V", ".method refresh()V")
+    code = code.replace("invoke-direct {p0}, Lcom/nakpaaiyaa/rbo/LauncherActivity;->refresh()V",
+                        "invoke-virtual {p0}, Lcom/nakpaaiyaa/rbo/LauncherActivity;->refresh()V")
+    anchor = "    .line 217\n    :goto_1"
+    code = replace_once(code, anchor, """    :goto_1
+    iget-object v7, p0, Lcom/nakpaaiyaa/rbo/LauncherActivity;->menus:Lcom/nakpaaiyaa/rbo/LauncherMenus;
+    invoke-virtual {v7, v4}, Lcom/nakpaaiyaa/rbo/LauncherMenus;->refreshGameFolder(Z)Z
+    move-result v4
+    .line 217""")
+    code += """
+
+.method public onRequestPermissionsResult(I[Ljava/lang/String;[I)V
+    .locals 1
+    invoke-super {p0, p1, p2, p3}, Landroid/app/Activity;->onRequestPermissionsResult(I[Ljava/lang/String;[I)V
+    const/16 v0, 0x13d1
+    if-ne p1, v0, :done
+    array-length v0, p3
+    if-eqz v0, :done
+    const/4 v0, 0x0
+    aget v0, p3, v0
+    if-nez v0, :done
+    invoke-static {p0}, Lcom/nakpaaiyaa/rbo/GameFolder;->pick(Landroid/app/Activity;)V
+    :done
+    return-void
+.end method
+"""
+    (smali / "GameFolderRefresh.smali").write_text(""".class final Lcom/nakpaaiyaa/rbo/GameFolderRefresh;
+.super Ljava/lang/Object;
+.implements Ljava/lang/Runnable;
+.field private final activity:Lcom/nakpaaiyaa/rbo/LauncherActivity;
+.method constructor <init>(Lcom/nakpaaiyaa/rbo/LauncherActivity;)V
+    .locals 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lcom/nakpaaiyaa/rbo/GameFolderRefresh;->activity:Lcom/nakpaaiyaa/rbo/LauncherActivity;
+    return-void
+.end method
+.method public run()V
+    .locals 1
+    iget-object v0, p0, Lcom/nakpaaiyaa/rbo/GameFolderRefresh;->activity:Lcom/nakpaaiyaa/rbo/LauncherActivity;
+    invoke-virtual {v0}, Lcom/nakpaaiyaa/rbo/LauncherActivity;->refresh()V
+    return-void
+.end method
+""")
     launcher.write_text(code)
     game = smali / "GameActivity.smali"
     anchor = ".method private startGame()V\n    .locals 5"
@@ -174,11 +225,18 @@ def patch_smali():
     game_code = replace_once(game_code, entry, entry + gate)
     game_code = game_code.replace("Lcom/nakpaaiyaa/rbo/NativeCore;->setKey(IZ)V", "Lcom/nakpaaiyaa/rbo/LanGame;->key(IZ)V")
     game_code = game_code.replace("Lcom/nakpaaiyaa/rbo/NativeCore;->start(Ljava/lang/String;Ljava/lang/String;Z)I", "Lcom/nakpaaiyaa/rbo/LanGame;->start(Ljava/lang/String;Ljava/lang/String;Z)I")
+    anchor = "    iget-object v1, p0, Lcom/nakpaaiyaa/rbo/GameActivity;->controls:Lcom/nakpaaiyaa/rbo/GameControls;\n\n    invoke-static {v0, v1}, Lcom/nakpaaiyaa/rbo/GameFiles;->configurePlayerOne"
+    game_code = replace_once(game_code, anchor, """    invoke-static {}, Lcom/nakpaaiyaa/rbo/LanGame;->active()Z
+    move-result v1
+    if-nez v1, :cond_0
+    invoke-static {v0}, Lcom/nakpaaiyaa/rbo/SoloControls;->clearExtraPlayers(Ljava/io/File;)V
+
+""" + anchor)
     pause = "    invoke-super {p0}, Landroid/app/Activity;->onPause()V"
     game_code = replace_once(game_code, pause, "    invoke-static {p0}, Lcom/nakpaaiyaa/rbo/LanGame;->background(Landroid/app/Activity;)V\n\n" + pause)
     destroy = "    invoke-super {p0}, Landroid/app/Activity;->onDestroy()V"
     game_code = replace_once(game_code, destroy, "    invoke-static {}, Lcom/nakpaaiyaa/rbo/LanGame;->destroy()V\n\n" + destroy)
-    game.write_text(game_code)
+    game.write_text(game_code.replace(folder_root, selected_root))
     monitor=smali / "GameActivity$1.smali"
     monitor_code=monitor.read_text()
     # Keep a LAN disconnect dialog visible until acknowledged.
@@ -230,11 +288,10 @@ def patch_smali():
 
 
 def patch_manifest(data):
-    for old, new in (("com.nakpaaiyaa.rbo.perftst", "com.nakpaaiyaa.rbo.cmp0600"),
-                     ("0.5.2", "0.7.0")):
-        old, new = old.encode("utf-16le"), new.encode("utf-16le")
-        assert len(old) == len(new)
-        data = replace_once(data, old, new)
+    old = "com.nakpaaiyaa.rbo.perftst".encode("utf-16le")
+    new = "com.nakpaaiyaa.rbo.cmp0600".encode("utf-16le")
+    assert len(old) == len(new)
+    data = replace_once(data, old, new)
     manifest = bytearray(data)
     resource_ids = ()
     offset, updated = 8, 0
@@ -250,12 +307,12 @@ def patch_manifest(data):
                 name, = unpack_from("<I", manifest, attr + 4)
                 if name < len(resource_ids) and resource_ids[name] == 0x0101021B:
                     assert unpack_from("<I", manifest, attr + 16) == (17,)
-                    pack_into("<I", manifest, attr + 16, 36)
+                    pack_into("<I", manifest, attr + 16, 38)
                     updated += 1
         offset += size
     assert offset == len(manifest) and updated == 1
     import runpy
-    return runpy.run_path(str(root / "lan_manifest.py"))["add_internet"](manifest)
+    return runpy.run_path(str(root / "lan_manifest.py"))["add_permissions"](manifest, "1.0.1")
 
 
 def extract_libraries():

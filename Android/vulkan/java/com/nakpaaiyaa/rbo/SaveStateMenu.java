@@ -2,7 +2,6 @@ package com.nakpaaiyaa.rbo;
 
 import android.app.Activity;
 import android.app.AlertDialog;
-import android.content.Context;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.graphics.Rect;
@@ -25,11 +24,13 @@ import android.widget.Toast;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
+import java.io.RandomAccessFile;
+import java.util.zip.CRC32;
 import java.text.DateFormat;
 import java.util.Date;
 
 final class SaveStateMenu {
-    private static final int SLOT_COUNT = 10;
+    static final int SLOT_COUNT = 10;
     private static final int SAVE = 1;
     private static final int LOAD = 2;
 
@@ -57,10 +58,14 @@ final class SaveStateMenu {
 
     private void show() {
         if (dialog != null || pendingOperation != 0) return;
+        File directory = new File(GameFolder.root(game.getFilesDir()), "SaveStates");
+        if (!directory.isDirectory() || !directory.canWrite()) {
+            showMessage("Check that the game folder is writable.");
+            return;
+        }
         MoveListDisplay.GameHost host = (MoveListDisplay.GameHost) game;
         if (!host.setMoveListOpen(true)) return;
 
-        File directory = game.getDir("save_states", Context.MODE_PRIVATE);
         File[] slots = new File[SLOT_COUNT];
         String[] labels = new String[SLOT_COUNT];
         boolean[] canLoad = new boolean[SLOT_COUNT];
@@ -224,7 +229,24 @@ final class SaveStateMenu {
     }
 
     private static File previewFile(File state) {
-        // Bind the preview to the saved revision so an interrupted overwrite cannot show an old frame.
+        return portablePreviewFile(state, state.getParentFile());
+    }
+
+    static File portablePreviewFile(File state, File directory) {
+        // File timestamps can change in a folder copy. The state header travels with the save.
+        CRC32 header = new CRC32();
+        try (RandomAccessFile input = new RandomAccessFile(state, "r")) {
+            byte[] bytes = new byte[64];
+            input.readFully(bytes);
+            header.update(bytes);
+        } catch (IOException ignored) {
+            // Empty slots do not have a header.
+        }
+        return new File(directory, state.getName() + ".p" + Long.toHexString(header.getValue())
+                + "." + state.length() + ".png");
+    }
+
+    static File legacyPreviewFile(File state) {
         return new File(state.getParentFile(), state.getName() + "." + state.lastModified()
                 + "." + state.length() + ".png");
     }

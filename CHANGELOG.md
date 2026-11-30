@@ -1,3 +1,31 @@
+# RBO Android 1.0.1
+
+## ภาษาไทย
+
+### เปลี่ยนแปลงจาก 0.7.0
+
+- **เล่นจากโฟลเดอร์เกมโดยตรง** กด **Select Game Folder** แล้วเลือกโฟลเดอร์ที่มี `RBO_Ex3.exe` และ `DATA` แอปจำโฟลเดอร์ไว้และเปิดเกมจากที่เดิมโดยไม่คัดลอกไฟล์เกม เปลี่ยนได้ที่ **Options → Change Game Folder**
+- **เก็บเซฟไว้กับเกม** เซฟปกติอยู่ใน `DATA/SaveData/` ส่วน Save State ทั้ง 10 ช่องและภาพย่ออยู่ใน `SaveStates/` ข้าง ๆ `DATA` สามารถย้ายโฟลเดอร์เกมพร้อมเซฟไปเครื่องอื่นได้
+- **แก้การตั้งค่าปุ่มตอนเล่นคนเดียว** ปุ่ม **Play** จะล้างการผูกปุ่มของผู้เล่น 2 และ 3 ที่ค้างอยู่ในไฟล์ตั้งค่าปุ่ม และสำรองไฟล์เดิมไว้ โหมด LAN ใช้การตั้งค่าของห้องตามเดิม
+- **ชื่อแอป** แสดงเป็น **RBO Android**
+
+ต้องใช้โฟลเดอร์ที่เขียนไฟล์ได้ บน Android 11 ขึ้นไปให้เปิด **All files access** เมื่อแอปขอสิทธิ์ เมนูแพตช์ภาษาไทยและ Widescreen จะทำงานกับโฟลเดอร์ที่เลือก
+
+**การติดตั้ง** APK นี้ติดตั้งทับบิลด์ 1.0 ที่ใช้ลายเซ็นเดียวกันได้ ส่วน **0.7.0 จาก GitHub ใช้ลายเซ็นต่างกัน** ควรเก็บแอปเดิมไว้หากยังมีเซฟในพื้นที่ส่วนตัวของแอป
+
+## English
+
+### Changes since 0.7.0
+
+- **Play directly from the game folder.** Choose **Select Game Folder** and pick the folder containing `RBO_Ex3.exe` and `DATA`. The app remembers the folder and reads game files in place. Switch folders under **Options → Change Game Folder**.
+- **Keep saves with the game.** Regular saves live in `DATA/SaveData/`. All ten Save State slots and their thumbnails live in `SaveStates/` beside `DATA`. Copy the whole game folder to move the game and its saves to another device.
+- **Solo controller fix.** Launching with **Play** clears leftover Player 2 and Player 3 bindings and backs up the original control files. LAN sessions continue to use their own controller configuration.
+- **App name.** The launcher displays **RBO Android**.
+
+Choose a writable local folder. On Android 11 or later, grant **All files access** when prompted. Thai language and widescreen patches apply to the selected game folder.
+
+**Installation.** This APK can update a 1.0 build signed with the same key. The **0.7.0 GitHub release uses a different signing certificate**. Keep that app installed if you still have saves in its private storage.
+
 # RBO Android 0.7.0 — LAN Experimental
 
 **Experimental · รุ่นทดลอง**

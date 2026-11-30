@@ -1062,5 +1062,81 @@
   [
     "LAN multiplayer",
     "เล่นร่วมกันผ่าน LAN"
+  ],
+  [
+    "Select Game Folder",
+    "เลือกโฟลเดอร์เกม"
+  ],
+  [
+    "Change Game Folder",
+    "เปลี่ยนโฟลเดอร์เกม"
+  ],
+  [
+    "Storage access",
+    "สิทธิ์เข้าถึงพื้นที่เก็บข้อมูล"
+  ],
+  [
+    "Allow all files access so RBO can open the selected game directly and write saves beside it.",
+    "เปิดสิทธิ์เข้าถึงไฟล์ทั้งหมดเพื่อให้ RBO เปิดเกมจากโฟลเดอร์ที่เลือกและบันทึกเซฟไว้ด้วยกัน"
+  ],
+  [
+    "Open Settings",
+    "เปิดการตั้งค่า"
+  ],
+  [
+    "The game and save folders must be in the selected folder.",
+    "เกมและโฟลเดอร์เซฟต้องอยู่ภายในโฟลเดอร์ที่เลือก"
+  ],
+  [
+    "Select a folder on internal storage or an SD card.",
+    "เลือกโฟลเดอร์ในพื้นที่เก็บข้อมูลของเครื่องหรือ SD Card"
+  ],
+  [
+    "Select a game subfolder on internal storage or an SD card.",
+    "เลือกโฟลเดอร์ย่อยที่มีเกมในเครื่องหรือ SD Card"
+  ],
+  [
+    "The selected storage volume is unavailable.",
+    "ไม่สามารถเข้าถึงพื้นที่เก็บข้อมูลที่เลือกได้"
+  ],
+  [
+    "Could not select game folder",
+    "เลือกโฟลเดอร์เกมไม่สำเร็จ"
+  ],
+  [
+    "Check that the game folder is writable.",
+    "ตรวจสอบว่าแอปเขียนไฟล์ในโฟลเดอร์เกมได้"
+  ],
+  [
+    "Copied missing saves. Existing saves were kept.",
+    "คัดลอกเซฟที่ยังไม่มีแล้ว และเก็บเซฟที่มีอยู่ไว้"
+  ],
+  [
+    "Some saves could not be copied. The original saves were kept.",
+    "คัดลอกเซฟบางไฟล์ไม่สำเร็จ เซฟเดิมยังอยู่"
+  ],
+  [
+    "Copy saves from the previous version?",
+    "คัดลอกเซฟจากแอปเวอร์ชันก่อนหรือไม่?"
+  ],
+  [
+    "Existing saves in this folder will be kept. Only empty slots and missing files will be copied.",
+    "แอปจะเก็บเซฟที่มีอยู่ในโฟลเดอร์นี้ และคัดลอกเฉพาะช่องว่างกับไฟล์ที่ยังไม่มี"
+  ],
+  [
+    "Copy missing saves",
+    "คัดลอกเซฟที่ยังไม่มี"
+  ],
+  [
+    "Skip",
+    "ข้าม"
+  ],
+  [
+    "Preparing the selected game folder…",
+    "กำลังเตรียมโฟลเดอร์เกมที่เลือก…"
+  ],
+  [
+    "Requires a compatible Japanese game with Extra Scenarios 1–3. This patches files in the selected game folder. An existing widescreen patch is preserved.",
+    "ต้องใช้ชุดเกมญี่ปุ่นพร้อม Extra Scenarios 1–3 ที่เข้ากันได้ แอปจะลงแพตช์ในโฟลเดอร์เกมที่เลือก และเก็บแพตช์ Widescreen ที่มีอยู่ไว้"
   ]
 ]

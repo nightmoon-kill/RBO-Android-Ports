@@ -82,11 +82,7 @@ public final class LanGame {
     private static void status(String message){ui.post(()->{if(waiting!=null&&waiting.isShowing())waiting.setMessage(message);});}
     private static void prepare(Activity activity){
         try{
-            File imported=new File(activity.getFilesDir(),"game");
-            // Resolve the actual imported root through the existing package-private helper.
-            Class<?> files=Class.forName("com.nakpaaiyaa.rbo.GameFiles");
-            java.lang.reflect.Method root=files.getDeclaredMethod("root",File.class);root.setAccessible(true);
-            imported=(File)root.invoke(null,activity.getFilesDir());
+            File imported=GameFolder.root(activity.getFilesDir());
             if(cancelled)return;
             session=LanFiles.session(imported,activity.getCacheDir());
             String code=activity.getIntent().getStringExtra("lan_code");

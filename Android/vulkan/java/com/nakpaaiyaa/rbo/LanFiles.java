@@ -21,7 +21,7 @@ final class LanFiles {
         cleanup(cache);
         File session=Files.createTempDirectory(cache.toPath(),"lan-").toFile();
         File data=child(imported,"DATA");
-        for(File f:sorted(imported)) if(!f.equals(data)) link(session,f);
+        for(File f:sorted(imported)) if(!f.equals(data) && !f.getName().equalsIgnoreCase("SaveStates")) link(session,f);
         File target=new File(session,data.getName());
         if(!target.mkdir()) throw new IOException("Cannot create LAN DATA directory");
         for(File f:sorted(data)) if(!f.getName().equalsIgnoreCase("SaveData")) link(target,f);

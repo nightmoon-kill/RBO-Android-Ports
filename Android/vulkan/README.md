@@ -1,8 +1,16 @@
-# RBO Android 0.7.0 — LAN Experimental
+# RBO Android 1.0.1 — Direct Game Folder
 
 This is an experimental release. See [LAN.md](LAN.md) for setup and limitations.
 LAN follows the renderer selection and enables performance acceleration. Cheats
 and Save States are disabled in LAN; its saves are temporary copies of the host's data.
+
+Use **Select Game Folder** to choose a writable local folder containing
+`RBO_Ex3.exe` and `DATA`, or **Options → Change Game Folder** to switch.
+Android 11 and later requires **All files access** for the native engine to open
+the selected path directly. Normal progress lives in `DATA/SaveData/` and
+the ten save-state slots and thumbnails live in `SaveStates/`.
+The upgrade copies missing legacy saves only when requested.
+Thai and widescreen patch actions apply to the selected folder.
 
 See the [release changelog](../../CHANGELOG.md) for the complete feature description.
 The companion provides Move List / Monsters / Status for the active single
@@ -47,7 +55,7 @@ export APK_KEYSTORE_PASSWORD
 bash Android/vulkan/build.sh
 ```
 
-The output is `Android/vulkan/build/RBO-Android-0.7.0-LAN-Experimental-ARM64.apk`.
+The output is `Android/vulkan/build/RBO-Android-1.0.1-ARM64.apk`.
 Supply your own signing material and compatible Turnip driver ZIPs.
 
 The bundled AdrenoTools source is from revision
