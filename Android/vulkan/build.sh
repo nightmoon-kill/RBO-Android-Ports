@@ -13,7 +13,7 @@ shaders="$ndk/shader-tools/linux-x86_64/glslc"
 engine="$project/../../RBOFFios_project"
 native="$project/../native"
 base="$project/../../downloads/RBO-Android-0.5.2-ARM64.apk"
-output="$project/build/RBO-Android-1.0.1-ARM64.apk"
+output="$project/build/RBO-Android-2.0.1-ARM64.apk"
 mkdir -p build/classes build/settings-dex
 python3 assemble.py extract
 
@@ -34,6 +34,7 @@ for stage in vert frag; do
     "$shaders" -O --target-env=vulkan1.0 "$native/shaders/d3d.$stage" -o "$project/build/d3d.$stage.spv"
 done
 python3 "$native/shaders/embed_spirv.py" "$project/build"
+python3 recomp/build_full.py --compiler "$cc" --output build/full-arm64 --jobs "${AOT_BUILD_JOBS:-4}"
 common=(-std=gnu11 -O3 -fPIC -fvisibility=hidden -ffp-contract=off -fno-strict-aliasing -I"$engine" -I"$project/build" -I"$project/native" -I"$vendor/include")
 "$cc" "${common[@]}" -DRBO_GPU=1 \
     -Dd3d_register=vulkan_d3d_register -Dd3d_get_object=vulkan_d3d_get_object \
@@ -45,7 +46,7 @@ common=(-std=gnu11 -O3 -fPIC -fvisibility=hidden -ffp-contract=off -fno-strict-a
     -I"$engine" -Inative -c "$engine/dshow.c" -o build/movie_dshow.o
 "$cc" "${common[@]}" -Wall -Wextra -Werror -shared -Wl,-z,max-page-size=16384 \
     -Wl,-soname,librbo_vulkan.so -Wl,--no-undefined -o build/librbo_vulkan.so \
-    -DRBO_VULKAN_DRIVERS=1 native/renderer_bridge.c native/lan_game.c native/save_state.c native/companion_data.c native/companion_decode.c native/point_cheats.c native/movie_audio.c native/asset_cache.c native/asset_io.c native/draw_batch.c native/skill_quad.c native/skill_runtime.c build/movie_dshow.o native/vulkan_driver.c "$native/vulkan_raster.c" build/d3d.o \
+    -DRBO_VULKAN_DRIVERS=1 native/renderer_bridge.c native/lan_game.c native/save_state.c native/companion_data.c native/companion_decode.c native/point_cheats.c native/movie_audio.c native/asset_cache.c native/asset_io.c native/draw_batch.c native/skill_quad.c native/skill_runtime.c native/aot_runtime.c native/full_runtime.c native/full_overlay.c build/full-arm64/*.o build/movie_dshow.o native/vulkan_driver.c "$native/vulkan_raster.c" build/d3d.o \
     -L"$project/build/original-libs" -Wl,--no-as-needed -l:librbo_android.so -l:librbo_core044.so \
     -ldl -lm
 

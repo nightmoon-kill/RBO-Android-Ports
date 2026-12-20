@@ -45,3 +45,64 @@ Build tests/test_lan_input.c with the native and RBOFFios_project include paths,
 plus the host JDK's include and platform include directories. It tests the actual
 native keyboard hook with a mock JVM transport, including solo bypass and disconnect.
 These host checks do not measure Android audio or frame rate.
+
+## Hybrid AOT checks
+
+Install Capstone 5.x for regeneration checks, then run from Android/vulkan:
+
+```sh
+python tests/test_aot_generator.py /path/to/RBO_Ex3.exe
+cc -O3 -ffp-contract=off -fno-strict-aliasing -I native -I build -I ../../RBOFFios_project tests/test_aot.c native/aot_runtime.c native/skill_runtime.c native/skill_quad.c -lm -o build/test_aot
+build/test_aot /path/to/RBO_Ex3.exe
+```
+
+The generator test compares the checked-in output with a fresh translation,
+rejects unsupported instructions/control flow, and emits synthetic instruction
+fixtures into build/. The C test includes the production interpreter translation
+unit and executes its actual fast/slow instruction dispatch. It compares all CPU
+bytes (including flags, x87 state and instruction count) and the data/stack arena
+over 30,000 real-function cases, 6,000 synthetic cases and 300,000 ALU cases.
+Every instruction boundary of the small fixtures is checked as a budget yield.
+Runtime checks cover the installed HLE chain together with skill_runtime, OFF,
+old prologue and saved thunk resume, instruction-counter wrap, code signature
+mismatch, bounds/code-write fallback and reserved-slot collisions.
+
+The benchmark includes cpu_run, the installed jump, dispatch and signature
+checks. It measures selected functions on the host, not whole-game frame rate.
+See [AOT.md](../AOT.md) for scope and Android testing instructions.
+
+## Full AOT checks
+
+See [FULL_AOT.md](../FULL_AOT.md) for generation, complete-image host checks and
+device activation. The first full build compiles 133 native page workers and can
+take several minutes. Generate before starting compilers; use `--no-generate`
+when checking another architecture in parallel. Cached objects avoid rebuilding
+unchanged pages.
+
+`test_full_aot.c` compares each generated instruction site with the actual
+interpreter using controlled memory and CPU inputs. It reports verified states
+and skipped invalid fixtures separately. Runtime checks cover whole functions,
+HLE entry patches, nested guest callbacks, old prologue states, serialized CPU0
+layout, strict code-change guards, Widescreen immediates, and OFF forwarding.
+On x86-64 hosts it verifies FPREM1 results/quotient flags and SHLD carry against
+hardware instructions. Deliberate code-corruption tests produce expected
+`[Full AOT STOP]` messages; a successful test still exits zero.
+
+The instruction-site differential pass marks every code page dirty to exercise
+the 2.0.1 inline literal guards. Straight-run checks verify each budget/stop
+boundary in a real hot allocator sequence, plus a changed middle instruction.
+`bench_full_aot.c` links like `test_full_aot.c` and accepts the original EXE.
+It reports three runs of 200,000 calls per case for the real draw-record allocator
+and a vertex loop, on clean and deliberately changed code pages. The changed
+byte is outside the executed function. Host microbenchmarks do not predict FPS.
+
+For the Thai patch regression, see the overlay generation/link instructions in
+[FULL_AOT.md](../FULL_AOT.md). `test_full_overlay.c` reuses the differential
+fixtures and checks the two patched entry jumps, added instruction boundaries,
+exact signature rejection, and all 128 overlay sites over 16,384 valid states.
+Both the unmodified and locally Thai-patched EXEs are test inputs only.
+
+`SoloControlsTest.java` runs with `SoloControls.java` and `LanFiles.java` in a host
+JVM. It verifies preserved P1 settings, cleared P2/P3 bindings and preservation of
+the original backup over repeated starts. The signed APK checks also require the
+1.0.1 folder-selection, migration, storage-permission and launcher-refresh code.

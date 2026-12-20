@@ -1,16 +1,26 @@
-# RBO Android 1.0.1 — Direct Game Folder
+# RBO Android 2.0.1 — Full AOT Experimental
 
-This is an experimental release. See [LAN.md](LAN.md) for setup and limitations.
+The 2.0.1 performance test removes out-of-line instruction-signature checks from
+generated workers and keeps page transitions inside bounded native slices.
+It retains exact code guards, Thai patch support and interpreter-free Full mode.
+The original Off/Hybrid choices and the 1.0.1 feature base remain available.
+
+Version 2.0 combines the 1.0.1 feature base with **Options → Recompiler → Full AOT** across the recovered
+EX3 program image. Off and the original three-function Hybrid mode remain
+selectable. Recompiler modes are disabled during LAN. See [FULL_AOT.md](FULL_AOT.md)
+for coverage, strict stop behavior, state compatibility and testing; [AOT.md](AOT.md)
+describes the initial narrow prototype.
+
+See [LAN.md](LAN.md) for experimental LAN setup and limitations.
+
+Version 2.0 includes the 1.0.1 direct-folder features: use **Select Game Folder**, or **Options → Change Game Folder**, to select a writable folder containing `RBO_Ex3.exe` and `DATA`. Game files stay in place. Normal saves live in `DATA/SaveData/`, with Save States and thumbnails in `SaveStates/` beside DATA. Android 11+ requires All files access. Legacy private saves can optionally be copied into missing files and empty slots.
+
+Solo mode clears P2/P3 bindings while preserving P1 and a backup of the original
+configuration. LAN retains its room controls and temporary save copies.
+The Full backend includes a strict native overlay for the supported Thai 1.2
+text-rendering patch, fixing the reported stop at `0041145d`.
 LAN follows the renderer selection and enables performance acceleration. Cheats
 and Save States are disabled in LAN; its saves are temporary copies of the host's data.
-
-Use **Select Game Folder** to choose a writable local folder containing
-`RBO_Ex3.exe` and `DATA`, or **Options → Change Game Folder** to switch.
-Android 11 and later requires **All files access** for the native engine to open
-the selected path directly. Normal progress lives in `DATA/SaveData/` and
-the ten save-state slots and thumbnails live in `SaveStates/`.
-The upgrade copies missing legacy saves only when requested.
-Thai and widescreen patch actions apply to the selected folder.
 
 See the [release changelog](../../CHANGELOG.md) for the complete feature description.
 The companion provides Move List / Monsters / Status for the active single
@@ -55,7 +65,7 @@ export APK_KEYSTORE_PASSWORD
 bash Android/vulkan/build.sh
 ```
 
-The output is `Android/vulkan/build/RBO-Android-1.0.1-ARM64.apk`.
+The output is `Android/vulkan/build/RBO-Android-2.0.1-ARM64.apk`.
 Supply your own signing material and compatible Turnip driver ZIPs.
 
 The bundled AdrenoTools source is from revision

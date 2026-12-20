@@ -19,9 +19,11 @@ public final class RendererSettings {
     private static final String DRIVER = "driver_id";
     private static final String SYSTEM = "System driver";
     private static final String PERFORMANCE = "performance_mode";
+    private static final String AOT = "hybrid_aot_experimental";
+    private static final String RECOMPILER = "recompiler_mode_experimental";
 
     private final Activity activity;
-    private final Button renderer, install, driver, performance;
+    private final Button renderer, install, driver, performance, aot;
     private boolean importing;
 
     RendererSettings(Activity activity, LinearLayout parent) {
@@ -41,11 +43,20 @@ public final class RendererSettings {
         performance.setAllCaps(false);
         performance.setOnClickListener(view -> choosePerformance());
         parent.addView(performance);
+        aot = new Button(activity);
+        aot.setAllCaps(false);
+        aot.setOnClickListener(view -> chooseAot());
+        parent.addView(aot);
         refresh();
     }
 
     private static SharedPreferences preferences(Context context) {
         return context.getSharedPreferences("rendering", Context.MODE_PRIVATE);
+    }
+
+    private static int recompilerMode(SharedPreferences settings) {
+        return Math.max(0, Math.min(2, settings.getInt(RECOMPILER,
+                settings.getBoolean(AOT, false) ? 1 : 0)));
     }
 
     public static void putSelection(Context context, Intent launch) {
@@ -55,12 +66,16 @@ public final class RendererSettings {
         launch.putExtra(VULKAN, settings.getBoolean(VULKAN, false));
         launch.putExtra(DRIVER, settings.getString(DRIVER, ""));
         launch.putExtra(PERFORMANCE, settings.getBoolean(PERFORMANCE, true));
+        launch.putExtra(AOT, settings.getBoolean(AOT, false));
+        launch.putExtra(RECOMPILER, recompilerMode(settings));
     }
 
     public static void configureForGame(Activity activity) {
         System.loadLibrary("rbo_vulkan");
         Intent launch = activity.getIntent();
         configurePerformanceNative(LanGame.active() || launch.getBooleanExtra(PERFORMANCE, true));
+        int mode = launch.getIntExtra(RECOMPILER, launch.getBooleanExtra(AOT, false) ? 1 : 0);
+        configureRecompilerNative(launch.getIntExtra("lan_role", 0) == 0 && !LanGame.active() ? mode : 0);
         boolean useVulkan = launch.getBooleanExtra(VULKAN, false);
         DriverStore selection = useVulkan ? DriverStore.get(activity, launch.getStringExtra(DRIVER)) : null;
         configureNative(useVulkan,
@@ -72,6 +87,8 @@ public final class RendererSettings {
     private static native void configureNative(boolean vulkan, String directory, String library,
             String nativeLibraryDir, String cacheDir);
     private static native void configurePerformanceNative(boolean enabled);
+    private static native void configureAotNative(boolean enabled);
+    private static native void configureRecompilerNative(int mode);
 
     void refresh() {
         SharedPreferences settings = preferences(activity);
@@ -88,6 +105,25 @@ public final class RendererSettings {
         performance.setText(AppLanguage.text(settings.getBoolean(PERFORMANCE, true)
                 ? "Performance mode · ON" : "Performance mode · OFF"));
         performance.setEnabled(!importing);
+        int mode = recompilerMode(settings);
+        aot.setText(AppLanguage.text(mode == 2 ? "Recompiler · Full AOT (Experimental)"
+                : mode == 1 ? "Recompiler · Hybrid AOT (Experimental)" : "Recompiler · Off (Experimental)"));
+        aot.setEnabled(!importing);
+    }
+
+    private void chooseAot() {
+        SharedPreferences settings = preferences(activity);
+        new AlertDialog.Builder(activity).setTitle(AppLanguage.text("Recompiler (Experimental)"))
+                .setMessage(AppLanguage.text("Full AOT runs generated ARM64 code across the recovered program image. It stops and logs unsupported or changed code instead of using the interpreter. Hybrid uses the three-function prototype. Recompiler modes are disabled during LAN. Use a separate Save State slot while testing."))
+                .setPositiveButton("Full AOT", (dialog, item) -> {
+                    settings.edit().putInt(RECOMPILER, 2).apply(); refresh();
+                })
+                .setNegativeButton(AppLanguage.text("Off"), (dialog, item) -> {
+                    settings.edit().putInt(RECOMPILER, 0).apply(); refresh();
+                })
+                .setNeutralButton("Hybrid AOT", (dialog, item) -> {
+                    settings.edit().putInt(RECOMPILER, 1).apply(); refresh();
+                }).show();
     }
 
     private void choosePerformance() {

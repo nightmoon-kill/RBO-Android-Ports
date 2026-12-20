@@ -81,3 +81,4 @@ def add_permissions(data, version_name):
         body += chunk
     assert inserted
     return pack("<HHI", 3, 8, 8 + len(body)) + body
+

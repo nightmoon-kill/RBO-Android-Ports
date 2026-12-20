@@ -1,3 +1,100 @@
+# RBO Android 2.0.1 · Full AOT Performance Test
+
+## ภาษาไทย
+
+- สร้างการตรวจลายคำสั่งจากค่าคงที่ลงในโค้ด native โดยตรง ลดการเรียกฟังก์ชันตรวจซ้ำในหน้าโค้ดที่มีแพตช์
+- ให้การเปลี่ยน native page หลายครั้งอยู่ภายในช่วงงานเดียวที่จำกัดด้วยงบคำสั่ง และลดการตรวจแพตช์ภาษาไทยในตำแหน่งที่ไม่เกี่ยวข้อง
+- ลดการตรวจสูตรแบบค้างซ้ำทุกหน้าโค้ด โดยให้บริการที่ขอบช่วงงานหรือ HLE แบบตัวรันเดิม พร้อมทดสอบกรณีเปิดสูตรค้าง
+- คงการตรวจคำสั่งที่เปลี่ยน การเรียก HLE จุดพัก Save State สูตร ค่า Widescreen และแพตช์ภาษาไทย ไม่มี interpreter fallback ใน Full mode
+- เพิ่ม `optimized=1` และ `native_slices=` ใน log เพื่อช่วยตรวจผลบนเครื่องจริง
+- คงฟีเจอร์ฐาน 1.0.1 และตัวเลือก Off / Hybrid / Full ค่าเริ่มต้นยังเป็น Off ตั้งเวอร์ชัน 2.0.1 และ versionCode 40 พร้อมลายเซ็นเดิม
+- รุ่นนี้เป็นการทดสอบประสิทธิภาพ ผลวัดฟังก์ชันบนคอมพิวเตอร์ไม่ได้ยืนยัน FPS หรือความลื่นบน Android
+
+## English
+
+- Emits constant instruction signatures directly into native workers, avoiding out-of-line signature calls on changed code pages
+- Keeps native page transitions within a bounded instruction slice and avoids consulting the Thai overlay at unrelated addresses
+- Services held cheat flags at HLE/slice boundaries like the original core, rather than breaking the slice at every native page; adds a regression check for a held cheat flag
+- Preserves modified-code guards, HLE calls, stop addresses, Save States, cheats, Widescreen operands and the Thai patch; Full mode retains zero interpreter fallback
+- Adds `optimized=1` and `native_slices=` log fields for device measurements
+- Retains the 1.0.1 feature base and Off / Hybrid / Full options, with Off as the default; version 2.0.1, versionCode 40, existing signing key
+- This is a performance test build. Host function microbenchmarks do not establish Android FPS or gameplay smoothness
+
+---
+
+# RBO Android 2.0 · Full AOT Experimental
+
+## ภาษาไทย
+
+- รวมฟีเจอร์ฐาน **1.0.1**: เลือกโฟลเดอร์เกมโดยตรง, Change Game Folder, All files access, เซฟใน `DATA/SaveData/`, Save State และภาพใน `SaveStates/` พร้อมตัวเลือกคัดลอกเซฟเดิมเฉพาะไฟล์หรือช่องที่ยังว่าง
+- แก้ Full AOT หยุดก่อนถึงหน้าเลือกเซฟที่ `0041145d`: เพิ่ม native overlay สำหรับโค้ดแสดงข้อความของแพตช์ภาษาไทย 1.2 รวม 128 ตำแหน่ง รองรับจุดกระโดดทั้งสองและการกลับจาก Save State ในพื้นที่โค้ดเพิ่มเติม
+- คงการตรวจคำสั่งก่อนรันและไม่ย้อนใช้ interpreter ใน Full AOT พร้อมรองรับค่า Widescreen ตามเดิม
+- เล่นคนเดียวล้างปุ่ม P2/P3 พร้อมเก็บสำรองและคงปุ่ม P1 ส่วน LAN ใช้ปุ่มของห้องและเซฟชั่วคราว
+- คง Vulkan/Turnip, Performance mode, แคชทรัพยากรและการรวมคำสั่งวาด, สูตร HP/SP และแต้ม 999, จอรอง Monsters / Move List / Status, ENG/THAI และเสียงเพลงอินโทร
+- ตั้งเวอร์ชัน **2.0**, versionCode **39**, ชื่อ **RBO Android**, package และกุญแจลงนามเดิมสำหรับติดตั้งทับ
+- ผ่านการเทียบ Full AOT บนคอมพิวเตอร์ 196,505 จุดคำสั่ง และแพตช์ภาษาไทย 16,384 กรณี รวมการจำลองจุดหยุดใน log และตรวจ APK ที่ส่งมอบ ยังต้องทดสอบผ่านหน้าเลือกตัวละครและเข้าเล่นบน Android จริง
+
+## English
+
+- Integrates the **1.0.1 feature base**: direct game-folder selection, Change Game Folder, All files access, normal saves in `DATA/SaveData/`, portable Save States/thumbnails in `SaveStates/`, and optional copying of missing legacy saves without overwriting existing files
+- Fixes the reported Full AOT stop at `0041145d` before character-save selection by statically compiling the Thai 1.2 text-rendering patch into a 128-site native overlay; covers both entry jumps and resume inside the added code
+- Retains exact instruction-signature guards, zero interpreter fallback in Full mode, and Widescreen operand support; unknown code modifications still stop explicitly
+- Solo play clears P2/P3 bindings, preserves P1 and backs up the original configuration; LAN keeps its room controls and temporary saves
+- Preserves Vulkan/Turnip, Performance mode, asset caching and draw batching, HP/SP and 999-point cheats, Monsters / Move List / Status tabs, ENG/THAI, and intro music decoding
+- Sets app version **2.0**, versionCode **39**, label **RBO Android**, with the existing package and signing key for in-place updates
+- Host checks cover 196,505 Full AOT sites and 16,384 Thai-patch states, reproduce both formerly rejected entry jumps, and verify the delivered APK. Android character selection and gameplay still require device testing
+
+---
+
+
+# RBO Android 0.7.2 · Full AOT Experimental (local build)
+
+## ภาษาไทย
+
+- เพิ่ม Full AOT สำหรับทั้งช่วงโปรแกรม EX3 ที่กู้คืนตำแหน่งคำสั่งได้ สร้าง C และคอมไพล์เป็น ARM64 ก่อนสร้าง APK
+- ครอบคลุมจุดเข้าจาก direct CALL และ entry point 3,090 จุด และทั้ง 128,545 ตำแหน่งคำสั่งบนกราฟเรียกตรงที่ติดตามได้ รวมโค้ดที่สร้างได้ 196,505 ตำแหน่งจากการสำรวจแบบกว้าง
+- โหมด Full ไม่ถอดรหัสคำสั่งผ่านตัวรันเดิมระหว่างเล่น หากเจอจุดที่ยังไม่รองรับหรือโค้ดเปลี่ยนแบบที่ไม่รู้จักจะหยุดและระบุตำแหน่งใน log มี native stop 1,333 ตำแหน่งนอกกราฟเรียกตรง รวมทั้งคำสั่งผิดพลาดและข้อมูลแทรก จึงยังเป็นรุ่นทดลอง
+- เพิ่ม Options → Recompiler พร้อม Off / Hybrid AOT / Full AOT และข้อความ ENG / THAI ค่าที่เคยเลือก Hybrid จะยังคงเดิม ทั้งสองโหมด AOT ปิดระหว่างเล่น LAN
+- คงระบบเสียง Vulkan/Turnip สูตร จอรอง และรูปแบบหน่วยความจำของพอร์ต พร้อมรองรับ native hook, การเรียกกลับเข้าเกม, การโหลดสถานะกลางฟังก์ชัน และตัวแปร Widescreen
+- เพิ่ม FPREM1 และแก้ carry ของ SHLD พร้อมเทียบกับ CPU x86 จริง 10,000 กรณีต่อคำสั่ง
+- ผ่านการตรวจ 196,505 ตำแหน่งคำสั่งด้วยข้อมูลเริ่มต้นที่ใช้ได้ 785,796 ชุด ชุดตั้งต้นที่ใช้ไม่ได้ 224 ชุดแยกรายงานไว้ ผลเล่นจริงและ FPS บน Android ยังต้องทดสอบบนอุปกรณ์
+
+## English
+
+- Adds a whole-image EX3 Full AOT backend: recovered instructions become generated C and compile to ARM64 before packaging.
+- Covers 3,090 direct-call/entry candidates and all 128,545 instruction sites in the recovered direct-call graph. Broader recovery emits 196,505 native instruction sites.
+- Full mode has no runtime interpreter fallback. Unsupported or unexpectedly modified code stops with a logged address. There are 1,333 explicit native stop sites outside the direct-call graph, including intentional traps and inline data interpreted as instructions; this remains experimental.
+- Adds Options → Recompiler with Off / Hybrid AOT / Full AOT and ENG/THAI text. Existing Hybrid preferences are preserved. Both AOT modes are disabled during LAN.
+- Retains the native compatibility, audio, rendering, cheats and companion services. Handles native hooks, nested callbacks, old prologue states, CPU0 serialization and Widescreen operands.
+- Adds FPREM1 support and corrects SHLD carry calculation, with 10,000 physical x86 checks per instruction.
+- Differential checks pass across 196,505 instruction sites and 785,796 valid initial states; 224 invalid fixtures are reported separately. Android gameplay, stability and frame-time measurements still require device testing.
+
+[ขอบเขตและวิธีลอง / Scope and testing](Android/vulkan/FULL_AOT.md)
+
+---
+
+# RBO Android 0.7.1 · Hybrid AOT Experimental (local prototype)
+
+## ภาษาไทย
+
+- เพิ่มต้นแบบ Hybrid AOT: แปลงฟังก์ชัน x86 ขนาดเล็ก 3 จุดเป็น C อัตโนมัติ แล้วคอมไพล์เป็น ARM64 ภายใน APK ส่วนที่เหลือยังใช้ตัวรันเดิม
+- เพิ่ม Options → Hybrid AOT (Experimental) พร้อมคำอธิบายไทยและอังกฤษ ค่าเริ่มต้น Off และปิดระหว่างเล่น LAN
+- ตรวจโค้ดก่อนใช้ AOT และกลับไปใช้คำสั่งเดิมเมื่อไม่รองรับ พร้อมบันทึกจำนวนการเรียกและคำสั่งที่ทำผ่าน AOT ใน game log
+- รองรับการกลับจาก Save State เก่าและจุดพักกลางฟังก์ชัน ควรใช้ช่อง Save State แยกเมื่อทดลอง เพราะสถานะที่เปิด AOT ต้องใช้แอปที่รองรับระบบนี้
+- ผ่านการเทียบตัวรันจริง 30,000 กรณีจากฟังก์ชันเกม, 6,000 กรณีคำสั่งทดสอบ และ 300,000 กรณีธงคำสั่ง รวมถึงตรวจการสร้าง ARM64 APK ผลความลื่นบน Android ยังต้องทดสอบบนเครื่องจริง
+
+## English
+
+- Adds an early Hybrid AOT translator: three small x86 functions become generated C and compile to ARM64 in the APK. Other game code retains the current engine.
+- Adds Options → Hybrid AOT (Experimental) with ENG/THAI text, default Off and forced off during LAN play.
+- Checks function bytes before native execution, preserves interpreter fallback, and logs cumulative AOT call/instruction counters.
+- Handles old Save States and prologue resume. Use a separate test slot: AOT-enabled states need an AOT-aware build.
+- Differential checks pass for 30,000 real-function cases, 6,000 generated instruction fixtures and 300,000 ALU/flag cases. The ARM64 APK builds; Android gameplay and performance still need device testing.
+
+[รายละเอียดต้นแบบ / Prototype scope and testing](Android/vulkan/AOT.md)
+
+---
+
 # RBO Android 1.0.1
 
 ## ภาษาไทย
@@ -28,7 +125,7 @@ Choose a writable local folder. On Android 11 or later, grant **All files access
 
 # RBO Android 0.7.0 — LAN Experimental
 
-**Experimental · รุ่นทดลอง**
+**Experimental / Pre-release · รุ่นทดลอง**
 
 ## ภาษาไทย
 

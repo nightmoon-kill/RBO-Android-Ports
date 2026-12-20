@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "image_base": "0x400000",
+  "targets": [
+    {
+      "address": "0x403360",
+      "name": "vertex_pair_fill"
+    },
+    {
+      "address": "0x403390",
+      "name": "vertex_value_fill"
+    },
+    {
+      "address": "0x46ae20",
+      "name": "record_init"
+    }
+  ]
+}

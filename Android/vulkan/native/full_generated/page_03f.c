@@ -1,0 +1,15092 @@
+/* Generated native EX3 code. No runtime x86 decoder. */
+#include "full_semantics.h"
+#include "full_math.h"
+unsigned full_page_03f(unsigned budget,uint32_t stop){
+unsigned n=0;goto dispatch;dispatch: if(n==budget||cpu.eip==stop)return n;switch(cpu.eip){
+case 0x00440000u:goto L00440000;
+case 0x00440005u:goto L00440005;
+case 0x00440008u:goto L00440008;
+case 0x0044000bu:goto L0044000b;
+case 0x00440011u:goto L00440011;
+case 0x00440016u:goto L00440016;
+case 0x0044001bu:goto L0044001b;
+case 0x0044001cu:goto L0044001c;
+case 0x0044001eu:goto L0044001e;
+case 0x00440023u:goto L00440023;
+case 0x00440026u:goto L00440026;
+case 0x00440029u:goto L00440029;
+case 0x0044002bu:goto L0044002b;
+case 0x0044002du:goto L0044002d;
+case 0x00440032u:goto L00440032;
+case 0x00440035u:goto L00440035;
+case 0x00440037u:goto L00440037;
+case 0x0044003du:goto L0044003d;
+case 0x00440042u:goto L00440042;
+case 0x00440044u:goto L00440044;
+case 0x00440048u:goto L00440048;
+case 0x00440049u:goto L00440049;
+case 0x0044004cu:goto L0044004c;
+case 0x0044004eu:goto L0044004e;
+case 0x0044004fu:goto L0044004f;
+case 0x00440051u:goto L00440051;
+case 0x00440056u:goto L00440056;
+case 0x00440059u:goto L00440059;
+case 0x0044005fu:goto L0044005f;
+case 0x00440062u:goto L00440062;
+case 0x00440064u:goto L00440064;
+case 0x00440065u:goto L00440065;
+case 0x00440067u:goto L00440067;
+case 0x00440071u:goto L00440071;
+case 0x00440073u:goto L00440073;
+case 0x0044007du:goto L0044007d;
+case 0x00440082u:goto L00440082;
+case 0x00440087u:goto L00440087;
+case 0x00440089u:goto L00440089;
+case 0x0044008eu:goto L0044008e;
+case 0x00440091u:goto L00440091;
+case 0x00440094u:goto L00440094;
+case 0x0044009au:goto L0044009a;
+case 0x0044009fu:goto L0044009f;
+case 0x004400a4u:goto L004400a4;
+case 0x004400a5u:goto L004400a5;
+case 0x004400a7u:goto L004400a7;
+case 0x004400acu:goto L004400ac;
+case 0x004400afu:goto L004400af;
+case 0x004400b2u:goto L004400b2;
+case 0x004400b4u:goto L004400b4;
+case 0x004400b6u:goto L004400b6;
+case 0x004400bbu:goto L004400bb;
+case 0x004400bcu:goto L004400bc;
+case 0x004400beu:goto L004400be;
+case 0x004400c0u:goto L004400c0;
+case 0x004400c3u:goto L004400c3;
+case 0x004400c5u:goto L004400c5;
+case 0x004400c6u:goto L004400c6;
+case 0x004400c7u:goto L004400c7;
+case 0x004400c9u:goto L004400c9;
+case 0x004400cau:goto L004400ca;
+case 0x004400cbu:goto L004400cb;
+case 0x004400cdu:goto L004400cd;
+case 0x004400d2u:goto L004400d2;
+case 0x004400d5u:goto L004400d5;
+case 0x004400d8u:goto L004400d8;
+case 0x004400dau:goto L004400da;
+case 0x004400dfu:goto L004400df;
+case 0x004400e2u:goto L004400e2;
+case 0x004400e8u:goto L004400e8;
+case 0x004400ebu:goto L004400eb;
+case 0x004400edu:goto L004400ed;
+case 0x004400eeu:goto L004400ee;
+case 0x004400f0u:goto L004400f0;
+case 0x004400fau:goto L004400fa;
+case 0x004400fcu:goto L004400fc;
+case 0x00440106u:goto L00440106;
+case 0x00440108u:goto L00440108;
+case 0x0044010du:goto L0044010d;
+case 0x00440110u:goto L00440110;
+case 0x00440115u:goto L00440115;
+case 0x00440117u:goto L00440117;
+case 0x0044011cu:goto L0044011c;
+case 0x0044011fu:goto L0044011f;
+case 0x00440122u:goto L00440122;
+case 0x00440128u:goto L00440128;
+case 0x0044012du:goto L0044012d;
+case 0x00440132u:goto L00440132;
+case 0x00440133u:goto L00440133;
+case 0x00440135u:goto L00440135;
+case 0x0044013au:goto L0044013a;
+case 0x0044013du:goto L0044013d;
+case 0x00440140u:goto L00440140;
+case 0x00440142u:goto L00440142;
+case 0x00440144u:goto L00440144;
+case 0x00440149u:goto L00440149;
+case 0x0044014cu:goto L0044014c;
+case 0x0044014eu:goto L0044014e;
+case 0x00440150u:goto L00440150;
+case 0x00440155u:goto L00440155;
+case 0x00440157u:goto L00440157;
+case 0x0044015cu:goto L0044015c;
+case 0x0044015fu:goto L0044015f;
+case 0x00440162u:goto L00440162;
+case 0x00440164u:goto L00440164;
+case 0x00440169u:goto L00440169;
+case 0x0044016cu:goto L0044016c;
+case 0x0044016eu:goto L0044016e;
+case 0x00440171u:goto L00440171;
+case 0x00440173u:goto L00440173;
+case 0x0044017du:goto L0044017d;
+case 0x00440182u:goto L00440182;
+case 0x00440187u:goto L00440187;
+case 0x00440189u:goto L00440189;
+case 0x0044018eu:goto L0044018e;
+case 0x00440191u:goto L00440191;
+case 0x00440194u:goto L00440194;
+case 0x00440196u:goto L00440196;
+case 0x0044019bu:goto L0044019b;
+case 0x004401a0u:goto L004401a0;
+case 0x004401a1u:goto L004401a1;
+case 0x004401a6u:goto L004401a6;
+case 0x004401a9u:goto L004401a9;
+case 0x004401abu:goto L004401ab;
+case 0x004401aeu:goto L004401ae;
+case 0x004401b0u:goto L004401b0;
+case 0x004401bau:goto L004401ba;
+case 0x004401bfu:goto L004401bf;
+case 0x004401c0u:goto L004401c0;
+case 0x004401cau:goto L004401ca;
+case 0x004401cfu:goto L004401cf;
+case 0x004401d1u:goto L004401d1;
+case 0x004401d2u:goto L004401d2;
+case 0x004401d3u:goto L004401d3;
+case 0x004401d5u:goto L004401d5;
+case 0x004401d9u:goto L004401d9;
+case 0x004401dau:goto L004401da;
+case 0x004401dbu:goto L004401db;
+case 0x004401e1u:goto L004401e1;
+case 0x004401e2u:goto L004401e2;
+case 0x004401e3u:goto L004401e3;
+case 0x004401e5u:goto L004401e5;
+case 0x004401e9u:goto L004401e9;
+case 0x004401ecu:goto L004401ec;
+case 0x004401eeu:goto L004401ee;
+case 0x004401efu:goto L004401ef;
+case 0x004401f5u:goto L004401f5;
+case 0x004401f9u:goto L004401f9;
+case 0x004401fdu:goto L004401fd;
+case 0x004401feu:goto L004401fe;
+case 0x004401ffu:goto L004401ff;
+case 0x00440205u:goto L00440205;
+case 0x00440206u:goto L00440206;
+case 0x00440207u:goto L00440207;
+case 0x00440209u:goto L00440209;
+case 0x0044020cu:goto L0044020c;
+case 0x0044020du:goto L0044020d;
+case 0x0044020fu:goto L0044020f;
+case 0x00440211u:goto L00440211;
+case 0x00440212u:goto L00440212;
+case 0x00440213u:goto L00440213;
+case 0x00440215u:goto L00440215;
+case 0x00440216u:goto L00440216;
+case 0x00440217u:goto L00440217;
+case 0x00440219u:goto L00440219;
+case 0x0044021au:goto L0044021a;
+case 0x0044021bu:goto L0044021b;
+case 0x0044021eu:goto L0044021e;
+case 0x0044021fu:goto L0044021f;
+case 0x00440221u:goto L00440221;
+case 0x00440222u:goto L00440222;
+case 0x00440223u:goto L00440223;
+case 0x00440225u:goto L00440225;
+case 0x00440226u:goto L00440226;
+case 0x00440227u:goto L00440227;
+case 0x00440229u:goto L00440229;
+case 0x0044022au:goto L0044022a;
+case 0x0044022bu:goto L0044022b;
+case 0x0044022eu:goto L0044022e;
+case 0x0044022fu:goto L0044022f;
+case 0x00440232u:goto L00440232;
+case 0x00440233u:goto L00440233;
+case 0x00440236u:goto L00440236;
+case 0x00440237u:goto L00440237;
+case 0x00440238u:goto L00440238;
+case 0x00440239u:goto L00440239;
+case 0x0044023bu:goto L0044023b;
+case 0x0044023du:goto L0044023d;
+case 0x0044023eu:goto L0044023e;
+case 0x0044023fu:goto L0044023f;
+case 0x00440241u:goto L00440241;
+case 0x00440242u:goto L00440242;
+case 0x00440243u:goto L00440243;
+case 0x00440245u:goto L00440245;
+case 0x00440246u:goto L00440246;
+case 0x00440247u:goto L00440247;
+case 0x00440249u:goto L00440249;
+case 0x0044024au:goto L0044024a;
+case 0x0044024bu:goto L0044024b;
+case 0x0044024du:goto L0044024d;
+case 0x0044024eu:goto L0044024e;
+case 0x0044024fu:goto L0044024f;
+case 0x00440252u:goto L00440252;
+case 0x00440253u:goto L00440253;
+case 0x00440256u:goto L00440256;
+case 0x00440257u:goto L00440257;
+case 0x00440258u:goto L00440258;
+case 0x00440259u:goto L00440259;
+case 0x0044025bu:goto L0044025b;
+case 0x0044025du:goto L0044025d;
+case 0x0044025eu:goto L0044025e;
+case 0x0044025fu:goto L0044025f;
+case 0x00440262u:goto L00440262;
+case 0x00440263u:goto L00440263;
+case 0x00440269u:goto L00440269;
+case 0x0044026au:goto L0044026a;
+case 0x0044026bu:goto L0044026b;
+case 0x00440270u:goto L00440270;
+case 0x00440271u:goto L00440271;
+case 0x00440273u:goto L00440273;
+case 0x00440275u:goto L00440275;
+case 0x00440276u:goto L00440276;
+case 0x00440277u:goto L00440277;
+case 0x00440278u:goto L00440278;
+case 0x00440279u:goto L00440279;
+case 0x0044027cu:goto L0044027c;
+case 0x0044027eu:goto L0044027e;
+case 0x0044027fu:goto L0044027f;
+case 0x00440281u:goto L00440281;
+case 0x00440284u:goto L00440284;
+case 0x00440286u:goto L00440286;
+case 0x00440287u:goto L00440287;
+case 0x00440289u:goto L00440289;
+case 0x0044028cu:goto L0044028c;
+case 0x0044028du:goto L0044028d;
+case 0x0044028eu:goto L0044028e;
+case 0x0044028fu:goto L0044028f;
+case 0x00440290u:goto L00440290;
+case 0x00440295u:goto L00440295;
+case 0x0044029fu:goto L0044029f;
+case 0x004402a0u:goto L004402a0;
+case 0x004402a2u:goto L004402a2;
+case 0x004402acu:goto L004402ac;
+case 0x004402b1u:goto L004402b1;
+case 0x004402b4u:goto L004402b4;
+case 0x004402b6u:goto L004402b6;
+case 0x004402b8u:goto L004402b8;
+case 0x004402b9u:goto L004402b9;
+case 0x004402beu:goto L004402be;
+case 0x004402c8u:goto L004402c8;
+case 0x004402cdu:goto L004402cd;
+case 0x004402ceu:goto L004402ce;
+case 0x004402cfu:goto L004402cf;
+case 0x004402d0u:goto L004402d0;
+case 0x004402d6u:goto L004402d6;
+case 0x004402d7u:goto L004402d7;
+case 0x004402d8u:goto L004402d8;
+case 0x004402d9u:goto L004402d9;
+case 0x004402deu:goto L004402de;
+case 0x004402e1u:goto L004402e1;
+case 0x004402e7u:goto L004402e7;
+case 0x004402edu:goto L004402ed;
+case 0x004402efu:goto L004402ef;
+case 0x004402f4u:goto L004402f4;
+case 0x004402f5u:goto L004402f5;
+case 0x004402fau:goto L004402fa;
+case 0x004402fdu:goto L004402fd;
+case 0x00440300u:goto L00440300;
+case 0x00440302u:goto L00440302;
+case 0x00440305u:goto L00440305;
+case 0x00440307u:goto L00440307;
+case 0x00440308u:goto L00440308;
+case 0x0044030du:goto L0044030d;
+case 0x00440310u:goto L00440310;
+case 0x00440311u:goto L00440311;
+case 0x00440312u:goto L00440312;
+case 0x00440317u:goto L00440317;
+case 0x0044031du:goto L0044031d;
+case 0x00440320u:goto L00440320;
+case 0x00440321u:goto L00440321;
+case 0x00440322u:goto L00440322;
+case 0x00440324u:goto L00440324;
+case 0x00440327u:goto L00440327;
+case 0x00440329u:goto L00440329;
+case 0x0044032du:goto L0044032d;
+case 0x0044032fu:goto L0044032f;
+case 0x00440330u:goto L00440330;
+case 0x00440332u:goto L00440332;
+case 0x00440335u:goto L00440335;
+case 0x00440337u:goto L00440337;
+case 0x00440338u:goto L00440338;
+case 0x0044033du:goto L0044033d;
+case 0x00440342u:goto L00440342;
+case 0x00440348u:goto L00440348;
+case 0x0044034bu:goto L0044034b;
+case 0x0044034cu:goto L0044034c;
+case 0x0044034du:goto L0044034d;
+case 0x00440352u:goto L00440352;
+case 0x00440355u:goto L00440355;
+case 0x00440357u:goto L00440357;
+case 0x00440359u:goto L00440359;
+case 0x0044035du:goto L0044035d;
+case 0x0044035eu:goto L0044035e;
+case 0x0044035fu:goto L0044035f;
+case 0x00440364u:goto L00440364;
+case 0x00440367u:goto L00440367;
+case 0x00440369u:goto L00440369;
+case 0x0044036bu:goto L0044036b;
+case 0x0044036fu:goto L0044036f;
+case 0x00440370u:goto L00440370;
+case 0x00440371u:goto L00440371;
+case 0x00440376u:goto L00440376;
+case 0x00440379u:goto L00440379;
+case 0x0044037cu:goto L0044037c;
+case 0x0044037du:goto L0044037d;
+case 0x00440380u:goto L00440380;
+case 0x00440386u:goto L00440386;
+case 0x0044038bu:goto L0044038b;
+case 0x0044038cu:goto L0044038c;
+case 0x0044038du:goto L0044038d;
+case 0x00440392u:goto L00440392;
+case 0x00440393u:goto L00440393;
+case 0x00440399u:goto L00440399;
+case 0x0044039au:goto L0044039a;
+case 0x0044039du:goto L0044039d;
+case 0x0044039fu:goto L0044039f;
+case 0x004403a0u:goto L004403a0;
+case 0x004403a5u:goto L004403a5;
+case 0x004403a8u:goto L004403a8;
+case 0x004403a9u:goto L004403a9;
+case 0x004403aau:goto L004403aa;
+case 0x004403abu:goto L004403ab;
+case 0x004403b0u:goto L004403b0;
+case 0x004403b6u:goto L004403b6;
+case 0x004403b9u:goto L004403b9;
+case 0x004403bau:goto L004403ba;
+case 0x004403bbu:goto L004403bb;
+case 0x004403bdu:goto L004403bd;
+case 0x004403beu:goto L004403be;
+case 0x004403bfu:goto L004403bf;
+case 0x004403c1u:goto L004403c1;
+case 0x004403c2u:goto L004403c2;
+case 0x004403c8u:goto L004403c8;
+case 0x004403c9u:goto L004403c9;
+case 0x004403cau:goto L004403ca;
+case 0x004403cbu:goto L004403cb;
+case 0x004403ccu:goto L004403cc;
+case 0x004403cdu:goto L004403cd;
+case 0x004403ceu:goto L004403ce;
+case 0x004403cfu:goto L004403cf;
+case 0x004403d0u:goto L004403d0;
+case 0x004403d6u:goto L004403d6;
+case 0x004403d7u:goto L004403d7;
+case 0x004403d8u:goto L004403d8;
+case 0x004403d9u:goto L004403d9;
+case 0x004403dau:goto L004403da;
+case 0x004403dfu:goto L004403df;
+case 0x004403e4u:goto L004403e4;
+case 0x004403e7u:goto L004403e7;
+case 0x004403eau:goto L004403ea;
+case 0x004403f0u:goto L004403f0;
+case 0x004403f2u:goto L004403f2;
+case 0x004403f4u:goto L004403f4;
+case 0x004403f8u:goto L004403f8;
+case 0x004403fcu:goto L004403fc;
+case 0x004403ffu:goto L004403ff;
+case 0x00440400u:goto L00440400;
+case 0x00440405u:goto L00440405;
+case 0x00440406u:goto L00440406;
+case 0x00440408u:goto L00440408;
+case 0x00440409u:goto L00440409;
+case 0x0044040cu:goto L0044040c;
+case 0x0044040eu:goto L0044040e;
+case 0x00440411u:goto L00440411;
+case 0x00440413u:goto L00440413;
+case 0x00440418u:goto L00440418;
+case 0x0044041cu:goto L0044041c;
+case 0x0044041eu:goto L0044041e;
+case 0x00440423u:goto L00440423;
+case 0x00440426u:goto L00440426;
+case 0x0044042cu:goto L0044042c;
+case 0x00440431u:goto L00440431;
+case 0x00440433u:goto L00440433;
+case 0x00440438u:goto L00440438;
+case 0x0044043cu:goto L0044043c;
+case 0x0044043eu:goto L0044043e;
+case 0x00440440u:goto L00440440;
+case 0x00440442u:goto L00440442;
+case 0x00440447u:goto L00440447;
+case 0x0044044au:goto L0044044a;
+case 0x0044044du:goto L0044044d;
+case 0x00440453u:goto L00440453;
+case 0x00440458u:goto L00440458;
+case 0x0044045au:goto L0044045a;
+case 0x0044045fu:goto L0044045f;
+case 0x00440463u:goto L00440463;
+case 0x00440465u:goto L00440465;
+case 0x0044046au:goto L0044046a;
+case 0x0044046fu:goto L0044046f;
+case 0x00440472u:goto L00440472;
+case 0x00440475u:goto L00440475;
+case 0x0044047bu:goto L0044047b;
+case 0x00440480u:goto L00440480;
+case 0x00440488u:goto L00440488;
+case 0x0044048cu:goto L0044048c;
+case 0x0044048du:goto L0044048d;
+case 0x0044048fu:goto L0044048f;
+case 0x00440494u:goto L00440494;
+case 0x00440497u:goto L00440497;
+case 0x0044049bu:goto L0044049b;
+case 0x0044049cu:goto L0044049c;
+case 0x0044049du:goto L0044049d;
+case 0x004404a2u:goto L004404a2;
+case 0x004404a6u:goto L004404a6;
+case 0x004404a7u:goto L004404a7;
+case 0x004404acu:goto L004404ac;
+case 0x004404aeu:goto L004404ae;
+case 0x004404b1u:goto L004404b1;
+case 0x004404b3u:goto L004404b3;
+case 0x004404b5u:goto L004404b5;
+case 0x004404b6u:goto L004404b6;
+case 0x004404bbu:goto L004404bb;
+case 0x004404bdu:goto L004404bd;
+case 0x004404beu:goto L004404be;
+case 0x004404c3u:goto L004404c3;
+case 0x004404c5u:goto L004404c5;
+case 0x004404c8u:goto L004404c8;
+case 0x004404cau:goto L004404ca;
+case 0x004404ccu:goto L004404cc;
+case 0x004404cdu:goto L004404cd;
+case 0x004404ceu:goto L004404ce;
+case 0x004404cfu:goto L004404cf;
+case 0x004404d4u:goto L004404d4;
+case 0x004404d5u:goto L004404d5;
+case 0x004404dau:goto L004404da;
+case 0x004404dbu:goto L004404db;
+case 0x004404e0u:goto L004404e0;
+case 0x004404e2u:goto L004404e2;
+case 0x004404e5u:goto L004404e5;
+case 0x004404e7u:goto L004404e7;
+case 0x004404e9u:goto L004404e9;
+case 0x004404eau:goto L004404ea;
+case 0x004404ebu:goto L004404eb;
+case 0x004404ecu:goto L004404ec;
+case 0x004404f1u:goto L004404f1;
+case 0x004404f2u:goto L004404f2;
+case 0x004404f7u:goto L004404f7;
+case 0x004404f8u:goto L004404f8;
+case 0x004404fdu:goto L004404fd;
+case 0x00440501u:goto L00440501;
+case 0x00440504u:goto L00440504;
+case 0x00440506u:goto L00440506;
+case 0x00440507u:goto L00440507;
+case 0x0044050au:goto L0044050a;
+case 0x0044050eu:goto L0044050e;
+case 0x00440514u:goto L00440514;
+case 0x00440519u:goto L00440519;
+case 0x0044051eu:goto L0044051e;
+case 0x00440521u:goto L00440521;
+case 0x00440523u:goto L00440523;
+case 0x00440525u:goto L00440525;
+case 0x00440526u:goto L00440526;
+case 0x0044052bu:goto L0044052b;
+case 0x0044052eu:goto L0044052e;
+case 0x00440530u:goto L00440530;
+case 0x00440532u:goto L00440532;
+case 0x00440533u:goto L00440533;
+case 0x00440538u:goto L00440538;
+case 0x0044053bu:goto L0044053b;
+case 0x0044053cu:goto L0044053c;
+case 0x0044053du:goto L0044053d;
+case 0x0044053eu:goto L0044053e;
+case 0x0044053fu:goto L0044053f;
+case 0x00440545u:goto L00440545;
+case 0x00440546u:goto L00440546;
+case 0x00440548u:goto L00440548;
+case 0x0044054au:goto L0044054a;
+case 0x0044054bu:goto L0044054b;
+case 0x00440550u:goto L00440550;
+case 0x00440553u:goto L00440553;
+case 0x00440554u:goto L00440554;
+case 0x00440555u:goto L00440555;
+case 0x00440556u:goto L00440556;
+case 0x00440557u:goto L00440557;
+case 0x0044055du:goto L0044055d;
+case 0x0044055eu:goto L0044055e;
+case 0x00440560u:goto L00440560;
+case 0x00440562u:goto L00440562;
+case 0x00440563u:goto L00440563;
+case 0x00440565u:goto L00440565;
+case 0x00440567u:goto L00440567;
+case 0x00440569u:goto L00440569;
+case 0x0044056bu:goto L0044056b;
+case 0x0044056eu:goto L0044056e;
+case 0x0044056fu:goto L0044056f;
+case 0x00440570u:goto L00440570;
+case 0x00440574u:goto L00440574;
+case 0x00440575u:goto L00440575;
+case 0x00440577u:goto L00440577;
+case 0x00440579u:goto L00440579;
+case 0x0044057au:goto L0044057a;
+case 0x0044057bu:goto L0044057b;
+case 0x0044057du:goto L0044057d;
+case 0x0044057eu:goto L0044057e;
+case 0x00440580u:goto L00440580;
+case 0x00440581u:goto L00440581;
+case 0x00440582u:goto L00440582;
+case 0x00440584u:goto L00440584;
+case 0x00440585u:goto L00440585;
+case 0x00440586u:goto L00440586;
+case 0x0044058bu:goto L0044058b;
+case 0x0044058du:goto L0044058d;
+case 0x0044058fu:goto L0044058f;
+case 0x00440594u:goto L00440594;
+case 0x00440597u:goto L00440597;
+case 0x00440598u:goto L00440598;
+case 0x00440599u:goto L00440599;
+case 0x0044059au:goto L0044059a;
+case 0x0044059bu:goto L0044059b;
+case 0x0044059cu:goto L0044059c;
+case 0x0044059du:goto L0044059d;
+case 0x0044059eu:goto L0044059e;
+case 0x0044059fu:goto L0044059f;
+case 0x004405a0u:goto L004405a0;
+case 0x004405a5u:goto L004405a5;
+case 0x004405abu:goto L004405ab;
+case 0x004405adu:goto L004405ad;
+case 0x004405b2u:goto L004405b2;
+case 0x004405b3u:goto L004405b3;
+case 0x004405b5u:goto L004405b5;
+case 0x004405b6u:goto L004405b6;
+case 0x004405bcu:goto L004405bc;
+case 0x004405beu:goto L004405be;
+case 0x004405c3u:goto L004405c3;
+case 0x004405c5u:goto L004405c5;
+case 0x004405c6u:goto L004405c6;
+case 0x004405c7u:goto L004405c7;
+case 0x004405ccu:goto L004405cc;
+case 0x004405d2u:goto L004405d2;
+case 0x004405d5u:goto L004405d5;
+case 0x004405d7u:goto L004405d7;
+case 0x004405d8u:goto L004405d8;
+case 0x004405deu:goto L004405de;
+case 0x004405e3u:goto L004405e3;
+case 0x004405e4u:goto L004405e4;
+case 0x004405e5u:goto L004405e5;
+case 0x004405e6u:goto L004405e6;
+case 0x004405e7u:goto L004405e7;
+case 0x004405e8u:goto L004405e8;
+case 0x004405e9u:goto L004405e9;
+case 0x004405eau:goto L004405ea;
+case 0x004405ebu:goto L004405eb;
+case 0x004405ecu:goto L004405ec;
+case 0x004405edu:goto L004405ed;
+case 0x004405eeu:goto L004405ee;
+case 0x004405efu:goto L004405ef;
+case 0x004405f0u:goto L004405f0;
+case 0x004405f5u:goto L004405f5;
+case 0x004405f7u:goto L004405f7;
+case 0x004405f9u:goto L004405f9;
+case 0x004405fau:goto L004405fa;
+case 0x00440600u:goto L00440600;
+case 0x00440601u:goto L00440601;
+case 0x00440602u:goto L00440602;
+case 0x00440603u:goto L00440603;
+case 0x00440604u:goto L00440604;
+case 0x00440605u:goto L00440605;
+case 0x00440606u:goto L00440606;
+case 0x00440607u:goto L00440607;
+case 0x00440608u:goto L00440608;
+case 0x00440609u:goto L00440609;
+case 0x0044060au:goto L0044060a;
+case 0x0044060bu:goto L0044060b;
+case 0x0044060cu:goto L0044060c;
+case 0x0044060du:goto L0044060d;
+case 0x0044060eu:goto L0044060e;
+case 0x0044060fu:goto L0044060f;
+case 0x00440610u:goto L00440610;
+case 0x00440611u:goto L00440611;
+case 0x00440612u:goto L00440612;
+case 0x00440613u:goto L00440613;
+case 0x00440618u:goto L00440618;
+case 0x0044061eu:goto L0044061e;
+case 0x00440620u:goto L00440620;
+case 0x00440622u:goto L00440622;
+case 0x00440624u:goto L00440624;
+case 0x0044062au:goto L0044062a;
+case 0x00440630u:goto L00440630;
+case 0x00440635u:goto L00440635;
+case 0x00440638u:goto L00440638;
+case 0x0044063au:goto L0044063a;
+case 0x0044063du:goto L0044063d;
+case 0x0044063fu:goto L0044063f;
+case 0x00440641u:goto L00440641;
+case 0x00440644u:goto L00440644;
+case 0x00440646u:goto L00440646;
+case 0x00440649u:goto L00440649;
+case 0x0044064bu:goto L0044064b;
+case 0x0044064cu:goto L0044064c;
+case 0x0044064fu:goto L0044064f;
+case 0x00440651u:goto L00440651;
+case 0x00440653u:goto L00440653;
+case 0x00440655u:goto L00440655;
+case 0x0044065au:goto L0044065a;
+case 0x0044065fu:goto L0044065f;
+case 0x00440661u:goto L00440661;
+case 0x00440667u:goto L00440667;
+case 0x0044066au:goto L0044066a;
+case 0x0044066cu:goto L0044066c;
+case 0x0044066du:goto L0044066d;
+case 0x0044066eu:goto L0044066e;
+case 0x00440670u:goto L00440670;
+case 0x00440671u:goto L00440671;
+case 0x00440672u:goto L00440672;
+case 0x00440674u:goto L00440674;
+case 0x00440679u:goto L00440679;
+case 0x0044067cu:goto L0044067c;
+case 0x00440681u:goto L00440681;
+case 0x00440682u:goto L00440682;
+case 0x00440683u:goto L00440683;
+case 0x00440688u:goto L00440688;
+case 0x00440689u:goto L00440689;
+case 0x0044068au:goto L0044068a;
+case 0x0044068bu:goto L0044068b;
+case 0x0044068cu:goto L0044068c;
+case 0x0044068du:goto L0044068d;
+case 0x0044068eu:goto L0044068e;
+case 0x0044068fu:goto L0044068f;
+case 0x00440690u:goto L00440690;
+case 0x00440691u:goto L00440691;
+case 0x00440692u:goto L00440692;
+case 0x00440694u:goto L00440694;
+case 0x0044069au:goto L0044069a;
+case 0x0044069cu:goto L0044069c;
+case 0x004406a1u:goto L004406a1;
+case 0x004406a7u:goto L004406a7;
+case 0x004406acu:goto L004406ac;
+case 0x004406aeu:goto L004406ae;
+case 0x004406b3u:goto L004406b3;
+case 0x004406b6u:goto L004406b6;
+case 0x004406b8u:goto L004406b8;
+case 0x004406bau:goto L004406ba;
+case 0x004406bfu:goto L004406bf;
+case 0x004406c0u:goto L004406c0;
+case 0x004406c5u:goto L004406c5;
+case 0x004406c8u:goto L004406c8;
+case 0x004406cdu:goto L004406cd;
+case 0x004406cfu:goto L004406cf;
+case 0x004406d9u:goto L004406d9;
+case 0x004406deu:goto L004406de;
+case 0x004406e0u:goto L004406e0;
+case 0x004406e5u:goto L004406e5;
+case 0x004406e8u:goto L004406e8;
+case 0x004406edu:goto L004406ed;
+case 0x004406f2u:goto L004406f2;
+case 0x004406f4u:goto L004406f4;
+case 0x004406fau:goto L004406fa;
+case 0x004406ffu:goto L004406ff;
+case 0x00440704u:goto L00440704;
+case 0x0044070au:goto L0044070a;
+case 0x0044070fu:goto L0044070f;
+case 0x00440714u:goto L00440714;
+case 0x0044071au:goto L0044071a;
+case 0x0044071fu:goto L0044071f;
+case 0x00440720u:goto L00440720;
+case 0x00440725u:goto L00440725;
+case 0x0044072au:goto L0044072a;
+case 0x0044072bu:goto L0044072b;
+case 0x00440730u:goto L00440730;
+case 0x00440733u:goto L00440733;
+case 0x00440738u:goto L00440738;
+case 0x0044073bu:goto L0044073b;
+case 0x0044073du:goto L0044073d;
+case 0x00440742u:goto L00440742;
+case 0x00440743u:goto L00440743;
+case 0x00440748u:goto L00440748;
+case 0x0044074bu:goto L0044074b;
+case 0x00440750u:goto L00440750;
+case 0x00440756u:goto L00440756;
+case 0x0044075bu:goto L0044075b;
+case 0x00440760u:goto L00440760;
+case 0x00440766u:goto L00440766;
+case 0x0044076bu:goto L0044076b;
+case 0x00440770u:goto L00440770;
+case 0x00440775u:goto L00440775;
+case 0x0044077bu:goto L0044077b;
+case 0x0044077eu:goto L0044077e;
+case 0x00440780u:goto L00440780;
+case 0x00440781u:goto L00440781;
+case 0x00440787u:goto L00440787;
+case 0x00440788u:goto L00440788;
+case 0x0044078du:goto L0044078d;
+case 0x0044078eu:goto L0044078e;
+case 0x0044078fu:goto L0044078f;
+case 0x00440794u:goto L00440794;
+case 0x00440799u:goto L00440799;
+case 0x0044079au:goto L0044079a;
+case 0x0044079fu:goto L0044079f;
+case 0x004407a2u:goto L004407a2;
+case 0x004407a4u:goto L004407a4;
+case 0x004407a6u:goto L004407a6;
+case 0x004407abu:goto L004407ab;
+case 0x004407acu:goto L004407ac;
+case 0x004407b1u:goto L004407b1;
+case 0x004407b4u:goto L004407b4;
+case 0x004407b9u:goto L004407b9;
+case 0x004407beu:goto L004407be;
+case 0x004407c3u:goto L004407c3;
+case 0x004407c8u:goto L004407c8;
+case 0x004407cbu:goto L004407cb;
+case 0x004407d0u:goto L004407d0;
+case 0x004407d2u:goto L004407d2;
+case 0x004407d8u:goto L004407d8;
+case 0x004407ddu:goto L004407dd;
+case 0x004407dfu:goto L004407df;
+case 0x004407e5u:goto L004407e5;
+case 0x004407eau:goto L004407ea;
+case 0x004407ecu:goto L004407ec;
+case 0x004407f2u:goto L004407f2;
+case 0x004407f7u:goto L004407f7;
+case 0x004407fdu:goto L004407fd;
+case 0x00440800u:goto L00440800;
+case 0x00440803u:goto L00440803;
+case 0x00440804u:goto L00440804;
+case 0x00440805u:goto L00440805;
+case 0x00440807u:goto L00440807;
+case 0x00440809u:goto L00440809;
+case 0x0044080au:goto L0044080a;
+case 0x0044080du:goto L0044080d;
+case 0x0044080fu:goto L0044080f;
+case 0x00440815u:goto L00440815;
+case 0x0044081au:goto L0044081a;
+case 0x0044081cu:goto L0044081c;
+case 0x0044081eu:goto L0044081e;
+case 0x00440823u:goto L00440823;
+case 0x00440825u:goto L00440825;
+case 0x00440827u:goto L00440827;
+case 0x0044082cu:goto L0044082c;
+case 0x0044082eu:goto L0044082e;
+case 0x00440834u:goto L00440834;
+case 0x00440839u:goto L00440839;
+case 0x0044083bu:goto L0044083b;
+case 0x00440841u:goto L00440841;
+case 0x00440846u:goto L00440846;
+case 0x00440847u:goto L00440847;
+case 0x0044084cu:goto L0044084c;
+case 0x0044084du:goto L0044084d;
+case 0x00440852u:goto L00440852;
+case 0x00440855u:goto L00440855;
+case 0x0044085bu:goto L0044085b;
+case 0x00440860u:goto L00440860;
+case 0x00440862u:goto L00440862;
+case 0x00440864u:goto L00440864;
+case 0x00440865u:goto L00440865;
+case 0x00440867u:goto L00440867;
+case 0x0044086cu:goto L0044086c;
+case 0x00440871u:goto L00440871;
+case 0x00440874u:goto L00440874;
+case 0x00440875u:goto L00440875;
+case 0x00440877u:goto L00440877;
+case 0x0044087cu:goto L0044087c;
+case 0x00440881u:goto L00440881;
+case 0x00440884u:goto L00440884;
+case 0x00440885u:goto L00440885;
+case 0x0044088au:goto L0044088a;
+case 0x0044088bu:goto L0044088b;
+case 0x00440891u:goto L00440891;
+case 0x00440896u:goto L00440896;
+case 0x0044089cu:goto L0044089c;
+case 0x004408a1u:goto L004408a1;
+case 0x004408a3u:goto L004408a3;
+case 0x004408a5u:goto L004408a5;
+case 0x004408a6u:goto L004408a6;
+case 0x004408a8u:goto L004408a8;
+case 0x004408adu:goto L004408ad;
+case 0x004408b2u:goto L004408b2;
+case 0x004408b5u:goto L004408b5;
+case 0x004408b6u:goto L004408b6;
+case 0x004408b8u:goto L004408b8;
+case 0x004408bdu:goto L004408bd;
+case 0x004408c2u:goto L004408c2;
+case 0x004408c8u:goto L004408c8;
+case 0x004408cbu:goto L004408cb;
+case 0x004408ccu:goto L004408cc;
+case 0x004408cdu:goto L004408cd;
+case 0x004408d3u:goto L004408d3;
+case 0x004408d8u:goto L004408d8;
+case 0x004408deu:goto L004408de;
+case 0x004408e3u:goto L004408e3;
+case 0x004408e8u:goto L004408e8;
+case 0x004408eeu:goto L004408ee;
+case 0x004408f3u:goto L004408f3;
+case 0x004408f8u:goto L004408f8;
+case 0x004408fau:goto L004408fa;
+case 0x00440900u:goto L00440900;
+case 0x00440905u:goto L00440905;
+case 0x00440907u:goto L00440907;
+case 0x00440909u:goto L00440909;
+case 0x0044090bu:goto L0044090b;
+case 0x00440910u:goto L00440910;
+case 0x00440913u:goto L00440913;
+case 0x00440918u:goto L00440918;
+case 0x0044091eu:goto L0044091e;
+case 0x0044091fu:goto L0044091f;
+case 0x00440924u:goto L00440924;
+case 0x00440925u:goto L00440925;
+case 0x00440926u:goto L00440926;
+case 0x0044092bu:goto L0044092b;
+case 0x00440930u:goto L00440930;
+case 0x00440936u:goto L00440936;
+case 0x00440937u:goto L00440937;
+case 0x00440938u:goto L00440938;
+case 0x0044093du:goto L0044093d;
+case 0x00440940u:goto L00440940;
+case 0x00440942u:goto L00440942;
+case 0x00440944u:goto L00440944;
+case 0x00440949u:goto L00440949;
+case 0x0044094bu:goto L0044094b;
+case 0x00440951u:goto L00440951;
+case 0x00440956u:goto L00440956;
+case 0x0044095bu:goto L0044095b;
+case 0x00440960u:goto L00440960;
+case 0x00440962u:goto L00440962;
+case 0x00440964u:goto L00440964;
+case 0x00440966u:goto L00440966;
+case 0x0044096bu:goto L0044096b;
+case 0x0044096eu:goto L0044096e;
+case 0x00440973u:goto L00440973;
+case 0x00440978u:goto L00440978;
+case 0x0044097au:goto L0044097a;
+case 0x00440980u:goto L00440980;
+case 0x00440985u:goto L00440985;
+case 0x00440987u:goto L00440987;
+case 0x0044098du:goto L0044098d;
+case 0x00440992u:goto L00440992;
+case 0x00440994u:goto L00440994;
+case 0x0044099au:goto L0044099a;
+case 0x0044099fu:goto L0044099f;
+case 0x004409a1u:goto L004409a1;
+case 0x004409a7u:goto L004409a7;
+case 0x004409acu:goto L004409ac;
+case 0x004409aeu:goto L004409ae;
+case 0x004409b4u:goto L004409b4;
+case 0x004409b6u:goto L004409b6;
+case 0x004409bbu:goto L004409bb;
+case 0x004409bcu:goto L004409bc;
+case 0x004409c1u:goto L004409c1;
+case 0x004409c3u:goto L004409c3;
+case 0x004409c5u:goto L004409c5;
+case 0x004409cau:goto L004409ca;
+case 0x004409cdu:goto L004409cd;
+case 0x004409d2u:goto L004409d2;
+case 0x004409d4u:goto L004409d4;
+case 0x004409dau:goto L004409da;
+case 0x004409e0u:goto L004409e0;
+case 0x004409eau:goto L004409ea;
+case 0x004409f0u:goto L004409f0;
+case 0x004409f5u:goto L004409f5;
+case 0x004409f7u:goto L004409f7;
+case 0x004409fcu:goto L004409fc;
+case 0x004409feu:goto L004409fe;
+case 0x00440a00u:goto L00440a00;
+case 0x00440a05u:goto L00440a05;
+case 0x00440a07u:goto L00440a07;
+case 0x00440a0cu:goto L00440a0c;
+case 0x00440a0eu:goto L00440a0e;
+case 0x00440a14u:goto L00440a14;
+case 0x00440a1au:goto L00440a1a;
+case 0x00440a1bu:goto L00440a1b;
+case 0x00440a21u:goto L00440a21;
+case 0x00440a23u:goto L00440a23;
+case 0x00440a28u:goto L00440a28;
+case 0x00440a2du:goto L00440a2d;
+case 0x00440a32u:goto L00440a32;
+case 0x00440a38u:goto L00440a38;
+case 0x00440a3bu:goto L00440a3b;
+case 0x00440a3du:goto L00440a3d;
+case 0x00440a3fu:goto L00440a3f;
+case 0x00440a44u:goto L00440a44;
+case 0x00440a46u:goto L00440a46;
+case 0x00440a48u:goto L00440a48;
+case 0x00440a4du:goto L00440a4d;
+case 0x00440a4fu:goto L00440a4f;
+case 0x00440a51u:goto L00440a51;
+case 0x00440a53u:goto L00440a53;
+case 0x00440a58u:goto L00440a58;
+case 0x00440a5au:goto L00440a5a;
+case 0x00440a5cu:goto L00440a5c;
+case 0x00440a61u:goto L00440a61;
+case 0x00440a63u:goto L00440a63;
+case 0x00440a65u:goto L00440a65;
+case 0x00440a6au:goto L00440a6a;
+case 0x00440a6cu:goto L00440a6c;
+case 0x00440a6eu:goto L00440a6e;
+case 0x00440a73u:goto L00440a73;
+case 0x00440a78u:goto L00440a78;
+case 0x00440a7au:goto L00440a7a;
+case 0x00440a7fu:goto L00440a7f;
+case 0x00440a81u:goto L00440a81;
+case 0x00440a83u:goto L00440a83;
+case 0x00440a88u:goto L00440a88;
+case 0x00440a8au:goto L00440a8a;
+case 0x00440a8cu:goto L00440a8c;
+case 0x00440a92u:goto L00440a92;
+case 0x00440a94u:goto L00440a94;
+case 0x00440a96u:goto L00440a96;
+case 0x00440a9cu:goto L00440a9c;
+case 0x00440a9eu:goto L00440a9e;
+case 0x00440aa3u:goto L00440aa3;
+case 0x00440aa8u:goto L00440aa8;
+case 0x00440aabu:goto L00440aab;
+case 0x00440aadu:goto L00440aad;
+case 0x00440ab3u:goto L00440ab3;
+case 0x00440ab9u:goto L00440ab9;
+case 0x00440abau:goto L00440aba;
+case 0x00440abcu:goto L00440abc;
+case 0x00440ac1u:goto L00440ac1;
+case 0x00440ac3u:goto L00440ac3;
+case 0x00440ac9u:goto L00440ac9;
+case 0x00440acau:goto L00440aca;
+case 0x00440acfu:goto L00440acf;
+case 0x00440ad4u:goto L00440ad4;
+case 0x00440ad9u:goto L00440ad9;
+case 0x00440adeu:goto L00440ade;
+case 0x00440ae0u:goto L00440ae0;
+case 0x00440ae2u:goto L00440ae2;
+case 0x00440ae7u:goto L00440ae7;
+case 0x00440aecu:goto L00440aec;
+case 0x00440aeeu:goto L00440aee;
+case 0x00440af0u:goto L00440af0;
+case 0x00440af5u:goto L00440af5;
+case 0x00440afau:goto L00440afa;
+case 0x00440afcu:goto L00440afc;
+case 0x00440afeu:goto L00440afe;
+case 0x00440b03u:goto L00440b03;
+case 0x00440b08u:goto L00440b08;
+case 0x00440b0au:goto L00440b0a;
+case 0x00440b0cu:goto L00440b0c;
+case 0x00440b11u:goto L00440b11;
+case 0x00440b16u:goto L00440b16;
+case 0x00440b18u:goto L00440b18;
+case 0x00440b1au:goto L00440b1a;
+case 0x00440b1fu:goto L00440b1f;
+case 0x00440b24u:goto L00440b24;
+case 0x00440b29u:goto L00440b29;
+case 0x00440b2bu:goto L00440b2b;
+case 0x00440b2du:goto L00440b2d;
+case 0x00440b32u:goto L00440b32;
+case 0x00440b37u:goto L00440b37;
+case 0x00440b3du:goto L00440b3d;
+case 0x00440b3fu:goto L00440b3f;
+case 0x00440b40u:goto L00440b40;
+case 0x00440b41u:goto L00440b41;
+case 0x00440b42u:goto L00440b42;
+case 0x00440b43u:goto L00440b43;
+case 0x00440b44u:goto L00440b44;
+case 0x00440b45u:goto L00440b45;
+case 0x00440b46u:goto L00440b46;
+case 0x00440b47u:goto L00440b47;
+case 0x00440b48u:goto L00440b48;
+case 0x00440b49u:goto L00440b49;
+case 0x00440b4au:goto L00440b4a;
+case 0x00440b4bu:goto L00440b4b;
+case 0x00440b4cu:goto L00440b4c;
+case 0x00440b4du:goto L00440b4d;
+case 0x00440b4eu:goto L00440b4e;
+case 0x00440b4fu:goto L00440b4f;
+case 0x00440b50u:goto L00440b50;
+case 0x00440b55u:goto L00440b55;
+case 0x00440b5au:goto L00440b5a;
+case 0x00440b61u:goto L00440b61;
+case 0x00440b62u:goto L00440b62;
+case 0x00440b63u:goto L00440b63;
+case 0x00440b65u:goto L00440b65;
+case 0x00440b66u:goto L00440b66;
+case 0x00440b69u:goto L00440b69;
+case 0x00440b6au:goto L00440b6a;
+case 0x00440b6cu:goto L00440b6c;
+case 0x00440b73u:goto L00440b73;
+case 0x00440b79u:goto L00440b79;
+case 0x00440b7eu:goto L00440b7e;
+case 0x00440b7fu:goto L00440b7f;
+case 0x00440b86u:goto L00440b86;
+case 0x00440b8bu:goto L00440b8b;
+case 0x00440b8cu:goto L00440b8c;
+case 0x00440b8eu:goto L00440b8e;
+case 0x00440b95u:goto L00440b95;
+case 0x00440b96u:goto L00440b96;
+case 0x00440b9bu:goto L00440b9b;
+case 0x00440b9du:goto L00440b9d;
+case 0x00440ba0u:goto L00440ba0;
+case 0x00440ba2u:goto L00440ba2;
+case 0x00440ba4u:goto L00440ba4;
+case 0x00440ba6u:goto L00440ba6;
+case 0x00440babu:goto L00440bab;
+case 0x00440baeu:goto L00440bae;
+case 0x00440bafu:goto L00440baf;
+case 0x00440bb4u:goto L00440bb4;
+case 0x00440bb9u:goto L00440bb9;
+case 0x00440bbau:goto L00440bba;
+case 0x00440bc1u:goto L00440bc1;
+case 0x00440bc6u:goto L00440bc6;
+case 0x00440bc7u:goto L00440bc7;
+case 0x00440bc9u:goto L00440bc9;
+case 0x00440bccu:goto L00440bcc;
+case 0x00440bceu:goto L00440bce;
+case 0x00440bd5u:goto L00440bd5;
+case 0x00440bdau:goto L00440bda;
+case 0x00440bdbu:goto L00440bdb;
+case 0x00440be2u:goto L00440be2;
+case 0x00440be7u:goto L00440be7;
+case 0x00440be8u:goto L00440be8;
+case 0x00440beeu:goto L00440bee;
+case 0x00440bf1u:goto L00440bf1;
+case 0x00440bf8u:goto L00440bf8;
+case 0x00440bf9u:goto L00440bf9;
+case 0x00440bfeu:goto L00440bfe;
+case 0x00440c00u:goto L00440c00;
+case 0x00440c03u:goto L00440c03;
+case 0x00440c05u:goto L00440c05;
+case 0x00440c07u:goto L00440c07;
+case 0x00440c08u:goto L00440c08;
+case 0x00440c09u:goto L00440c09;
+case 0x00440c0au:goto L00440c0a;
+case 0x00440c0cu:goto L00440c0c;
+case 0x00440c0du:goto L00440c0d;
+case 0x00440c13u:goto L00440c13;
+case 0x00440c14u:goto L00440c14;
+case 0x00440c15u:goto L00440c15;
+case 0x00440c1au:goto L00440c1a;
+case 0x00440c1cu:goto L00440c1c;
+case 0x00440c23u:goto L00440c23;
+case 0x00440c26u:goto L00440c26;
+case 0x00440c27u:goto L00440c27;
+case 0x00440c28u:goto L00440c28;
+case 0x00440c29u:goto L00440c29;
+case 0x00440c2eu:goto L00440c2e;
+case 0x00440c2fu:goto L00440c2f;
+case 0x00440c34u:goto L00440c34;
+case 0x00440c3bu:goto L00440c3b;
+case 0x00440c42u:goto L00440c42;
+case 0x00440c49u:goto L00440c49;
+case 0x00440c4cu:goto L00440c4c;
+case 0x00440c4eu:goto L00440c4e;
+case 0x00440c55u:goto L00440c55;
+case 0x00440c5bu:goto L00440c5b;
+case 0x00440c5fu:goto L00440c5f;
+case 0x00440c60u:goto L00440c60;
+case 0x00440c61u:goto L00440c61;
+case 0x00440c66u:goto L00440c66;
+case 0x00440c68u:goto L00440c68;
+case 0x00440c6cu:goto L00440c6c;
+case 0x00440c6fu:goto L00440c6f;
+case 0x00440c71u:goto L00440c71;
+case 0x00440c75u:goto L00440c75;
+case 0x00440c7bu:goto L00440c7b;
+case 0x00440c80u:goto L00440c80;
+case 0x00440c84u:goto L00440c84;
+case 0x00440c86u:goto L00440c86;
+case 0x00440c88u:goto L00440c88;
+case 0x00440c8au:goto L00440c8a;
+case 0x00440c8cu:goto L00440c8c;
+case 0x00440c8eu:goto L00440c8e;
+case 0x00440c90u:goto L00440c90;
+case 0x00440c93u:goto L00440c93;
+case 0x00440c95u:goto L00440c95;
+case 0x00440c98u:goto L00440c98;
+case 0x00440c9au:goto L00440c9a;
+case 0x00440c9du:goto L00440c9d;
+case 0x00440ca0u:goto L00440ca0;
+case 0x00440ca2u:goto L00440ca2;
+case 0x00440ca4u:goto L00440ca4;
+case 0x00440ca6u:goto L00440ca6;
+case 0x00440ca8u:goto L00440ca8;
+case 0x00440caau:goto L00440caa;
+case 0x00440cadu:goto L00440cad;
+case 0x00440cafu:goto L00440caf;
+case 0x00440cb5u:goto L00440cb5;
+case 0x00440cb9u:goto L00440cb9;
+case 0x00440cbdu:goto L00440cbd;
+case 0x00440cbeu:goto L00440cbe;
+case 0x00440cbfu:goto L00440cbf;
+case 0x00440cc4u:goto L00440cc4;
+case 0x00440cc6u:goto L00440cc6;
+case 0x00440ccau:goto L00440cca;
+case 0x00440ccdu:goto L00440ccd;
+case 0x00440ccfu:goto L00440ccf;
+case 0x00440cd5u:goto L00440cd5;
+case 0x00440cd9u:goto L00440cd9;
+case 0x00440cdau:goto L00440cda;
+case 0x00440cdfu:goto L00440cdf;
+case 0x00440ce1u:goto L00440ce1;
+case 0x00440ce5u:goto L00440ce5;
+case 0x00440ce6u:goto L00440ce6;
+case 0x00440ce7u:goto L00440ce7;
+case 0x00440cecu:goto L00440cec;
+case 0x00440ceeu:goto L00440cee;
+case 0x00440cf2u:goto L00440cf2;
+case 0x00440cf5u:goto L00440cf5;
+case 0x00440cf7u:goto L00440cf7;
+case 0x00440cfdu:goto L00440cfd;
+case 0x00440d01u:goto L00440d01;
+case 0x00440d02u:goto L00440d02;
+case 0x00440d07u:goto L00440d07;
+case 0x00440d0bu:goto L00440d0b;
+case 0x00440d12u:goto L00440d12;
+case 0x00440d13u:goto L00440d13;
+case 0x00440d14u:goto L00440d14;
+case 0x00440d19u:goto L00440d19;
+case 0x00440d1bu:goto L00440d1b;
+case 0x00440d1fu:goto L00440d1f;
+case 0x00440d22u:goto L00440d22;
+case 0x00440d24u:goto L00440d24;
+case 0x00440d2au:goto L00440d2a;
+case 0x00440d2eu:goto L00440d2e;
+case 0x00440d2fu:goto L00440d2f;
+case 0x00440d34u:goto L00440d34;
+case 0x00440d37u:goto L00440d37;
+case 0x00440d3eu:goto L00440d3e;
+case 0x00440d43u:goto L00440d43;
+case 0x00440d48u:goto L00440d48;
+case 0x00440d4cu:goto L00440d4c;
+case 0x00440d4eu:goto L00440d4e;
+case 0x00440d50u:goto L00440d50;
+case 0x00440d52u:goto L00440d52;
+case 0x00440d54u:goto L00440d54;
+case 0x00440d56u:goto L00440d56;
+case 0x00440d58u:goto L00440d58;
+case 0x00440d5bu:goto L00440d5b;
+case 0x00440d5du:goto L00440d5d;
+case 0x00440d60u:goto L00440d60;
+case 0x00440d62u:goto L00440d62;
+case 0x00440d65u:goto L00440d65;
+case 0x00440d68u:goto L00440d68;
+case 0x00440d6au:goto L00440d6a;
+case 0x00440d6cu:goto L00440d6c;
+case 0x00440d6eu:goto L00440d6e;
+case 0x00440d70u:goto L00440d70;
+case 0x00440d72u:goto L00440d72;
+case 0x00440d75u:goto L00440d75;
+case 0x00440d77u:goto L00440d77;
+case 0x00440d79u:goto L00440d79;
+case 0x00440d7du:goto L00440d7d;
+case 0x00440d81u:goto L00440d81;
+case 0x00440d82u:goto L00440d82;
+case 0x00440d83u:goto L00440d83;
+case 0x00440d88u:goto L00440d88;
+case 0x00440d8au:goto L00440d8a;
+case 0x00440d8bu:goto L00440d8b;
+case 0x00440d8cu:goto L00440d8c;
+case 0x00440d8eu:goto L00440d8e;
+case 0x00440d91u:goto L00440d91;
+case 0x00440d93u:goto L00440d93;
+case 0x00440d99u:goto L00440d99;
+case 0x00440d9du:goto L00440d9d;
+case 0x00440d9eu:goto L00440d9e;
+case 0x00440da3u:goto L00440da3;
+case 0x00440da8u:goto L00440da8;
+case 0x00440dacu:goto L00440dac;
+case 0x00440dadu:goto L00440dad;
+case 0x00440daeu:goto L00440dae;
+case 0x00440db3u:goto L00440db3;
+case 0x00440db5u:goto L00440db5;
+case 0x00440db9u:goto L00440db9;
+case 0x00440dbcu:goto L00440dbc;
+case 0x00440dbeu:goto L00440dbe;
+case 0x00440dc4u:goto L00440dc4;
+case 0x00440dc8u:goto L00440dc8;
+case 0x00440dc9u:goto L00440dc9;
+case 0x00440dceu:goto L00440dce;
+case 0x00440dd1u:goto L00440dd1;
+case 0x00440dd6u:goto L00440dd6;
+case 0x00440ddbu:goto L00440ddb;
+case 0x00440de0u:goto L00440de0;
+case 0x00440de4u:goto L00440de4;
+case 0x00440de6u:goto L00440de6;
+case 0x00440de8u:goto L00440de8;
+case 0x00440deau:goto L00440dea;
+case 0x00440decu:goto L00440dec;
+case 0x00440deeu:goto L00440dee;
+case 0x00440df0u:goto L00440df0;
+case 0x00440df3u:goto L00440df3;
+case 0x00440df5u:goto L00440df5;
+case 0x00440df8u:goto L00440df8;
+case 0x00440dfau:goto L00440dfa;
+case 0x00440dfdu:goto L00440dfd;
+case 0x00440e00u:goto L00440e00;
+case 0x00440e02u:goto L00440e02;
+case 0x00440e04u:goto L00440e04;
+case 0x00440e06u:goto L00440e06;
+case 0x00440e08u:goto L00440e08;
+case 0x00440e0au:goto L00440e0a;
+case 0x00440e0du:goto L00440e0d;
+case 0x00440e0fu:goto L00440e0f;
+case 0x00440e11u:goto L00440e11;
+case 0x00440e15u:goto L00440e15;
+case 0x00440e19u:goto L00440e19;
+case 0x00440e1au:goto L00440e1a;
+case 0x00440e1bu:goto L00440e1b;
+case 0x00440e20u:goto L00440e20;
+case 0x00440e22u:goto L00440e22;
+case 0x00440e26u:goto L00440e26;
+case 0x00440e29u:goto L00440e29;
+case 0x00440e2bu:goto L00440e2b;
+case 0x00440e31u:goto L00440e31;
+case 0x00440e35u:goto L00440e35;
+case 0x00440e36u:goto L00440e36;
+case 0x00440e3bu:goto L00440e3b;
+case 0x00440e40u:goto L00440e40;
+case 0x00440e44u:goto L00440e44;
+case 0x00440e45u:goto L00440e45;
+case 0x00440e46u:goto L00440e46;
+case 0x00440e4bu:goto L00440e4b;
+case 0x00440e4du:goto L00440e4d;
+case 0x00440e51u:goto L00440e51;
+case 0x00440e54u:goto L00440e54;
+case 0x00440e56u:goto L00440e56;
+case 0x00440e5cu:goto L00440e5c;
+case 0x00440e60u:goto L00440e60;
+case 0x00440e61u:goto L00440e61;
+case 0x00440e66u:goto L00440e66;
+case 0x00440e69u:goto L00440e69;
+case 0x00440e6eu:goto L00440e6e;
+case 0x00440e73u:goto L00440e73;
+case 0x00440e78u:goto L00440e78;
+case 0x00440e7cu:goto L00440e7c;
+case 0x00440e7eu:goto L00440e7e;
+case 0x00440e80u:goto L00440e80;
+case 0x00440e82u:goto L00440e82;
+case 0x00440e84u:goto L00440e84;
+case 0x00440e86u:goto L00440e86;
+case 0x00440e88u:goto L00440e88;
+case 0x00440e8bu:goto L00440e8b;
+case 0x00440e8du:goto L00440e8d;
+case 0x00440e90u:goto L00440e90;
+case 0x00440e92u:goto L00440e92;
+case 0x00440e95u:goto L00440e95;
+case 0x00440e98u:goto L00440e98;
+case 0x00440e9au:goto L00440e9a;
+case 0x00440e9cu:goto L00440e9c;
+case 0x00440e9eu:goto L00440e9e;
+case 0x00440ea0u:goto L00440ea0;
+case 0x00440ea2u:goto L00440ea2;
+case 0x00440ea5u:goto L00440ea5;
+case 0x00440ea7u:goto L00440ea7;
+case 0x00440ea9u:goto L00440ea9;
+case 0x00440eadu:goto L00440ead;
+case 0x00440eb1u:goto L00440eb1;
+case 0x00440eb2u:goto L00440eb2;
+case 0x00440eb3u:goto L00440eb3;
+case 0x00440eb8u:goto L00440eb8;
+case 0x00440ebau:goto L00440eba;
+case 0x00440ebeu:goto L00440ebe;
+case 0x00440ec1u:goto L00440ec1;
+case 0x00440ec3u:goto L00440ec3;
+case 0x00440ec9u:goto L00440ec9;
+case 0x00440ecdu:goto L00440ecd;
+case 0x00440eceu:goto L00440ece;
+case 0x00440ed3u:goto L00440ed3;
+case 0x00440ed4u:goto L00440ed4;
+case 0x00440ed9u:goto L00440ed9;
+case 0x00440edcu:goto L00440edc;
+case 0x00440ee1u:goto L00440ee1;
+case 0x00440ee6u:goto L00440ee6;
+case 0x00440eeau:goto L00440eea;
+case 0x00440eecu:goto L00440eec;
+case 0x00440eeeu:goto L00440eee;
+case 0x00440ef0u:goto L00440ef0;
+case 0x00440ef2u:goto L00440ef2;
+case 0x00440ef4u:goto L00440ef4;
+case 0x00440ef6u:goto L00440ef6;
+case 0x00440ef9u:goto L00440ef9;
+case 0x00440efbu:goto L00440efb;
+case 0x00440efeu:goto L00440efe;
+case 0x00440f00u:goto L00440f00;
+case 0x00440f03u:goto L00440f03;
+case 0x00440f06u:goto L00440f06;
+case 0x00440f08u:goto L00440f08;
+case 0x00440f0au:goto L00440f0a;
+case 0x00440f0cu:goto L00440f0c;
+case 0x00440f0eu:goto L00440f0e;
+case 0x00440f10u:goto L00440f10;
+case 0x00440f13u:goto L00440f13;
+case 0x00440f15u:goto L00440f15;
+case 0x00440f17u:goto L00440f17;
+case 0x00440f1bu:goto L00440f1b;
+case 0x00440f1fu:goto L00440f1f;
+case 0x00440f20u:goto L00440f20;
+case 0x00440f21u:goto L00440f21;
+case 0x00440f26u:goto L00440f26;
+case 0x00440f28u:goto L00440f28;
+case 0x00440f2cu:goto L00440f2c;
+case 0x00440f2fu:goto L00440f2f;
+case 0x00440f31u:goto L00440f31;
+case 0x00440f37u:goto L00440f37;
+case 0x00440f3bu:goto L00440f3b;
+case 0x00440f3cu:goto L00440f3c;
+case 0x00440f41u:goto L00440f41;
+case 0x00440f42u:goto L00440f42;
+case 0x00440f47u:goto L00440f47;
+case 0x00440f4au:goto L00440f4a;
+case 0x00440f4fu:goto L00440f4f;
+case 0x00440f54u:goto L00440f54;
+case 0x00440f58u:goto L00440f58;
+case 0x00440f5au:goto L00440f5a;
+case 0x00440f5cu:goto L00440f5c;
+case 0x00440f5eu:goto L00440f5e;
+case 0x00440f60u:goto L00440f60;
+case 0x00440f62u:goto L00440f62;
+case 0x00440f64u:goto L00440f64;
+case 0x00440f67u:goto L00440f67;
+case 0x00440f69u:goto L00440f69;
+case 0x00440f6cu:goto L00440f6c;
+case 0x00440f6eu:goto L00440f6e;
+case 0x00440f71u:goto L00440f71;
+case 0x00440f74u:goto L00440f74;
+case 0x00440f76u:goto L00440f76;
+case 0x00440f78u:goto L00440f78;
+case 0x00440f7au:goto L00440f7a;
+case 0x00440f7cu:goto L00440f7c;
+case 0x00440f7eu:goto L00440f7e;
+case 0x00440f81u:goto L00440f81;
+case 0x00440f83u:goto L00440f83;
+case 0x00440f85u:goto L00440f85;
+case 0x00440f89u:goto L00440f89;
+case 0x00440f8du:goto L00440f8d;
+case 0x00440f8eu:goto L00440f8e;
+case 0x00440f8fu:goto L00440f8f;
+case 0x00440f94u:goto L00440f94;
+case 0x00440f96u:goto L00440f96;
+case 0x00440f9au:goto L00440f9a;
+case 0x00440f9du:goto L00440f9d;
+case 0x00440f9fu:goto L00440f9f;
+case 0x00440fa5u:goto L00440fa5;
+case 0x00440fa9u:goto L00440fa9;
+case 0x00440faau:goto L00440faa;
+case 0x00440fafu:goto L00440faf;
+case 0x00440fb0u:goto L00440fb0;
+case 0x00440fb5u:goto L00440fb5;
+case 0x00440fb8u:goto L00440fb8;
+case 0x00440fbdu:goto L00440fbd;
+case 0x00440fc2u:goto L00440fc2;
+case 0x00440fc6u:goto L00440fc6;
+case 0x00440fc8u:goto L00440fc8;
+case 0x00440fcau:goto L00440fca;
+case 0x00440fccu:goto L00440fcc;
+case 0x00440fceu:goto L00440fce;
+case 0x00440fd0u:goto L00440fd0;
+case 0x00440fd2u:goto L00440fd2;
+case 0x00440fd5u:goto L00440fd5;
+case 0x00440fd7u:goto L00440fd7;
+case 0x00440fdau:goto L00440fda;
+case 0x00440fdcu:goto L00440fdc;
+case 0x00440fdfu:goto L00440fdf;
+case 0x00440fe2u:goto L00440fe2;
+case 0x00440fe4u:goto L00440fe4;
+case 0x00440fe6u:goto L00440fe6;
+case 0x00440fe8u:goto L00440fe8;
+case 0x00440feau:goto L00440fea;
+case 0x00440fecu:goto L00440fec;
+case 0x00440fefu:goto L00440fef;
+case 0x00440ff1u:goto L00440ff1;
+case 0x00440ff7u:goto L00440ff7;
+case 0x00440ffbu:goto L00440ffb;
+case 0x00440fffu:goto L00440fff;
+default:full_stop(cpu.eip,"instruction address not in static map");return n;}
+L00440000:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440000u,"\xe8\x2b\x73\xff\xff",5),0)){
+if(full_patch_step(0x00440000u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440005u;
+uint32_t target=0x00437330u;
+push32(0x00440005u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440005:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440005u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440005u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440008u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440008;
+}
+L00440008:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440008u,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x00440008u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044000bu;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044000b;
+}
+L0044000b:{ /* jne 0x4401ca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044000bu,"\x0f\x85\xb9\x01\x00\x00",6),0)){
+if(full_patch_step(0x0044000bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440011u;
+if(cond(5))cpu.eip=0x004401cau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401cau)goto L004401ca;
+goto L00440011;
+}
+L00440011:{ /* call 0x458210 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440011u,"\xe8\xfa\x81\x01\x00",5),0)){
+if(full_patch_step(0x00440011u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440016u;
+uint32_t target=0x00458210u;
+push32(0x00440016u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440016:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440016u,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x00440016u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044001bu;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044001b;
+}
+L0044001b:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044001bu,"\xc3",1),0)){
+if(full_patch_step(0x0044001bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044001cu;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L0044001c:{ /* push 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044001cu,"\x6a\x02",2),0)){
+if(full_patch_step(0x0044001cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044001eu;
+uint32_t v=0x00000002u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044001e;
+}
+L0044001e:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044001eu,"\xe8\x0d\x73\xff\xff",5),0)){
+if(full_patch_step(0x0044001eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440023u;
+uint32_t target=0x00437330u;
+push32(0x00440023u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440023:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440023u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440023u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440026u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440026;
+}
+L00440026:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440026u,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x00440026u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440029u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440029;
+}
+L00440029:{ /* jne 0x440042 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440029u,"\x75\x17",2),0)){
+if(full_patch_step(0x00440029u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044002bu;
+if(cond(5))cpu.eip=0x00440042u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440042u)goto L00440042;
+goto L0044002b;
+}
+L0044002b:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044002bu,"\x6a\x00",2),0)){
+if(full_patch_step(0x0044002bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044002du;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044002d;
+}
+L0044002d:{ /* call 0x439580 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044002du,"\xe8\x4e\x95\xff\xff",5),0)){
+if(full_patch_step(0x0044002du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440032u;
+uint32_t target=0x00439580u;
+push32(0x00440032u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440032:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440032u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440032u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440035u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440035;
+}
+L00440035:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440035u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440035u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440037u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440037;
+}
+L00440037:{ /* je 0x4401c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440037u,"\x0f\x84\x83\x01\x00\x00",6),0)){
+if(full_patch_step(0x00440037u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044003du;
+if(cond(4))cpu.eip=0x004401c0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401c0u)goto L004401c0;
+goto L0044003d;
+}
+L0044003d:{ /* call 0x40f9b0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044003du,"\xe8\x6e\xf9\xfc\xff",5),0)){
+if(full_patch_step(0x0044003du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440042u;
+uint32_t target=0x0040f9b0u;
+push32(0x00440042u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440042:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440042u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440042u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440044u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440044;
+}
+L00440044:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440044u,"\xe8\xe7\x72\xff\xff",5),0)){
+if(full_patch_step(0x00440044u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440049u;
+uint32_t target=0x00437330u;
+push32(0x00440049u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440048:{ /* inc dword ptr [ebx - 0x77cfb3c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440048u,"\xff\x83\xc4\x04\x83\xf8",6),0)){
+if(full_patch_step(0x00440048u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044004eu;
+uint32_t ea=(uint32_t)(0xf88304c4u+cpu.r[3]*1u);
+wrm(4,ea,incdec(0,rdm(4,ea),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044004e;
+}
+L00440049:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440049u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440049u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044004cu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044004c;
+}
+L0044004c:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044004cu,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x0044004cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044004fu;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044004f;
+}
+L0044004e:{ /* add dword ptr [ebp + 0x31], esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044004eu,"\x01\x75\x31",3),0)){
+if(full_patch_step(0x0044004eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440051u;
+uint32_t ea=(uint32_t)(0x00000031u+cpu.r[5]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,6);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440051;
+}
+L0044004f:{ /* jne 0x440082 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044004fu,"\x75\x31",2),0)){
+if(full_patch_step(0x0044004fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440051u;
+if(cond(5))cpu.eip=0x00440082u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440082u)goto L00440082;
+goto L00440051;
+}
+L00440051:{ /* call 0x442070 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440051u,"\xe8\x1a\x20\x00\x00",5),0)){
+if(full_patch_step(0x00440051u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440056u;
+uint32_t target=0x00442070u;
+push32(0x00440056u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440056:{ /* sub eax, 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440056u,"\x83\xe8\x00",3),0)){
+if(full_patch_step(0x00440056u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440059u;
+uint32_t a=getreg(4,0),b=0x00000000u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440059;
+}
+L00440059:{ /* je 0x4401c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440059u,"\x0f\x84\x61\x01\x00\x00",6),0)){
+if(full_patch_step(0x00440059u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044005fu;
+if(cond(4))cpu.eip=0x004401c0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401c0u)goto L004401c0;
+goto L0044005f;
+}
+L0044005f:{ /* sub eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044005fu,"\x83\xe8\x02",3),0)){
+if(full_patch_step(0x0044005fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440062u;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440062;
+}
+L00440062:{ /* je 0x440073 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440062u,"\x74\x0f",2),0)){
+if(full_patch_step(0x00440062u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440064u;
+if(cond(4))cpu.eip=0x00440073u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440073u)goto L00440073;
+goto L00440064;
+}
+L00440064:{ /* dec eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440064u,"\x48",1),0)){
+if(full_patch_step(0x00440064u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440065u;
+setreg(4,0,incdec(1,getreg(4,0),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440065;
+}
+L00440065:{ /* jne 0x440082 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440065u,"\x75\x1b",2),0)){
+if(full_patch_step(0x00440065u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440067u;
+if(cond(5))cpu.eip=0x00440082u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440082u)goto L00440082;
+goto L00440067;
+}
+L00440067:{ /* mov dword ptr [0xbc91a4], 7 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440067u,"\xc7\x05\xa4\x91\xbc\x00\x07\x00\x00\x00",10),0)){
+if(full_patch_step(0x00440067u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440071u;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,0x00000007u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440071;
+}
+L00440071:{ /* jmp 0x44007d */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440071u,"\xeb\x0a",2),0)){
+if(full_patch_step(0x00440071u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440073u;
+uint32_t target=0x0044007du;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044007d;
+}
+L00440073:{ /* mov dword ptr [0xbc91a4], 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440073u,"\xc7\x05\xa4\x91\xbc\x00\x04\x00\x00\x00",10),0)){
+if(full_patch_step(0x00440073u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044007du;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,0x00000004u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044007d;
+}
+L0044007d:{ /* call 0x4422f0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044007du,"\xe8\x6e\x22\x00\x00",5),0)){
+if(full_patch_step(0x0044007du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440082u;
+uint32_t target=0x004422f0u;
+push32(0x00440082u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440082:{ /* call 0x467350 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440082u,"\xe8\xc9\x72\x02\x00",5),0)){
+if(full_patch_step(0x00440082u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440087u;
+uint32_t target=0x00467350u;
+push32(0x00440087u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440087:{ /* push 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440087u,"\x6a\x01",2),0)){
+if(full_patch_step(0x00440087u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440089u;
+uint32_t v=0x00000001u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440089;
+}
+L00440089:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440089u,"\xe8\xa2\x72\xff\xff",5),0)){
+if(full_patch_step(0x00440089u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044008eu;
+uint32_t target=0x00437330u;
+push32(0x0044008eu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044008e:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044008eu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044008eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440091u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440091;
+}
+L00440091:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440091u,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x00440091u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440094u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440094;
+}
+L00440094:{ /* jne 0x4401ca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440094u,"\x0f\x85\x30\x01\x00\x00",6),0)){
+if(full_patch_step(0x00440094u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044009au;
+if(cond(5))cpu.eip=0x004401cau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401cau)goto L004401ca;
+goto L0044009a;
+}
+L0044009a:{ /* call 0x4422f0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044009au,"\xe8\x51\x22\x00\x00",5),0)){
+if(full_patch_step(0x0044009au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044009fu;
+uint32_t target=0x004422f0u;
+push32(0x0044009fu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044009f:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044009fu,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x0044009fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400a4u;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400a4;
+}
+L004400a4:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400a4u,"\xc3",1),0)){
+if(full_patch_step(0x004400a4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400a5u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004400a5:{ /* push 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400a5u,"\x6a\x02",2),0)){
+if(full_patch_step(0x004400a5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400a7u;
+uint32_t v=0x00000002u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400a7;
+}
+L004400a7:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400a7u,"\xe8\x84\x72\xff\xff",5),0)){
+if(full_patch_step(0x004400a7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400acu;
+uint32_t target=0x00437330u;
+push32(0x004400acu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004400ac:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400acu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x004400acu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400afu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400af;
+}
+L004400af:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400afu,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x004400afu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400b2u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400b2;
+}
+L004400b2:{ /* jne 0x4400cb */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400b2u,"\x75\x17",2),0)){
+if(full_patch_step(0x004400b2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400b4u;
+if(cond(5))cpu.eip=0x004400cbu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004400cbu)goto L004400cb;
+goto L004400b4;
+}
+L004400b4:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400b4u,"\x6a\x00",2),0)){
+if(full_patch_step(0x004400b4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400b6u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400b6;
+}
+L004400b6:{ /* call 0x439580 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400b6u,"\xe8\xc5\x94\xff\xff",5),0)){
+if(full_patch_step(0x004400b6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400bbu;
+uint32_t target=0x00439580u;
+push32(0x004400bbu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004400bb:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400bbu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x004400bbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400beu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400be;
+}
+L004400bc:{ /* les eax, ptr [eax*4 - 0x57bf040] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400bcu,"\xc4\x04\x85\xc0\x0f\x84\xfa",7),0)){
+if(full_patch_step(0x004400bcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400c3u;
+full_stop(0x004400bcu,"unsupported core opcode c4");return n;}
+L004400be:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400beu,"\x85\xc0",2),0)){
+if(full_patch_step(0x004400beu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400c0u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400c0;
+}
+L004400c0:{ /* je 0x4401c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400c0u,"\x0f\x84\xfa\x00\x00\x00",6),0)){
+if(full_patch_step(0x004400c0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400c6u;
+if(cond(4))cpu.eip=0x004401c0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401c0u)goto L004401c0;
+goto L004400c6;
+}
+L004400c3:{ /* add byte ptr [eax], al */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400c3u,"\x00\x00",2),0)){
+if(full_patch_step(0x004400c3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400c5u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,0);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400c5;
+}
+L004400c5:{ /* add al, ch */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400c5u,"\x00\xe8",2),0)){
+if(full_patch_step(0x004400c5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400c7u;
+uint32_t a=getreg(1,0),b=getreg(1,5);
+uint32_t r=ALU(0,a,b,1);
+setreg(1,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400c7;
+}
+L004400c6:{ /* call 0x40f9b0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400c6u,"\xe8\xe5\xf8\xfc\xff",5),0)){
+if(full_patch_step(0x004400c6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400cbu;
+uint32_t target=0x0040f9b0u;
+push32(0x004400cbu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004400c7:{ /* in eax, 0xf8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400c7u,"\xe5\xf8",2),0)){
+if(full_patch_step(0x004400c7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400c9u;
+full_stop(0x004400c7u,"unsupported core opcode e5");return n;}
+L004400c9:{ /* cld  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400c9u,"\xfc",1),0)){
+if(full_patch_step(0x004400c9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400cau;
+cpu.DF=0;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400ca;
+}
+L004400ca:{ /* jmp ptr [edx] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400cau,"\xff\x6a\x00",3),0)){
+if(full_patch_step(0x004400cau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400cdu;
+full_stop(0x004400cau,"unsupported far/invalid FF form");return n;}
+L004400cb:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400cbu,"\x6a\x00",2),0)){
+if(full_patch_step(0x004400cbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400cdu;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400cd;
+}
+L004400cd:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400cdu,"\xe8\x5e\x72\xff\xff",5),0)){
+if(full_patch_step(0x004400cdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400d2u;
+uint32_t target=0x00437330u;
+push32(0x004400d2u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004400d2:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400d2u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x004400d2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400d5u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400d5;
+}
+L004400d5:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400d5u,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x004400d5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400d8u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400d8;
+}
+L004400d8:{ /* jne 0x440110 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400d8u,"\x75\x36",2),0)){
+if(full_patch_step(0x004400d8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400dau;
+if(cond(5))cpu.eip=0x00440110u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440110u)goto L00440110;
+goto L004400da;
+}
+L004400da:{ /* call 0x454f60 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400dau,"\xe8\x81\x4e\x01\x00",5),0)){
+if(full_patch_step(0x004400dau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400dfu;
+uint32_t target=0x00454f60u;
+push32(0x004400dfu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004400df:{ /* sub eax, 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400dfu,"\x83\xe8\x00",3),0)){
+if(full_patch_step(0x004400dfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400e2u;
+uint32_t a=getreg(4,0),b=0x00000000u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400e2;
+}
+L004400e2:{ /* je 0x4401c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400e2u,"\x0f\x84\xd8\x00\x00\x00",6),0)){
+if(full_patch_step(0x004400e2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400e8u;
+if(cond(4))cpu.eip=0x004401c0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401c0u)goto L004401c0;
+goto L004400e8;
+}
+L004400e8:{ /* sub eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400e8u,"\x83\xe8\x02",3),0)){
+if(full_patch_step(0x004400e8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400ebu;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400eb;
+}
+L004400eb:{ /* je 0x4400fc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400ebu,"\x74\x0f",2),0)){
+if(full_patch_step(0x004400ebu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400edu;
+if(cond(4))cpu.eip=0x004400fcu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004400fcu)goto L004400fc;
+goto L004400ed;
+}
+L004400ed:{ /* dec eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400edu,"\x48",1),0)){
+if(full_patch_step(0x004400edu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400eeu;
+setreg(4,0,incdec(1,getreg(4,0),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400ee;
+}
+L004400ee:{ /* jne 0x440110 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400eeu,"\x75\x20",2),0)){
+if(full_patch_step(0x004400eeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400f0u;
+if(cond(5))cpu.eip=0x00440110u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440110u)goto L00440110;
+goto L004400f0;
+}
+L004400f0:{ /* mov dword ptr [0xbc91a4], 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400f0u,"\xc7\x05\xa4\x91\xbc\x00\x02\x00\x00\x00",10),0)){
+if(full_patch_step(0x004400f0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400fau;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,0x00000002u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004400fa;
+}
+L004400fa:{ /* jmp 0x440106 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400fau,"\xeb\x0a",2),0)){
+if(full_patch_step(0x004400fau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004400fcu;
+uint32_t target=0x00440106u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440106;
+}
+L004400fc:{ /* mov dword ptr [0xbc91a4], 0xb */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004400fcu,"\xc7\x05\xa4\x91\xbc\x00\x0b\x00\x00\x00",10),0)){
+if(full_patch_step(0x004400fcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440106u;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,0x0000000bu);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440106;
+}
+L00440106:{ /* push 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440106u,"\x6a\x01",2),0)){
+if(full_patch_step(0x00440106u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440108u;
+uint32_t v=0x00000001u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440108;
+}
+L00440108:{ /* call 0x437380 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440108u,"\xe8\x73\x72\xff\xff",5),0)){
+if(full_patch_step(0x00440108u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044010du;
+uint32_t target=0x00437380u;
+push32(0x0044010du);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044010d:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044010du,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044010du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440110u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440110;
+}
+L00440110:{ /* call 0x467350 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440110u,"\xe8\x3b\x72\x02\x00",5),0)){
+if(full_patch_step(0x00440110u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440115u;
+uint32_t target=0x00467350u;
+push32(0x00440115u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440115:{ /* push 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440115u,"\x6a\x01",2),0)){
+if(full_patch_step(0x00440115u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440117u;
+uint32_t v=0x00000001u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440117;
+}
+L00440117:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440117u,"\xe8\x14\x72\xff\xff",5),0)){
+if(full_patch_step(0x00440117u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044011cu;
+uint32_t target=0x00437330u;
+push32(0x0044011cu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044011c:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044011cu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044011cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044011fu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044011f;
+}
+L0044011f:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044011fu,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x0044011fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440122u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440122;
+}
+L00440122:{ /* jne 0x4401ca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440122u,"\x0f\x85\xa2\x00\x00\x00",6),0)){
+if(full_patch_step(0x00440122u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440128u;
+if(cond(5))cpu.eip=0x004401cau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401cau)goto L004401ca;
+goto L00440128;
+}
+L00440128:{ /* call 0x455730 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440128u,"\xe8\x03\x56\x01\x00",5),0)){
+if(full_patch_step(0x00440128u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044012du;
+uint32_t target=0x00455730u;
+push32(0x0044012du);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044012d:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044012du,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x0044012du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440132u;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440132;
+}
+L00440132:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440132u,"\xc3",1),0)){
+if(full_patch_step(0x00440132u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440133u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440133:{ /* push 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440133u,"\x6a\x02",2),0)){
+if(full_patch_step(0x00440133u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440135u;
+uint32_t v=0x00000002u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440135;
+}
+L00440135:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440135u,"\xe8\xf6\x71\xff\xff",5),0)){
+if(full_patch_step(0x00440135u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044013au;
+uint32_t target=0x00437330u;
+push32(0x0044013au);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044013a:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044013au,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044013au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044013du;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044013d;
+}
+L0044013d:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044013du,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x0044013du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440140u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440140;
+}
+L00440140:{ /* jne 0x440155 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440140u,"\x75\x13",2),0)){
+if(full_patch_step(0x00440140u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440142u;
+if(cond(5))cpu.eip=0x00440155u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440155u)goto L00440155;
+goto L00440142;
+}
+L00440142:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440142u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440142u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440144u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440144;
+}
+L00440144:{ /* call 0x439580 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440144u,"\xe8\x37\x94\xff\xff",5),0)){
+if(full_patch_step(0x00440144u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440149u;
+uint32_t target=0x00439580u;
+push32(0x00440149u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440149:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440149u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440149u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044014cu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044014c;
+}
+L0044014c:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044014cu,"\x85\xc0",2),0)){
+if(full_patch_step(0x0044014cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044014eu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044014e;
+}
+L0044014e:{ /* je 0x4401c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044014eu,"\x74\x70",2),0)){
+if(full_patch_step(0x0044014eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440150u;
+if(cond(4))cpu.eip=0x004401c0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401c0u)goto L004401c0;
+goto L00440150;
+}
+L00440150:{ /* call 0x40f9b0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440150u,"\xe8\x5b\xf8\xfc\xff",5),0)){
+if(full_patch_step(0x00440150u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440155u;
+uint32_t target=0x0040f9b0u;
+push32(0x00440155u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440155:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440155u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440155u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440157u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440157;
+}
+L00440157:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440157u,"\xe8\xd4\x71\xff\xff",5),0)){
+if(full_patch_step(0x00440157u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044015cu;
+uint32_t target=0x00437330u;
+push32(0x0044015cu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044015c:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044015cu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044015cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044015fu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044015f;
+}
+L0044015f:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044015fu,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x0044015fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440162u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440162;
+}
+L00440162:{ /* jne 0x440182 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440162u,"\x75\x1e",2),0)){
+if(full_patch_step(0x00440162u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440164u;
+if(cond(5))cpu.eip=0x00440182u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440182u)goto L00440182;
+goto L00440164;
+}
+L00440164:{ /* call 0x424a50 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440164u,"\xe8\xe7\x48\xfe\xff",5),0)){
+if(full_patch_step(0x00440164u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440169u;
+uint32_t target=0x00424a50u;
+push32(0x00440169u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440169:{ /* sub eax, 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440169u,"\x83\xe8\x00",3),0)){
+if(full_patch_step(0x00440169u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044016cu;
+uint32_t a=getreg(4,0),b=0x00000000u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044016c;
+}
+L0044016c:{ /* je 0x4401c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044016cu,"\x74\x52",2),0)){
+if(full_patch_step(0x0044016cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044016eu;
+if(cond(4))cpu.eip=0x004401c0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401c0u)goto L004401c0;
+goto L0044016e;
+}
+L0044016e:{ /* sub eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044016eu,"\x83\xe8\x02",3),0)){
+if(full_patch_step(0x0044016eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440171u;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440171;
+}
+L00440171:{ /* jne 0x440182 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440171u,"\x75\x0f",2),0)){
+if(full_patch_step(0x00440171u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440173u;
+if(cond(5))cpu.eip=0x00440182u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440182u)goto L00440182;
+goto L00440173;
+}
+L00440173:{ /* mov dword ptr [0xbc91a4], 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440173u,"\xc7\x05\xa4\x91\xbc\x00\x02\x00\x00\x00",10),0)){
+if(full_patch_step(0x00440173u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044017du;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,0x00000002u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044017d;
+}
+L0044017d:{ /* call 0x424ac0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044017du,"\xe8\x3e\x49\xfe\xff",5),0)){
+if(full_patch_step(0x0044017du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440182u;
+uint32_t target=0x00424ac0u;
+push32(0x00440182u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440182:{ /* call 0x467350 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440182u,"\xe8\xc9\x71\x02\x00",5),0)){
+if(full_patch_step(0x00440182u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440187u;
+uint32_t target=0x00467350u;
+push32(0x00440187u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440187:{ /* push 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440187u,"\x6a\x01",2),0)){
+if(full_patch_step(0x00440187u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440189u;
+uint32_t v=0x00000001u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440189;
+}
+L00440189:{ /* call 0x437330 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440189u,"\xe8\xa2\x71\xff\xff",5),0)){
+if(full_patch_step(0x00440189u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044018eu;
+uint32_t target=0x00437330u;
+push32(0x0044018eu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044018e:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044018eu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044018eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440191u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440191;
+}
+L00440191:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440191u,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x00440191u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440194u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440194;
+}
+L00440194:{ /* jne 0x4401ca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440194u,"\x75\x34",2),0)){
+if(full_patch_step(0x00440194u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440196u;
+if(cond(5))cpu.eip=0x004401cau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401cau)goto L004401ca;
+goto L00440196;
+}
+L00440196:{ /* call 0x424ac0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440196u,"\xe8\x25\x49\xfe\xff",5),0)){
+if(full_patch_step(0x00440196u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044019bu;
+uint32_t target=0x00424ac0u;
+push32(0x0044019bu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044019b:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044019bu,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x0044019bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401a0u;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401a0;
+}
+L004401a0:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401a0u,"\xc3",1),0)){
+if(full_patch_step(0x004401a0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401a1u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004401a1:{ /* call 0x43e9f0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401a1u,"\xe8\x4a\xe8\xff\xff",5),0)){
+if(full_patch_step(0x004401a1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401a6u;
+uint32_t target=0x0043e9f0u;
+push32(0x004401a6u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004401a6:{ /* sub eax, 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401a6u,"\x83\xe8\x00",3),0)){
+if(full_patch_step(0x004401a6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401a9u;
+uint32_t a=getreg(4,0),b=0x00000000u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401a9;
+}
+L004401a9:{ /* je 0x4401c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401a9u,"\x74\x15",2),0)){
+if(full_patch_step(0x004401a9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401abu;
+if(cond(4))cpu.eip=0x004401c0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401c0u)goto L004401c0;
+goto L004401ab;
+}
+L004401ab:{ /* sub eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401abu,"\x83\xe8\x02",3),0)){
+if(full_patch_step(0x004401abu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401aeu;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401ae;
+}
+L004401ae:{ /* jne 0x4401ca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401aeu,"\x75\x1a",2),0)){
+if(full_patch_step(0x004401aeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401b0u;
+if(cond(5))cpu.eip=0x004401cau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004401cau)goto L004401ca;
+goto L004401b0;
+}
+L004401b0:{ /* mov dword ptr [0xbc91a4], 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401b0u,"\xc7\x05\xa4\x91\xbc\x00\x02\x00\x00\x00",10),0)){
+if(full_patch_step(0x004401b0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401bau;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,0x00000002u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401ba;
+}
+L004401ba:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401bau,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x004401bau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401bfu;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401bf;
+}
+L004401bf:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401bfu,"\xc3",1),0)){
+if(full_patch_step(0x004401bfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401c0u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004401c0:{ /* mov dword ptr [0xbc91a4], 0xff */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401c0u,"\xc7\x05\xa4\x91\xbc\x00\xff\x00\x00\x00",10),0)){
+if(full_patch_step(0x004401c0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401cau;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,0x000000ffu);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401ca;
+}
+L004401ca:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401cau,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x004401cau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401cfu;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401cf;
+}
+L004401cf:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401cfu,"\xc3",1),0)){
+if(full_patch_step(0x004401cfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401d0u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004401d1:{ /* cli  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401d1u,"\xfa",1),0)){
+if(full_patch_step(0x004401d1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401d2u;
+full_stop(0x004401d1u,"unsupported core opcode fa");return n;}
+L004401d2:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401d2u,"\x43",1),0)){
+if(full_patch_step(0x004401d2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401d3u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401d3;
+}
+L004401d3:{ /* add dl, cl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401d3u,"\x00\xca",2),0)){
+if(full_patch_step(0x004401d3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401d5u;
+uint32_t a=getreg(1,2),b=getreg(1,1);
+uint32_t r=ALU(0,a,b,1);
+setreg(1,2,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401d5;
+}
+L004401d5:{ /* add dword ptr [eax + eax - 0x66], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401d5u,"\x01\x44\x00\x9a",4),0)){
+if(full_patch_step(0x004401d5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401d9u;
+uint32_t ea=(uint32_t)(0xffffff9au+cpu.r[0]*1u+cpu.r[0]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401d9;
+}
+L004401d9:{ /* sti  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401d9u,"\xfb",1),0)){
+if(full_patch_step(0x004401d9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401dau;
+full_stop(0x004401d9u,"unsupported core opcode fb");return n;}
+L004401da:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401dau,"\x43",1),0)){
+if(full_patch_step(0x004401dau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401dbu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401db;
+}
+L004401db:{ /* add byte ptr [ebp - 0x36ffbc00], ah */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401dbu,"\x00\xa5\x00\x44\x00\xc9",6),0)){
+if(full_patch_step(0x004401dbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401e1u;
+uint32_t ea=(uint32_t)(0xc9004400u+cpu.r[5]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,4);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401e1;
+}
+L004401e1:{ /* std  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401e1u,"\xfd",1),0)){
+if(full_patch_step(0x004401e1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401e2u;
+cpu.DF=1;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401e2;
+}
+L004401e2:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401e2u,"\x43",1),0)){
+if(full_patch_step(0x004401e2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401e3u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401e3;
+}
+L004401e3:{ /* add dl, cl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401e3u,"\x00\xca",2),0)){
+if(full_patch_step(0x004401e3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401e5u;
+uint32_t a=getreg(1,2),b=getreg(1,1);
+uint32_t r=ALU(0,a,b,1);
+setreg(1,2,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401e5;
+}
+L004401e5:{ /* add dword ptr [eax + eax + 0x75], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401e5u,"\x01\x44\x00\x75",4),0)){
+if(full_patch_step(0x004401e5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401e9u;
+uint32_t ea=(uint32_t)(0x00000075u+cpu.r[0]*1u+cpu.r[0]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401e9;
+}
+L004401e9:{ /* inc byte ptr [ebx] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401e9u,"\xfe\x43\x00",3),0)){
+if(full_patch_step(0x004401e9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401ecu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[3]*1u);
+wrm(1,ea,incdec(0,rdm(1,ea),1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401ec;
+}
+L004401ec:{ /* add bh, bh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401ecu,"\x02\xff",2),0)){
+if(full_patch_step(0x004401ecu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401eeu;
+uint32_t a=getreg(1,7),b=getreg(1,7);
+uint32_t r=ALU(0,a,b,1);
+setreg(1,7,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401ee;
+}
+L004401ee:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401eeu,"\x43",1),0)){
+if(full_patch_step(0x004401eeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401efu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401ef;
+}
+L004401ef:{ /* add byte ptr [edi - 0x35ffbc01], cl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401efu,"\x00\x8f\xff\x43\x00\xca",6),0)){
+if(full_patch_step(0x004401efu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401f5u;
+uint32_t ea=(uint32_t)(0xca0043ffu+cpu.r[7]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,1);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401f5;
+}
+L004401f5:{ /* add dword ptr [eax + eax + 0x1c], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401f5u,"\x01\x44\x00\x1c",4),0)){
+if(full_patch_step(0x004401f5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401f9u;
+uint32_t ea=(uint32_t)(0x0000001cu+cpu.r[0]*1u+cpu.r[0]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401f9;
+}
+L004401f9:{ /* add byte ptr [eax + eax + 0x7f], al */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401f9u,"\x00\x44\x00\x7f",4),0)){
+if(full_patch_step(0x004401f9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401fdu;
+uint32_t ea=(uint32_t)(0x0000007fu+cpu.r[0]*1u+cpu.r[0]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,0);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401fd;
+}
+L004401fd:{ /* cld  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401fdu,"\xfc",1),0)){
+if(full_patch_step(0x004401fdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401feu;
+cpu.DF=0;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401fe;
+}
+L004401fe:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401feu,"\x43",1),0)){
+if(full_patch_step(0x004401feu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004401ffu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004401ff;
+}
+L004401ff:{ /* add byte ptr [ecx + 0x17004401], ah */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004401ffu,"\x00\xa1\x01\x44\x00\x17",6),0)){
+if(full_patch_step(0x004401ffu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440205u;
+uint32_t ea=(uint32_t)(0x17004401u+cpu.r[1]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,4);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440205;
+}
+L00440205:{ /* std  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440205u,"\xfd",1),0)){
+if(full_patch_step(0x00440205u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440206u;
+cpu.DF=1;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440206;
+}
+L00440206:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440206u,"\x43",1),0)){
+if(full_patch_step(0x00440206u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440207u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440207;
+}
+L00440207:{ /* add byte ptr [ebx], dh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440207u,"\x00\x33",2),0)){
+if(full_patch_step(0x00440207u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440209u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[3]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,6);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440209;
+}
+L00440209:{ /* add dword ptr [eax + eax - 0x40], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440209u,"\x01\x44\x00\xc0",4),0)){
+if(full_patch_step(0x00440209u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044020du;
+uint32_t ea=(uint32_t)(0xffffffc0u+cpu.r[0]*1u+cpu.r[0]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044020d;
+}
+L0044020c:{ /* rol byte ptr [ecx], 0x44 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044020cu,"\xc0\x01\x44",3),0)){
+if(full_patch_step(0x0044020cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044020fu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[1]*1u);
+wrm(1,ea,shiftop(0,rdm(1,ea),0x00000044u,1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044020f;
+}
+L0044020d:{ /* add dword ptr [eax + eax + 0x77], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044020du,"\x01\x44\x00\x77",4),0)){
+if(full_patch_step(0x0044020du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440211u;
+uint32_t ea=(uint32_t)(0x00000077u+cpu.r[0]*1u+cpu.r[0]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440211;
+}
+L0044020f:{ /* add byte ptr [edi - 5], dh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044020fu,"\x00\x77\xfb",3),0)){
+if(full_patch_step(0x0044020fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440212u;
+uint32_t ea=(uint32_t)(0xfffffffbu+cpu.r[7]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,6);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440212;
+}
+L00440211:{ /* sti  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440211u,"\xfb",1),0)){
+if(full_patch_step(0x00440211u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440212u;
+full_stop(0x00440211u,"unsupported core opcode fb");return n;}
+L00440212:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440212u,"\x43",1),0)){
+if(full_patch_step(0x00440212u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440213u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440213;
+}
+L00440213:{ /* add byte ptr [edi], cl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440213u,"\x00\x0f",2),0)){
+if(full_patch_step(0x00440213u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440215u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[7]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,1);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440215;
+}
+L00440215:{ /* sti  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440215u,"\xfb",1),0)){
+if(full_patch_step(0x00440215u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440216u;
+full_stop(0x00440215u,"unsupported core opcode fb");return n;}
+L00440216:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440216u,"\x43",1),0)){
+if(full_patch_step(0x00440216u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440217u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440217;
+}
+L00440217:{ /* add byte ptr [ebx], bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440217u,"\x00\x1b",2),0)){
+if(full_patch_step(0x00440217u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440219u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[3]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,3);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440219;
+}
+L00440219:{ /* sti  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440219u,"\xfb",1),0)){
+if(full_patch_step(0x00440219u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044021au;
+full_stop(0x00440219u,"unsupported core opcode fb");return n;}
+L0044021a:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044021au,"\x43",1),0)){
+if(full_patch_step(0x0044021au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044021bu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044021b;
+}
+L0044021b:{ /* add byte ptr [edi - 5], dh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044021bu,"\x00\x77\xfb",3),0)){
+if(full_patch_step(0x0044021bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044021eu;
+uint32_t ea=(uint32_t)(0xfffffffbu+cpu.r[7]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,6);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044021e;
+}
+L0044021e:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044021eu,"\x43",1),0)){
+if(full_patch_step(0x0044021eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044021fu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044021f;
+}
+L0044021f:{ /* add byte ptr [edi], ah */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044021fu,"\x00\x27",2),0)){
+if(full_patch_step(0x0044021fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440221u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[7]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,4);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440221;
+}
+L00440221:{ /* sti  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440221u,"\xfb",1),0)){
+if(full_patch_step(0x00440221u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440222u;
+full_stop(0x00440221u,"unsupported core opcode fb");return n;}
+L00440222:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440222u,"\x43",1),0)){
+if(full_patch_step(0x00440222u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440223u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440223;
+}
+L00440223:{ /* add byte ptr [ebx], dh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440223u,"\x00\x33",2),0)){
+if(full_patch_step(0x00440223u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440225u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[3]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,6);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440225;
+}
+L00440225:{ /* sti  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440225u,"\xfb",1),0)){
+if(full_patch_step(0x00440225u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440226u;
+full_stop(0x00440225u,"unsupported core opcode fb");return n;}
+L00440226:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440226u,"\x43",1),0)){
+if(full_patch_step(0x00440226u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440227u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440227;
+}
+L00440227:{ /* add byte ptr [edi], bh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440227u,"\x00\x3f",2),0)){
+if(full_patch_step(0x00440227u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440229u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[7]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,7);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440229;
+}
+L00440229:{ /* sti  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440229u,"\xfb",1),0)){
+if(full_patch_step(0x00440229u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044022au;
+full_stop(0x00440229u,"unsupported core opcode fb");return n;}
+L0044022a:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044022au,"\x43",1),0)){
+if(full_patch_step(0x0044022au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044022bu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044022b;
+}
+L0044022b:{ /* add byte ptr [ebx - 5], cl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044022bu,"\x00\x4b\xfb",3),0)){
+if(full_patch_step(0x0044022bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044022eu;
+uint32_t ea=(uint32_t)(0xfffffffbu+cpu.r[3]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,1);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044022e;
+}
+L0044022e:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044022eu,"\x43",1),0)){
+if(full_patch_step(0x0044022eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044022fu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044022f;
+}
+L0044022f:{ /* add byte ptr [edi - 5], dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044022fu,"\x00\x57\xfb",3),0)){
+if(full_patch_step(0x0044022fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440232u;
+uint32_t ea=(uint32_t)(0xfffffffbu+cpu.r[7]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,2);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440232;
+}
+L00440232:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440232u,"\x43",1),0)){
+if(full_patch_step(0x00440232u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440233u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440233;
+}
+L00440233:{ /* add byte ptr [ebx - 5], ah */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440233u,"\x00\x63\xfb",3),0)){
+if(full_patch_step(0x00440233u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440236u;
+uint32_t ea=(uint32_t)(0xfffffffbu+cpu.r[3]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,4);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440236;
+}
+L00440236:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440236u,"\x43",1),0)){
+if(full_patch_step(0x00440236u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440237u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440237;
+}
+L00440237:{ /* add al, al */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440237u,"\x00\xc0",2),0)){
+if(full_patch_step(0x00440237u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440239u;
+uint32_t a=getreg(1,0),b=getreg(1,0);
+uint32_t r=ALU(0,a,b,1);
+setreg(1,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440239;
+}
+L00440238:{ /* rol byte ptr [ecx], 0x44 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440238u,"\xc0\x01\x44",3),0)){
+if(full_patch_step(0x00440238u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044023bu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[1]*1u);
+wrm(1,ea,shiftop(0,rdm(1,ea),0x00000044u,1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044023b;
+}
+L00440239:{ /* add dword ptr [eax + eax + 0x5c], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440239u,"\x01\x44\x00\x5c",4),0)){
+if(full_patch_step(0x00440239u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044023du;
+uint32_t ea=(uint32_t)(0x0000005cu+cpu.r[0]*1u+cpu.r[0]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044023d;
+}
+L0044023b:{ /* add byte ptr [esp + edi*8 + 0x43], bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044023bu,"\x00\x5c\xfc\x43",4),0)){
+if(full_patch_step(0x0044023bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044023fu;
+uint32_t ea=(uint32_t)(0x00000043u+cpu.r[4]*1u+cpu.r[7]*8u);
+uint32_t a=rdm(1,ea),b=getreg(1,3);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044023f;
+}
+L0044023d:{ /* cld  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044023du,"\xfc",1),0)){
+if(full_patch_step(0x0044023du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044023eu;
+cpu.DF=0;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044023e;
+}
+L0044023e:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044023eu,"\x43",1),0)){
+if(full_patch_step(0x0044023eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044023fu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044023f;
+}
+L0044023f:{ /* add ah, ah */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044023fu,"\x00\xe4",2),0)){
+if(full_patch_step(0x0044023fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440241u;
+uint32_t a=getreg(1,4),b=getreg(1,4);
+uint32_t r=ALU(0,a,b,1);
+setreg(1,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440241;
+}
+L00440241:{ /* sti  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440241u,"\xfb",1),0)){
+if(full_patch_step(0x00440241u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440242u;
+full_stop(0x00440241u,"unsupported core opcode fb");return n;}
+L00440242:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440242u,"\x43",1),0)){
+if(full_patch_step(0x00440242u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440243u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440243;
+}
+L00440243:{ /* add dl, bh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440243u,"\x00\xfa",2),0)){
+if(full_patch_step(0x00440243u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440245u;
+uint32_t a=getreg(1,2),b=getreg(1,7);
+uint32_t r=ALU(0,a,b,1);
+setreg(1,2,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440245;
+}
+L00440245:{ /* sti  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440245u,"\xfb",1),0)){
+if(full_patch_step(0x00440245u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440246u;
+full_stop(0x00440245u,"unsupported core opcode fb");return n;}
+L00440246:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440246u,"\x43",1),0)){
+if(full_patch_step(0x00440246u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440247u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440247;
+}
+L00440247:{ /* add byte ptr [eax], dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440247u,"\x00\x10",2),0)){
+if(full_patch_step(0x00440247u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440249u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,2);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440249;
+}
+L00440249:{ /* cld  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440249u,"\xfc",1),0)){
+if(full_patch_step(0x00440249u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044024au;
+cpu.DF=0;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044024a;
+}
+L0044024a:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044024au,"\x43",1),0)){
+if(full_patch_step(0x0044024au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044024bu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044024b;
+}
+L0044024b:{ /* add byte ptr [esi], ah */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044024bu,"\x00\x26",2),0)){
+if(full_patch_step(0x0044024bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044024du;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,4);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044024d;
+}
+L0044024d:{ /* cld  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044024du,"\xfc",1),0)){
+if(full_patch_step(0x0044024du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044024eu;
+cpu.DF=0;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044024e;
+}
+L0044024e:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044024eu,"\x43",1),0)){
+if(full_patch_step(0x0044024eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044024fu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044024f;
+}
+L0044024f:{ /* add byte ptr [esp + edi*8], bh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044024fu,"\x00\x3c\xfc",3),0)){
+if(full_patch_step(0x0044024fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440252u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[4]*1u+cpu.r[7]*8u);
+uint32_t a=rdm(1,ea),b=getreg(1,7);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440252;
+}
+L00440252:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440252u,"\x43",1),0)){
+if(full_patch_step(0x00440252u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440253u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440253;
+}
+L00440253:{ /* add byte ptr [eax - 4], cl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440253u,"\x00\x48\xfc",3),0)){
+if(full_patch_step(0x00440253u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440256u;
+uint32_t ea=(uint32_t)(0xfffffffcu+cpu.r[0]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,1);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440256;
+}
+L00440256:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440256u,"\x43",1),0)){
+if(full_patch_step(0x00440256u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440257u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440257;
+}
+L00440257:{ /* add al, al */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440257u,"\x00\xc0",2),0)){
+if(full_patch_step(0x00440257u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440259u;
+uint32_t a=getreg(1,0),b=getreg(1,0);
+uint32_t r=ALU(0,a,b,1);
+setreg(1,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440259;
+}
+L00440258:{ /* rol byte ptr [ecx], 0x44 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440258u,"\xc0\x01\x44",3),0)){
+if(full_patch_step(0x00440258u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044025bu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[1]*1u);
+wrm(1,ea,shiftop(0,rdm(1,ea),0x00000044u,1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044025b;
+}
+L00440259:{ /* add dword ptr [eax + eax + 0x76], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440259u,"\x01\x44\x00\x76",4),0)){
+if(full_patch_step(0x00440259u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044025du;
+uint32_t ea=(uint32_t)(0x00000076u+cpu.r[0]*1u+cpu.r[0]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044025d;
+}
+L0044025b:{ /* add byte ptr [esi - 3], dh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044025bu,"\x00\x76\xfd",3),0)){
+if(full_patch_step(0x0044025bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044025eu;
+uint32_t ea=(uint32_t)(0xfffffffdu+cpu.r[6]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,6);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044025e;
+}
+L0044025d:{ /* std  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044025du,"\xfd",1),0)){
+if(full_patch_step(0x0044025du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044025eu;
+cpu.DF=1;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044025e;
+}
+L0044025e:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044025eu,"\x43",1),0)){
+if(full_patch_step(0x0044025eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044025fu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044025f;
+}
+L0044025f:{ /* add byte ptr [ebp - 3], bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044025fu,"\x00\x5d\xfd",3),0)){
+if(full_patch_step(0x0044025fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440262u;
+uint32_t ea=(uint32_t)(0xfffffffdu+cpu.r[5]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,3);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440262;
+}
+L00440262:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440262u,"\x43",1),0)){
+if(full_patch_step(0x00440262u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440263u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440263;
+}
+L00440263:{ /* add byte ptr [ecx + 0x760043fd], bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440263u,"\x00\x99\xfd\x43\x00\x76",6),0)){
+if(full_patch_step(0x00440263u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440269u;
+uint32_t ea=(uint32_t)(0x760043fdu+cpu.r[1]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,3);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440269;
+}
+L00440269:{ /* std  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440269u,"\xfd",1),0)){
+if(full_patch_step(0x00440269u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044026au;
+cpu.DF=1;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044026a;
+}
+L0044026a:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044026au,"\x43",1),0)){
+if(full_patch_step(0x0044026au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044026bu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044026b;
+}
+L0044026b:{ /* add byte ptr [edi - 0x3fffbc03], ch */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044026bu,"\x00\xaf\xfd\x43\x00\xc0",6),0)){
+if(full_patch_step(0x0044026bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440271u;
+uint32_t ea=(uint32_t)(0xc00043fdu+cpu.r[7]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,5);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440271;
+}
+L00440270:{ /* rol byte ptr [ecx], 0x44 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440270u,"\xc0\x01\x44",3),0)){
+if(full_patch_step(0x00440270u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440273u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[1]*1u);
+wrm(1,ea,shiftop(0,rdm(1,ea),0x00000044u,1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440273;
+}
+L00440271:{ /* add dword ptr [eax + eax + 0x52], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440271u,"\x01\x44\x00\x52",4),0)){
+if(full_patch_step(0x00440271u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440275u;
+uint32_t ea=(uint32_t)(0x00000052u+cpu.r[0]*1u+cpu.r[0]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440275;
+}
+L00440273:{ /* add byte ptr [edx - 2], dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440273u,"\x00\x52\xfe",3),0)){
+if(full_patch_step(0x00440273u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440276u;
+uint32_t ea=(uint32_t)(0xfffffffeu+cpu.r[2]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,2);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440276;
+}
+L00440275:{ /* inc byte ptr [ebx] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440275u,"\xfe\x43\x00",3),0)){
+if(full_patch_step(0x00440275u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440278u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[3]*1u);
+wrm(1,ea,incdec(0,rdm(1,ea),1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440278;
+}
+L00440276:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440276u,"\x43",1),0)){
+if(full_patch_step(0x00440276u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440277u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440277;
+}
+L00440277:{ /* add byte ptr [esi], cl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440277u,"\x00\x0e",2),0)){
+if(full_patch_step(0x00440277u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440279u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,1);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440279;
+}
+L00440278:{ /* push cs */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440278u,"\x0e",1),0)){
+if(full_patch_step(0x00440278u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440279u;
+full_stop(0x00440278u,"unsupported core opcode 0e");return n;}
+L00440279:{ /* inc byte ptr [ebx] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440279u,"\xfe\x43\x00",3),0)){
+if(full_patch_step(0x00440279u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044027cu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[3]*1u);
+wrm(1,ea,incdec(0,rdm(1,ea),1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044027c;
+}
+L0044027c:{ /* sbb bh, dh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044027cu,"\x1a\xfe",2),0)){
+if(full_patch_step(0x0044027cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044027eu;
+uint32_t a=getreg(1,7),b=getreg(1,6);
+uint32_t r=ALU(3,a,b,1);
+setreg(1,7,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044027e;
+}
+L0044027e:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044027eu,"\x43",1),0)){
+if(full_patch_step(0x0044027eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044027fu;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044027f;
+}
+L0044027f:{ /* add byte ptr [esi], ah */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044027fu,"\x00\x26",2),0)){
+if(full_patch_step(0x0044027fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440281u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,4);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440281;
+}
+L00440281:{ /* inc byte ptr [ebx] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440281u,"\xfe\x43\x00",3),0)){
+if(full_patch_step(0x00440281u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440284u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[3]*1u);
+wrm(1,ea,incdec(0,rdm(1,ea),1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440284;
+}
+L00440284:{ /* xor bh, dh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440284u,"\x32\xfe",2),0)){
+if(full_patch_step(0x00440284u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440286u;
+uint32_t a=getreg(1,7),b=getreg(1,6);
+uint32_t r=ALU(6,a,b,1);
+setreg(1,7,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440286;
+}
+L00440286:{ /* inc ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440286u,"\x43",1),0)){
+if(full_patch_step(0x00440286u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440287u;
+setreg(4,3,incdec(0,getreg(4,3),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440287;
+}
+L00440287:{ /* add byte ptr [esi], bh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440287u,"\x00\x3e",2),0)){
+if(full_patch_step(0x00440287u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440289u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,7);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440289;
+}
+L00440289:{ /* inc byte ptr [ebx] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440289u,"\xfe\x43\x00",3),0)){
+if(full_patch_step(0x00440289u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044028cu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[3]*1u);
+wrm(1,ea,incdec(0,rdm(1,ea),1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044028c;
+}
+L0044028c:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044028cu,"\x90",1),0)){
+if(full_patch_step(0x0044028cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044028du;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044028d;
+}
+L0044028d:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044028du,"\x90",1),0)){
+if(full_patch_step(0x0044028du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044028eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044028e;
+}
+L0044028e:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044028eu,"\x90",1),0)){
+if(full_patch_step(0x0044028eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044028fu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044028f;
+}
+L0044028f:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044028fu,"\x90",1),0)){
+if(full_patch_step(0x0044028fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440290u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440290;
+}
+L00440290:{ /* mov eax, dword ptr [0xbc92f4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440290u,"\xa1\xf4\x92\xbc\x00",5),0)){
+if(full_patch_step(0x00440290u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440295u;
+uint32_t ea=(uint32_t)(0x00bc92f4u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440295;
+}
+L00440295:{ /* mov dword ptr [0xbc92f8], 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440295u,"\xc7\x05\xf8\x92\xbc\x00\x00\x00\x00\x00",10),0)){
+if(full_patch_step(0x00440295u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044029fu;
+uint32_t ea=(uint32_t)(0x00bc92f8u);
+wrm(4,ea,0x00000000u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044029f;
+}
+L0044029f:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044029fu,"\x50",1),0)){
+if(full_patch_step(0x0044029fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402a0u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402a0;
+}
+L004402a0:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402a0u,"\x6a\x00",2),0)){
+if(full_patch_step(0x004402a0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402a2u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402a2;
+}
+L004402a2:{ /* mov dword ptr [0xbc92f0], 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402a2u,"\xc7\x05\xf0\x92\xbc\x00\x00\x00\x00\x00",10),0)){
+if(full_patch_step(0x004402a2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402acu;
+uint32_t ea=(uint32_t)(0x00bc92f0u);
+wrm(4,ea,0x00000000u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402ac;
+}
+L004402ac:{ /* call 0x43f6b0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402acu,"\xe8\xff\xf3\xff\xff",5),0)){
+if(full_patch_step(0x004402acu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402b1u;
+uint32_t target=0x0043f6b0u;
+push32(0x004402b1u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004402b1:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402b1u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x004402b1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402b4u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402b4;
+}
+L004402b4:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402b4u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004402b4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402b6u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402b6;
+}
+L004402b6:{ /* jne 0x4402b9 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402b6u,"\x75\x01",2),0)){
+if(full_patch_step(0x004402b6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402b8u;
+if(cond(5))cpu.eip=0x004402b9u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004402b9u)goto L004402b9;
+goto L004402b8;
+}
+L004402b8:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402b8u,"\xc3",1),0)){
+if(full_patch_step(0x004402b8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402b9u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004402b9:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402b9u,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x004402b9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402beu;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402be;
+}
+L004402be:{ /* mov dword ptr [0xbc92f4], 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402beu,"\xc7\x05\xf4\x92\xbc\x00\x00\x00\x00\x00",10),0)){
+if(full_patch_step(0x004402beu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402c8u;
+uint32_t ea=(uint32_t)(0x00bc92f4u);
+wrm(4,ea,0x00000000u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402c8;
+}
+L004402c8:{ /* mov dword ptr [0xbc92f8], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402c8u,"\xa3\xf8\x92\xbc\x00",5),0)){
+if(full_patch_step(0x004402c8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402cdu;
+uint32_t ea=(uint32_t)(0x00bc92f8u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402cd;
+}
+L004402cd:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402cdu,"\xc3",1),0)){
+if(full_patch_step(0x004402cdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402ceu;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004402ce:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402ceu,"\x90",1),0)){
+if(full_patch_step(0x004402ceu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402cfu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402cf;
+}
+L004402cf:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402cfu,"\x90",1),0)){
+if(full_patch_step(0x004402cfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402d0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402d0;
+}
+L004402d0:{ /* sub esp, 0x104 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402d0u,"\x81\xec\x04\x01\x00\x00",6),0)){
+if(full_patch_step(0x004402d0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402d6u;
+uint32_t a=getreg(4,4),b=0x00000104u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402d6;
+}
+L004402d6:{ /* push ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402d6u,"\x55",1),0)){
+if(full_patch_step(0x004402d6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402d7u;
+uint32_t v=getreg(4,5);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402d7;
+}
+L004402d7:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402d7u,"\x56",1),0)){
+if(full_patch_step(0x004402d7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402d8u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402d8;
+}
+L004402d8:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402d8u,"\x57",1),0)){
+if(full_patch_step(0x004402d8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402d9u;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402d9;
+}
+L004402d9:{ /* call 0x43b340 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402d9u,"\xe8\x62\xb0\xff\xff",5),0)){
+if(full_patch_step(0x004402d9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402deu;
+uint32_t target=0x0043b340u;
+push32(0x004402deu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004402de:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402deu,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x004402deu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402e1u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402e1;
+}
+L004402e1:{ /* je 0x44038b */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402e1u,"\x0f\x84\xa4\x00\x00\x00",6),0)){
+if(full_patch_step(0x004402e1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402e7u;
+if(cond(4))cpu.eip=0x0044038bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044038bu)goto L0044038b;
+goto L004402e7;
+}
+L004402e7:{ /* mov ebp, dword ptr [0x4861d4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402e7u,"\x8b\x2d\xd4\x61\x48\x00",6),0)){
+if(full_patch_step(0x004402e7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402edu;
+uint32_t ea=(uint32_t)(0x004861d4u);
+setreg(4,5,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402ed;
+}
+L004402ed:{ /* xor edi, edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402edu,"\x33\xff",2),0)){
+if(full_patch_step(0x004402edu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402efu;
+uint32_t a=getreg(4,7),b=getreg(4,7);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,7,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402ef;
+}
+L004402ef:{ /* mov esi, 0xf */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402efu,"\xbe\x0f\x00\x00\x00",5),0)){
+if(full_patch_step(0x004402efu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402f4u;
+setreg(4,6,0x0000000fu);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402f4;
+}
+L004402f4:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402f4u,"\x57",1),0)){
+if(full_patch_step(0x004402f4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402f5u;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402f5;
+}
+L004402f5:{ /* call 0x43b480 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402f5u,"\xe8\x86\xb1\xff\xff",5),0)){
+if(full_patch_step(0x004402f5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402fau;
+uint32_t target=0x0043b480u;
+push32(0x004402fau);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004402fa:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402fau,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x004402fau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004402fdu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402fd;
+}
+L004402fd:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004402fdu,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x004402fdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440300u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440300;
+}
+L00440300:{ /* je 0x440379 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440300u,"\x74\x77",2),0)){
+if(full_patch_step(0x00440300u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440302u;
+if(cond(4))cpu.eip=0x00440379u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440379u)goto L00440379;
+goto L00440302;
+}
+L00440302:{ /* lea eax, [esi - 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440302u,"\x8d\x46\xff",3),0)){
+if(full_patch_step(0x00440302u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440305u;
+uint32_t ea=(uint32_t)(0xffffffffu+cpu.r[6]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440305;
+}
+L00440305:{ /* push 0x21 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440305u,"\x6a\x21",2),0)){
+if(full_patch_step(0x00440305u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440307u;
+uint32_t v=0x00000021u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440307;
+}
+L00440307:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440307u,"\x50",1),0)){
+if(full_patch_step(0x00440307u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440308u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440308;
+}
+L00440308:{ /* call 0x43e830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440308u,"\xe8\x23\xe5\xff\xff",5),0)){
+if(full_patch_step(0x00440308u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044030du;
+uint32_t target=0x0043e830u;
+push32(0x0044030du);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044030d:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044030du,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044030du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440310u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440310;
+}
+L00440310:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440310u,"\x50",1),0)){
+if(full_patch_step(0x00440310u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440311u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440311;
+}
+L00440311:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440311u,"\x56",1),0)){
+if(full_patch_step(0x00440311u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440312u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440312;
+}
+L00440312:{ /* call 0x43e830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440312u,"\xe8\x19\xe5\xff\xff",5),0)){
+if(full_patch_step(0x00440312u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440317u;
+uint32_t target=0x0043e830u;
+push32(0x00440317u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440317:{ /* mov ecx, dword ptr [0x256c098] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440317u,"\x8b\x0d\x98\xc0\x56\x02",6),0)){
+if(full_patch_step(0x00440317u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044031du;
+uint32_t ea=(uint32_t)(0x0256c098u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044031d;
+}
+L0044031d:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044031du,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044031du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440320u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440320;
+}
+L00440320:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440320u,"\x50",1),0)){
+if(full_patch_step(0x00440320u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440321u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440321;
+}
+L00440321:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440321u,"\x51",1),0)){
+if(full_patch_step(0x00440321u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440322u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440322;
+}
+L00440322:{ /* call ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440322u,"\xff\xd5",2),0)){
+if(full_patch_step(0x00440322u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440324u;
+uint32_t target=getreg(4,5);
+push32(0x00440324u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440324:{ /* cmp eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440324u,"\x83\xf8\x02",3),0)){
+if(full_patch_step(0x00440324u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440327u;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440327;
+}
+L00440327:{ /* je 0x44039a */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440327u,"\x74\x71",2),0)){
+if(full_patch_step(0x00440327u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440329u;
+if(cond(4))cpu.eip=0x0044039au;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044039au)goto L0044039a;
+goto L00440329;
+}
+L00440329:{ /* lea edx, [esp + 0xc] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440329u,"\x8d\x54\x24\x0c",4),0)){
+if(full_patch_step(0x00440329u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044032du;
+uint32_t ea=(uint32_t)(0x0000000cu+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044032d;
+}
+L0044032d:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044032du,"\x6a\x00",2),0)){
+if(full_patch_step(0x0044032du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044032fu;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044032f;
+}
+L0044032f:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044032fu,"\x52",1),0)){
+if(full_patch_step(0x0044032fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440330u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440330;
+}
+L00440330:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440330u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440330u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440332u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440332;
+}
+L00440332:{ /* lea eax, [esi + 2] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440332u,"\x8d\x46\x02",3),0)){
+if(full_patch_step(0x00440332u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440335u;
+uint32_t ea=(uint32_t)(0x00000002u+cpu.r[6]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440335;
+}
+L00440335:{ /* push 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440335u,"\x6a\x01",2),0)){
+if(full_patch_step(0x00440335u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440337u;
+uint32_t v=0x00000001u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440337;
+}
+L00440337:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440337u,"\x50",1),0)){
+if(full_patch_step(0x00440337u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440338u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440338;
+}
+L00440338:{ /* mov byte ptr [esp + 0x20], 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440338u,"\xc6\x44\x24\x20\x00",5),0)){
+if(full_patch_step(0x00440338u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044033du;
+uint32_t ea=(uint32_t)(0x00000020u+cpu.r[4]*1u);
+wrm(1,ea,0x00000000u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044033d;
+}
+L0044033d:{ /* call 0x43e830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044033du,"\xe8\xee\xe4\xff\xff",5),0)){
+if(full_patch_step(0x0044033du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440342u;
+uint32_t target=0x0043e830u;
+push32(0x00440342u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440342:{ /* mov ecx, dword ptr [0x256c098] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440342u,"\x8b\x0d\x98\xc0\x56\x02",6),0)){
+if(full_patch_step(0x00440342u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440348u;
+uint32_t ea=(uint32_t)(0x0256c098u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440348;
+}
+L00440348:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440348u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440348u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044034bu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044034b;
+}
+L0044034b:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044034bu,"\x50",1),0)){
+if(full_patch_step(0x0044034bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044034cu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044034c;
+}
+L0044034c:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044034cu,"\x51",1),0)){
+if(full_patch_step(0x0044034cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044034du;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044034d;
+}
+L0044034d:{ /* call 0x478970 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044034du,"\xe8\x1e\x86\x03\x00",5),0)){
+if(full_patch_step(0x0044034du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440352u;
+uint32_t target=0x00478970u;
+push32(0x00440352u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440352:{ /* add esp, 0x18 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440352u,"\x83\xc4\x18",3),0)){
+if(full_patch_step(0x00440352u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440355u;
+uint32_t a=getreg(4,4),b=0x00000018u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440355;
+}
+L00440355:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440355u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440355u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440357u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440357;
+}
+L00440357:{ /* je 0x4403bd */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440357u,"\x74\x64",2),0)){
+if(full_patch_step(0x00440357u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440359u;
+if(cond(4))cpu.eip=0x004403bdu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004403bdu)goto L004403bd;
+goto L00440359;
+}
+L00440359:{ /* lea edx, [esp + 0xc] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440359u,"\x8d\x54\x24\x0c",4),0)){
+if(full_patch_step(0x00440359u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044035du;
+uint32_t ea=(uint32_t)(0x0000000cu+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044035d;
+}
+L0044035d:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044035du,"\x52",1),0)){
+if(full_patch_step(0x0044035du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044035eu;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044035e;
+}
+L0044035e:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044035eu,"\x57",1),0)){
+if(full_patch_step(0x0044035eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044035fu;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044035f;
+}
+L0044035f:{ /* call 0x43b220 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044035fu,"\xe8\xbc\xae\xff\xff",5),0)){
+if(full_patch_step(0x0044035fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440364u;
+uint32_t target=0x0043b220u;
+push32(0x00440364u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440364:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440364u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440364u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440367u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440367;
+}
+L00440367:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440367u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440367u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440369u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440369;
+}
+L00440369:{ /* je 0x4403bd */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440369u,"\x74\x52",2),0)){
+if(full_patch_step(0x00440369u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044036bu;
+if(cond(4))cpu.eip=0x004403bdu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004403bdu)goto L004403bd;
+goto L0044036b;
+}
+L0044036b:{ /* lea eax, [esp + 0xc] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044036bu,"\x8d\x44\x24\x0c",4),0)){
+if(full_patch_step(0x0044036bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044036fu;
+uint32_t ea=(uint32_t)(0x0000000cu+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044036f;
+}
+L0044036f:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044036fu,"\x50",1),0)){
+if(full_patch_step(0x0044036fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440370u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440370;
+}
+L00440370:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440370u,"\x57",1),0)){
+if(full_patch_step(0x00440370u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440371u;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440371;
+}
+L00440371:{ /* call 0x43b500 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440371u,"\xe8\x8a\xb1\xff\xff",5),0)){
+if(full_patch_step(0x00440371u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440376u;
+uint32_t target=0x0043b500u;
+push32(0x00440376u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440376:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440376u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440376u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440379u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440379;
+}
+L00440379:{ /* add esi, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440379u,"\x83\xc6\x04",3),0)){
+if(full_patch_step(0x00440379u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044037cu;
+uint32_t a=getreg(4,6),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,6,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044037c;
+}
+L0044037c:{ /* inc edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044037cu,"\x47",1),0)){
+if(full_patch_step(0x0044037cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044037du;
+setreg(4,7,incdec(0,getreg(4,7),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044037d;
+}
+L0044037d:{ /* cmp esi, 0x1b */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044037du,"\x83\xfe\x1b",3),0)){
+if(full_patch_step(0x0044037du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440380u;
+uint32_t a=getreg(4,6),b=0x0000001bu;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440380;
+}
+L00440380:{ /* jl 0x4402f4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440380u,"\x0f\x8c\x6e\xff\xff\xff",6),0)){
+if(full_patch_step(0x00440380u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440386u;
+if(cond(12))cpu.eip=0x004402f4u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004402f4u)goto L004402f4;
+goto L00440386;
+}
+L00440386:{ /* call 0x43b3c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440386u,"\xe8\x35\xb0\xff\xff",5),0)){
+if(full_patch_step(0x00440386u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044038bu;
+uint32_t target=0x0043b3c0u;
+push32(0x0044038bu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044038b:{ /* pop edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044038bu,"\x5f",1),0)){
+if(full_patch_step(0x0044038bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044038cu;
+uint32_t v=pop32();setreg(4,7,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044038c;
+}
+L0044038c:{ /* pop esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044038cu,"\x5e",1),0)){
+if(full_patch_step(0x0044038cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044038du;
+uint32_t v=pop32();setreg(4,6,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044038d;
+}
+L0044038d:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044038du,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x0044038du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440392u;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440392;
+}
+L00440392:{ /* pop ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440392u,"\x5d",1),0)){
+if(full_patch_step(0x00440392u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440393u;
+uint32_t v=pop32();setreg(4,5,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440393;
+}
+L00440393:{ /* add esp, 0x104 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440393u,"\x81\xc4\x04\x01\x00\x00",6),0)){
+if(full_patch_step(0x00440393u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440399u;
+uint32_t a=getreg(4,4),b=0x00000104u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440399;
+}
+L00440399:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440399u,"\xc3",1),0)){
+if(full_patch_step(0x00440399u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044039au;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L0044039a:{ /* lea ecx, [esi - 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044039au,"\x8d\x4e\xff",3),0)){
+if(full_patch_step(0x0044039au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044039du;
+uint32_t ea=(uint32_t)(0xffffffffu+cpu.r[6]*1u);
+setreg(4,1,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044039d;
+}
+L0044039d:{ /* push 0x10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044039du,"\x6a\x10",2),0)){
+if(full_patch_step(0x0044039du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044039fu;
+uint32_t v=0x00000010u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044039f;
+}
+L0044039f:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044039fu,"\x51",1),0)){
+if(full_patch_step(0x0044039fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403a0u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403a0;
+}
+L004403a0:{ /* call 0x43e830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403a0u,"\xe8\x8b\xe4\xff\xff",5),0)){
+if(full_patch_step(0x004403a0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403a5u;
+uint32_t target=0x0043e830u;
+push32(0x004403a5u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004403a5:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403a5u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x004403a5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403a8u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403a8;
+}
+L004403a8:{ /* inc esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403a8u,"\x46",1),0)){
+if(full_patch_step(0x004403a8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403a9u;
+setreg(4,6,incdec(0,getreg(4,6),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403a9;
+}
+L004403a9:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403a9u,"\x50",1),0)){
+if(full_patch_step(0x004403a9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403aau;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403aa;
+}
+L004403aa:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403aau,"\x56",1),0)){
+if(full_patch_step(0x004403aau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403abu;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403ab;
+}
+L004403ab:{ /* call 0x43e830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403abu,"\xe8\x80\xe4\xff\xff",5),0)){
+if(full_patch_step(0x004403abu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403b0u;
+uint32_t target=0x0043e830u;
+push32(0x004403b0u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004403b0:{ /* mov edx, dword ptr [0x256c098] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403b0u,"\x8b\x15\x98\xc0\x56\x02",6),0)){
+if(full_patch_step(0x004403b0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403b6u;
+uint32_t ea=(uint32_t)(0x0256c098u);
+setreg(4,2,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403b6;
+}
+L004403b6:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403b6u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x004403b6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403b9u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403b9;
+}
+L004403b9:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403b9u,"\x50",1),0)){
+if(full_patch_step(0x004403b9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403bau;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403ba;
+}
+L004403ba:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403bau,"\x52",1),0)){
+if(full_patch_step(0x004403bau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403bbu;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403bb;
+}
+L004403bb:{ /* call ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403bbu,"\xff\xd5",2),0)){
+if(full_patch_step(0x004403bbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403bdu;
+uint32_t target=getreg(4,5);
+push32(0x004403bdu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004403bd:{ /* pop edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403bdu,"\x5f",1),0)){
+if(full_patch_step(0x004403bdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403beu;
+uint32_t v=pop32();setreg(4,7,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403be;
+}
+L004403be:{ /* pop esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403beu,"\x5e",1),0)){
+if(full_patch_step(0x004403beu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403bfu;
+uint32_t v=pop32();setreg(4,6,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403bf;
+}
+L004403bf:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403bfu,"\x33\xc0",2),0)){
+if(full_patch_step(0x004403bfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403c1u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403c1;
+}
+L004403c1:{ /* pop ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403c1u,"\x5d",1),0)){
+if(full_patch_step(0x004403c1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403c2u;
+uint32_t v=pop32();setreg(4,5,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403c2;
+}
+L004403c2:{ /* add esp, 0x104 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403c2u,"\x81\xc4\x04\x01\x00\x00",6),0)){
+if(full_patch_step(0x004403c2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403c8u;
+uint32_t a=getreg(4,4),b=0x00000104u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403c8;
+}
+L004403c8:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403c8u,"\xc3",1),0)){
+if(full_patch_step(0x004403c8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403c9u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004403c9:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403c9u,"\x90",1),0)){
+if(full_patch_step(0x004403c9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403cau;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403ca;
+}
+L004403ca:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403cau,"\x90",1),0)){
+if(full_patch_step(0x004403cau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403cbu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403cb;
+}
+L004403cb:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403cbu,"\x90",1),0)){
+if(full_patch_step(0x004403cbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403ccu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403cc;
+}
+L004403cc:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403ccu,"\x90",1),0)){
+if(full_patch_step(0x004403ccu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403cdu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403cd;
+}
+L004403cd:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403cdu,"\x90",1),0)){
+if(full_patch_step(0x004403cdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403ceu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403ce;
+}
+L004403ce:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403ceu,"\x90",1),0)){
+if(full_patch_step(0x004403ceu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403cfu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403cf;
+}
+L004403cf:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403cfu,"\x90",1),0)){
+if(full_patch_step(0x004403cfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403d0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403d0;
+}
+L004403d0:{ /* sub esp, 0x10c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403d0u,"\x81\xec\x0c\x01\x00\x00",6),0)){
+if(full_patch_step(0x004403d0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403d6u;
+uint32_t a=getreg(4,4),b=0x0000010cu;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403d6;
+}
+L004403d6:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403d6u,"\x53",1),0)){
+if(full_patch_step(0x004403d6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403d7u;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403d7;
+}
+L004403d7:{ /* push ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403d7u,"\x55",1),0)){
+if(full_patch_step(0x004403d7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403d8u;
+uint32_t v=getreg(4,5);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403d8;
+}
+L004403d8:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403d8u,"\x56",1),0)){
+if(full_patch_step(0x004403d8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403d9u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403d9;
+}
+L004403d9:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403d9u,"\x57",1),0)){
+if(full_patch_step(0x004403d9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403dau;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403da;
+}
+L004403da:{ /* push 0x497634 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403dau,"\x68\x34\x76\x49\x00",5),0)){
+if(full_patch_step(0x004403dau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403dfu;
+uint32_t v=0x00497634u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403df;
+}
+L004403df:{ /* call 0x478bd0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403dfu,"\xe8\xec\x87\x03\x00",5),0)){
+if(full_patch_step(0x004403dfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403e4u;
+uint32_t target=0x00478bd0u;
+push32(0x004403e4u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004403e4:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403e4u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x004403e4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403e7u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403e7;
+}
+L004403e7:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403e7u,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x004403e7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403eau;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403ea;
+}
+L004403ea:{ /* je 0x44053b */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403eau,"\x0f\x84\x4b\x01\x00\x00",6),0)){
+if(full_patch_step(0x004403eau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403f0u;
+if(cond(4))cpu.eip=0x0044053bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044053bu)goto L0044053b;
+goto L004403f0;
+}
+L004403f0:{ /* xor ebx, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403f0u,"\x33\xdb",2),0)){
+if(full_patch_step(0x004403f0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403f2u;
+uint32_t a=getreg(4,3),b=getreg(4,3);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,3,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403f2;
+}
+L004403f2:{ /* xor edi, edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403f2u,"\x33\xff",2),0)){
+if(full_patch_step(0x004403f2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403f4u;
+uint32_t a=getreg(4,7),b=getreg(4,7);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,7,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403f4;
+}
+L004403f4:{ /* mov dword ptr [esp + 0x14], edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403f4u,"\x89\x7c\x24\x14",4),0)){
+if(full_patch_step(0x004403f4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403f8u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+wrm(4,ea,getreg(4,7));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403f8;
+}
+L004403f8:{ /* mov ebp, dword ptr [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403f8u,"\x8b\x6c\x24\x14",4),0)){
+if(full_patch_step(0x004403f8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403fcu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,5,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403fc;
+}
+L004403fc:{ /* cmp edi, 3 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403fcu,"\x83\xff\x03",3),0)){
+if(full_patch_step(0x004403fcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004403ffu;
+uint32_t a=getreg(4,7),b=0x00000003u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403ff;
+}
+L004403ff:{ /* ja 0x440488 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004403ffu,"\x0f\x87\x83\x00\x00\x00",6),0)){
+if(full_patch_step(0x004403ffu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440405u;
+if(cond(7))cpu.eip=0x00440488u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440488u)goto L00440488;
+goto L00440405;
+}
+L00440400:{ /* xchg dword ptr [ebx - 0x1000000], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440400u,"\x87\x83\x00\x00\x00\xff",6),0)){
+if(full_patch_step(0x00440400u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440406u;
+uint32_t ea=(uint32_t)(0xff000000u+cpu.r[3]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+wrm(4,ea,b);
+setreg(4,0,a);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440406;
+}
+L00440405:{ /* jmp dword ptr [edi*4 + 0x440560] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440405u,"\xff\x24\xbd\x60\x05\x44\x00",7),0)){
+if(full_patch_step(0x00440405u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044040cu;
+uint32_t ea=(uint32_t)(0x00440560u+cpu.r[7]*4u);
+uint32_t target=rdm(4,ea);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440406:{ /* and al, 0xbd */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440406u,"\x24\xbd",2),0)){
+if(full_patch_step(0x00440406u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440408u;
+uint32_t a=getreg(1,0),b=0x000000bdu;
+uint32_t r=ALU(4,a,b,1);
+setreg(1,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440408;
+}
+L00440408:{ /* pushal  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440408u,"\x60",1),0)){
+if(full_patch_step(0x00440408u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440409u;
+uint32_t sp=cpu.r[ESP];for(int i=0;i<8;i++)push32(i==ESP?sp:cpu.r[i]);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440409;
+}
+L00440409:{ /* add eax, 0x7fe80044 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440409u,"\x05\x44\x00\xe8\x7f",5),0)){
+if(full_patch_step(0x00440409u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044040eu;
+uint32_t a=getreg(4,0),b=0x7fe80044u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044040e;
+}
+L0044040c:{ /* call 0x435f90 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044040cu,"\xe8\x7f\x5b\xff\xff",5),0)){
+if(full_patch_step(0x0044040cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440411u;
+uint32_t target=0x00435f90u;
+push32(0x00440411u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044040e:{ /* pop ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044040eu,"\x5b",1),0)){
+if(full_patch_step(0x0044040eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044040fu;
+uint32_t v=pop32();setreg(4,3,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440411:{ /* mov ebp, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440411u,"\x8b\xe8",2),0)){
+if(full_patch_step(0x00440411u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440413u;
+setreg(4,5,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440413;
+}
+L00440413:{ /* call 0x435fa0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440413u,"\xe8\x88\x5b\xff\xff",5),0)){
+if(full_patch_step(0x00440413u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440418u;
+uint32_t target=0x00435fa0u;
+push32(0x00440418u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440418:{ /* mov dword ptr [esp + 0x10], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440418u,"\x89\x44\x24\x10",4),0)){
+if(full_patch_step(0x00440418u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044041cu;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044041c;
+}
+L0044041c:{ /* jmp 0x440488 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044041cu,"\xeb\x6a",2),0)){
+if(full_patch_step(0x0044041cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044041eu;
+uint32_t target=0x00440488u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440488;
+}
+L0044041e:{ /* call 0x4054c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044041eu,"\xe8\x9d\x50\xfc\xff",5),0)){
+if(full_patch_step(0x0044041eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440423u;
+uint32_t target=0x004054c0u;
+push32(0x00440423u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440423:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440423u,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x00440423u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440426u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440426;
+}
+L00440426:{ /* je 0x440506 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440426u,"\x0f\x84\xda\x00\x00\x00",6),0)){
+if(full_patch_step(0x00440426u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044042cu;
+if(cond(4))cpu.eip=0x00440506u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440506u)goto L00440506;
+goto L0044042c;
+}
+L0044042c:{ /* call 0x405410 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044042cu,"\xe8\xdf\x4f\xfc\xff",5),0)){
+if(full_patch_step(0x0044042cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440431u;
+uint32_t target=0x00405410u;
+push32(0x00440431u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440431:{ /* mov ebp, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440431u,"\x8b\xe8",2),0)){
+if(full_patch_step(0x00440431u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440433u;
+setreg(4,5,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440433;
+}
+L00440433:{ /* call 0x405420 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440433u,"\xe8\xe8\x4f\xfc\xff",5),0)){
+if(full_patch_step(0x00440433u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440438u;
+uint32_t target=0x00405420u;
+push32(0x00440438u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440438:{ /* mov dword ptr [esp + 0x10], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440438u,"\x89\x44\x24\x10",4),0)){
+if(full_patch_step(0x00440438u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044043cu;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044043c;
+}
+L0044043c:{ /* jmp 0x440488 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044043cu,"\xeb\x4a",2),0)){
+if(full_patch_step(0x0044043cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044043eu;
+uint32_t target=0x00440488u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440488;
+}
+L0044043e:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044043eu,"\x6a\x00",2),0)){
+if(full_patch_step(0x0044043eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440440u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440440;
+}
+L00440440:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440440u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440440u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440442u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440442;
+}
+L00440442:{ /* call 0x43db30 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440442u,"\xe8\xe9\xd6\xff\xff",5),0)){
+if(full_patch_step(0x00440442u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440447u;
+uint32_t target=0x0043db30u;
+push32(0x00440447u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440447:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440447u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440447u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044044au;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044044a;
+}
+L0044044a:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044044au,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x0044044au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044044du;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044044d;
+}
+L0044044d:{ /* je 0x440506 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044044du,"\x0f\x84\xb3\x00\x00\x00",6),0)){
+if(full_patch_step(0x0044044du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440453u;
+if(cond(4))cpu.eip=0x00440506u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440506u)goto L00440506;
+goto L00440453;
+}
+L00440453:{ /* call 0x43db10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440453u,"\xe8\xb8\xd6\xff\xff",5),0)){
+if(full_patch_step(0x00440453u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440458u;
+uint32_t target=0x0043db10u;
+push32(0x00440458u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440458:{ /* mov ebp, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440458u,"\x8b\xe8",2),0)){
+if(full_patch_step(0x00440458u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044045au;
+setreg(4,5,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044045a;
+}
+L0044045a:{ /* call 0x43db20 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044045au,"\xe8\xc1\xd6\xff\xff",5),0)){
+if(full_patch_step(0x0044045au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044045fu;
+uint32_t target=0x0043db20u;
+push32(0x0044045fu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044045f:{ /* mov dword ptr [esp + 0x10], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044045fu,"\x89\x44\x24\x10",4),0)){
+if(full_patch_step(0x0044045fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440463u;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440463;
+}
+L00440463:{ /* jmp 0x440488 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440463u,"\xeb\x23",2),0)){
+if(full_patch_step(0x00440463u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440465u;
+uint32_t target=0x00440488u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440488;
+}
+L00440465:{ /* push 0x492b20 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440465u,"\x68\x20\x2b\x49\x00",5),0)){
+if(full_patch_step(0x00440465u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044046au;
+uint32_t v=0x00492b20u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044046a;
+}
+L0044046a:{ /* call 0x478bd0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044046au,"\xe8\x61\x87\x03\x00",5),0)){
+if(full_patch_step(0x0044046au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044046fu;
+uint32_t target=0x00478bd0u;
+push32(0x0044046fu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044046f:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044046fu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044046fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440472u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440472;
+}
+L00440472:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440472u,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x00440472u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440475u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440475;
+}
+L00440475:{ /* je 0x440506 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440475u,"\x0f\x84\x8b\x00\x00\x00",6),0)){
+if(full_patch_step(0x00440475u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044047bu;
+if(cond(4))cpu.eip=0x00440506u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440506u)goto L00440506;
+goto L0044047b;
+}
+L0044047b:{ /* mov ebp, 0x492b20 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044047bu,"\xbd\x20\x2b\x49\x00",5),0)){
+if(full_patch_step(0x0044047bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440480u;
+setreg(4,5,0x00492b20u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440480;
+}
+L00440480:{ /* mov dword ptr [esp + 0x10], 0x497614 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440480u,"\xc7\x44\x24\x10\x14\x76\x49\x00",8),0)){
+if(full_patch_step(0x00440480u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440488u;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+wrm(4,ea,0x00497614u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440488;
+}
+L00440488:{ /* mov eax, dword ptr [esp + 0x10] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440488u,"\x8b\x44\x24\x10",4),0)){
+if(full_patch_step(0x00440488u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044048cu;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044048c;
+}
+L0044048c:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044048cu,"\x50",1),0)){
+if(full_patch_step(0x0044048cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044048du;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044048d;
+}
+L0044048d:{ /* push 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044048du,"\x6a\x02",2),0)){
+if(full_patch_step(0x0044048du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044048fu;
+uint32_t v=0x00000002u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044048f;
+}
+L0044048f:{ /* call 0x43b540 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044048fu,"\xe8\xac\xb0\xff\xff",5),0)){
+if(full_patch_step(0x0044048fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440494u;
+uint32_t target=0x0043b540u;
+push32(0x00440494u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440494:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440494u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440494u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440497u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440497;
+}
+L00440497:{ /* lea ecx, [esp + 0x1c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440497u,"\x8d\x4c\x24\x1c",4),0)){
+if(full_patch_step(0x00440497u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044049bu;
+uint32_t ea=(uint32_t)(0x0000001cu+cpu.r[4]*1u);
+setreg(4,1,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044049b;
+}
+L0044049b:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044049bu,"\x50",1),0)){
+if(full_patch_step(0x0044049bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044049cu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044049c;
+}
+L0044049c:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044049cu,"\x51",1),0)){
+if(full_patch_step(0x0044049cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044049du;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044049d;
+}
+L0044049d:{ /* call 0x478bb0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044049du,"\xe8\x0e\x87\x03\x00",5),0)){
+if(full_patch_step(0x0044049du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404a2u;
+uint32_t target=0x00478bb0u;
+push32(0x004404a2u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404a2:{ /* lea edx, [esp + 0x24] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404a2u,"\x8d\x54\x24\x24",4),0)){
+if(full_patch_step(0x004404a2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404a6u;
+uint32_t ea=(uint32_t)(0x00000024u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404a6;
+}
+L004404a6:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404a6u,"\x52",1),0)){
+if(full_patch_step(0x004404a6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404a7u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404a7;
+}
+L004404a7:{ /* call 0x426770 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404a7u,"\xe8\xc4\x62\xfe\xff",5),0)){
+if(full_patch_step(0x004404a7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404acu;
+uint32_t target=0x00426770u;
+push32(0x004404acu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404ac:{ /* mov esi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404acu,"\x8b\xf0",2),0)){
+if(full_patch_step(0x004404acu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404aeu;
+setreg(4,6,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404ae;
+}
+L004404ae:{ /* add esp, 0x10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404aeu,"\x83\xc4\x10",3),0)){
+if(full_patch_step(0x004404aeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404b1u;
+uint32_t a=getreg(4,4),b=0x00000010u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404b1;
+}
+L004404b1:{ /* test esi, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404b1u,"\x85\xf6",2),0)){
+if(full_patch_step(0x004404b1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404b3u;
+uint32_t a=getreg(4,6),b=getreg(4,6);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404b3;
+}
+L004404b3:{ /* je 0x440506 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404b3u,"\x74\x51",2),0)){
+if(full_patch_step(0x004404b3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404b5u;
+if(cond(4))cpu.eip=0x00440506u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440506u)goto L00440506;
+goto L004404b5;
+}
+L004404b5:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404b5u,"\x56",1),0)){
+if(full_patch_step(0x004404b5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404b6u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404b6;
+}
+L004404b6:{ /* call 0x426860 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404b6u,"\xe8\xa5\x63\xfe\xff",5),0)){
+if(full_patch_step(0x004404b6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404bbu;
+uint32_t target=0x00426860u;
+push32(0x004404bbu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404bb:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404bbu,"\x8b\xf8",2),0)){
+if(full_patch_step(0x004404bbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404bdu;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404bd;
+}
+L004404bd:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404bdu,"\x57",1),0)){
+if(full_patch_step(0x004404bdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404beu;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404be;
+}
+L004404be:{ /* call 0x47c1af */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404beu,"\xe8\xec\xbc\x03\x00",5),0)){
+if(full_patch_step(0x004404beu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404c3u;
+uint32_t target=0x0047c1afu;
+push32(0x004404c3u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404c3:{ /* mov ebx, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404c3u,"\x8b\xd8",2),0)){
+if(full_patch_step(0x004404c3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404c5u;
+setreg(4,3,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404c5;
+}
+L004404c5:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404c5u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x004404c5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404c8u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404c8;
+}
+L004404c8:{ /* test ebx, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404c8u,"\x85\xdb",2),0)){
+if(full_patch_step(0x004404c8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404cau;
+uint32_t a=getreg(4,3),b=getreg(4,3);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404ca;
+}
+L004404ca:{ /* je 0x440546 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404cau,"\x74\x7a",2),0)){
+if(full_patch_step(0x004404cau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404ccu;
+if(cond(4))cpu.eip=0x00440546u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440546u)goto L00440546;
+goto L004404cc;
+}
+L004404cc:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404ccu,"\x57",1),0)){
+if(full_patch_step(0x004404ccu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404cdu;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404cd;
+}
+L004404cd:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404cdu,"\x53",1),0)){
+if(full_patch_step(0x004404cdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404ceu;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404ce;
+}
+L004404ce:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404ceu,"\x56",1),0)){
+if(full_patch_step(0x004404ceu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404cfu;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404cf;
+}
+L004404cf:{ /* call 0x4267d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404cfu,"\xe8\xfc\x62\xfe\xff",5),0)){
+if(full_patch_step(0x004404cfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404d4u;
+uint32_t target=0x004267d0u;
+push32(0x004404d4u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404d4:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404d4u,"\x56",1),0)){
+if(full_patch_step(0x004404d4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404d5u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404d5;
+}
+L004404d5:{ /* call 0x426830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404d5u,"\xe8\x56\x63\xfe\xff",5),0)){
+if(full_patch_step(0x004404d5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404dau;
+uint32_t target=0x00426830u;
+push32(0x004404dau);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404da:{ /* push ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404dau,"\x55",1),0)){
+if(full_patch_step(0x004404dau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404dbu;
+uint32_t v=getreg(4,5);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404db;
+}
+L004404db:{ /* call 0x4267a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404dbu,"\xe8\xc0\x62\xfe\xff",5),0)){
+if(full_patch_step(0x004404dbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404e0u;
+uint32_t target=0x004267a0u;
+push32(0x004404e0u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404e0:{ /* mov esi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404e0u,"\x8b\xf0",2),0)){
+if(full_patch_step(0x004404e0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404e2u;
+setreg(4,6,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404e2;
+}
+L004404e2:{ /* add esp, 0x14 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404e2u,"\x83\xc4\x14",3),0)){
+if(full_patch_step(0x004404e2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404e5u;
+uint32_t a=getreg(4,4),b=0x00000014u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404e5;
+}
+L004404e5:{ /* test esi, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404e5u,"\x85\xf6",2),0)){
+if(full_patch_step(0x004404e5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404e7u;
+uint32_t a=getreg(4,6),b=getreg(4,6);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404e7;
+}
+L004404e7:{ /* je 0x44052e */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404e7u,"\x74\x45",2),0)){
+if(full_patch_step(0x004404e7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404e9u;
+if(cond(4))cpu.eip=0x0044052eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044052eu)goto L0044052e;
+goto L004404e9;
+}
+L004404e9:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404e9u,"\x57",1),0)){
+if(full_patch_step(0x004404e9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404eau;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404ea;
+}
+L004404ea:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404eau,"\x53",1),0)){
+if(full_patch_step(0x004404eau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404ebu;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404eb;
+}
+L004404eb:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404ebu,"\x56",1),0)){
+if(full_patch_step(0x004404ebu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404ecu;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404ec;
+}
+L004404ec:{ /* call 0x426800 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404ecu,"\xe8\x0f\x63\xfe\xff",5),0)){
+if(full_patch_step(0x004404ecu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404f1u;
+uint32_t target=0x00426800u;
+push32(0x004404f1u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404f1:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404f1u,"\x56",1),0)){
+if(full_patch_step(0x004404f1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404f2u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404f2;
+}
+L004404f2:{ /* call 0x426830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404f2u,"\xe8\x39\x63\xfe\xff",5),0)){
+if(full_patch_step(0x004404f2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404f7u;
+uint32_t target=0x00426830u;
+push32(0x004404f7u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404f7:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404f7u,"\x53",1),0)){
+if(full_patch_step(0x004404f7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404f8u;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004404f8;
+}
+L004404f8:{ /* call 0x47c1a4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404f8u,"\xe8\xa7\xbc\x03\x00",5),0)){
+if(full_patch_step(0x004404f8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004404fdu;
+uint32_t target=0x0047c1a4u;
+push32(0x004404fdu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004404fd:{ /* mov edi, dword ptr [esp + 0x28] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004404fdu,"\x8b\x7c\x24\x28",4),0)){
+if(full_patch_step(0x004404fdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440501u;
+uint32_t ea=(uint32_t)(0x00000028u+cpu.r[4]*1u);
+setreg(4,7,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440501;
+}
+L00440501:{ /* add esp, 0x14 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440501u,"\x83\xc4\x14",3),0)){
+if(full_patch_step(0x00440501u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440504u;
+uint32_t a=getreg(4,4),b=0x00000014u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440504;
+}
+L00440504:{ /* xor ebx, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440504u,"\x33\xdb",2),0)){
+if(full_patch_step(0x00440504u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440506u;
+uint32_t a=getreg(4,3),b=getreg(4,3);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,3,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440506;
+}
+L00440506:{ /* inc edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440506u,"\x47",1),0)){
+if(full_patch_step(0x00440506u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440507u;
+setreg(4,7,incdec(0,getreg(4,7),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440507;
+}
+L00440507:{ /* cmp edi, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440507u,"\x83\xff\x04",3),0)){
+if(full_patch_step(0x00440507u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044050au;
+uint32_t a=getreg(4,7),b=0x00000004u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044050a;
+}
+L0044050a:{ /* mov dword ptr [esp + 0x14], edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044050au,"\x89\x7c\x24\x14",4),0)){
+if(full_patch_step(0x0044050au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044050eu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+wrm(4,ea,getreg(4,7));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044050e;
+}
+L0044050e:{ /* jl 0x4403fc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044050eu,"\x0f\x8c\xe8\xfe\xff\xff",6),0)){
+if(full_patch_step(0x0044050eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440514u;
+if(cond(12))cpu.eip=0x004403fcu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004403fcu)goto L004403fc;
+goto L00440514;
+}
+L00440514:{ /* push 0x497634 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440514u,"\x68\x34\x76\x49\x00",5),0)){
+if(full_patch_step(0x00440514u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440519u;
+uint32_t v=0x00497634u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440519;
+}
+L00440519:{ /* call 0x4267a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440519u,"\xe8\x82\x62\xfe\xff",5),0)){
+if(full_patch_step(0x00440519u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044051eu;
+uint32_t target=0x004267a0u;
+push32(0x0044051eu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044051e:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044051eu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044051eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440521u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440521;
+}
+L00440521:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440521u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440521u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440523u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440523;
+}
+L00440523:{ /* je 0x44052e */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440523u,"\x74\x09",2),0)){
+if(full_patch_step(0x00440523u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440525u;
+if(cond(4))cpu.eip=0x0044052eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044052eu)goto L0044052e;
+goto L00440525;
+}
+L00440525:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440525u,"\x50",1),0)){
+if(full_patch_step(0x00440525u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440526u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440526;
+}
+L00440526:{ /* call 0x426830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440526u,"\xe8\x05\x63\xfe\xff",5),0)){
+if(full_patch_step(0x00440526u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044052bu;
+uint32_t target=0x00426830u;
+push32(0x0044052bu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044052b:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044052bu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044052bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044052eu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044052e;
+}
+L0044052e:{ /* test ebx, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044052eu,"\x85\xdb",2),0)){
+if(full_patch_step(0x0044052eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440530u;
+uint32_t a=getreg(4,3),b=getreg(4,3);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440530;
+}
+L00440530:{ /* je 0x44053b */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440530u,"\x74\x09",2),0)){
+if(full_patch_step(0x00440530u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440532u;
+if(cond(4))cpu.eip=0x0044053bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044053bu)goto L0044053b;
+goto L00440532;
+}
+L00440532:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440532u,"\x53",1),0)){
+if(full_patch_step(0x00440532u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440533u;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440533;
+}
+L00440533:{ /* call 0x47c1a4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440533u,"\xe8\x6c\xbc\x03\x00",5),0)){
+if(full_patch_step(0x00440533u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440538u;
+uint32_t target=0x0047c1a4u;
+push32(0x00440538u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440538:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440538u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440538u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044053bu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044053b;
+}
+L0044053b:{ /* pop edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044053bu,"\x5f",1),0)){
+if(full_patch_step(0x0044053bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044053cu;
+uint32_t v=pop32();setreg(4,7,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044053c;
+}
+L0044053c:{ /* pop esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044053cu,"\x5e",1),0)){
+if(full_patch_step(0x0044053cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044053du;
+uint32_t v=pop32();setreg(4,6,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044053d;
+}
+L0044053d:{ /* pop ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044053du,"\x5d",1),0)){
+if(full_patch_step(0x0044053du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044053eu;
+uint32_t v=pop32();setreg(4,5,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044053e;
+}
+L0044053e:{ /* pop ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044053eu,"\x5b",1),0)){
+if(full_patch_step(0x0044053eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044053fu;
+uint32_t v=pop32();setreg(4,3,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044053f;
+}
+L0044053f:{ /* add esp, 0x10c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044053fu,"\x81\xc4\x0c\x01\x00\x00",6),0)){
+if(full_patch_step(0x0044053fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440545u;
+uint32_t a=getreg(4,4),b=0x0000010cu;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440545;
+}
+L00440545:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440545u,"\xc3",1),0)){
+if(full_patch_step(0x00440545u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440546u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440546:{ /* test esi, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440546u,"\x85\xf6",2),0)){
+if(full_patch_step(0x00440546u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440548u;
+uint32_t a=getreg(4,6),b=getreg(4,6);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440548;
+}
+L00440548:{ /* je 0x44053b */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440548u,"\x74\xf1",2),0)){
+if(full_patch_step(0x00440548u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044054au;
+if(cond(4))cpu.eip=0x0044053bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044053bu)goto L0044053b;
+goto L0044054a;
+}
+L0044054a:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044054au,"\x56",1),0)){
+if(full_patch_step(0x0044054au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044054bu;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044054b;
+}
+L0044054b:{ /* call 0x426830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044054bu,"\xe8\xe0\x62\xfe\xff",5),0)){
+if(full_patch_step(0x0044054bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440550u;
+uint32_t target=0x00426830u;
+push32(0x00440550u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440550:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440550u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440550u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440553u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440553;
+}
+L00440553:{ /* pop edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440553u,"\x5f",1),0)){
+if(full_patch_step(0x00440553u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440554u;
+uint32_t v=pop32();setreg(4,7,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440554;
+}
+L00440554:{ /* pop esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440554u,"\x5e",1),0)){
+if(full_patch_step(0x00440554u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440555u;
+uint32_t v=pop32();setreg(4,6,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440555;
+}
+L00440555:{ /* pop ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440555u,"\x5d",1),0)){
+if(full_patch_step(0x00440555u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440556u;
+uint32_t v=pop32();setreg(4,5,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440556;
+}
+L00440556:{ /* pop ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440556u,"\x5b",1),0)){
+if(full_patch_step(0x00440556u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440557u;
+uint32_t v=pop32();setreg(4,3,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440557;
+}
+L00440557:{ /* add esp, 0x10c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440557u,"\x81\xc4\x0c\x01\x00\x00",6),0)){
+if(full_patch_step(0x00440557u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044055du;
+uint32_t a=getreg(4,4),b=0x0000010cu;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044055d;
+}
+L0044055d:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044055du,"\xc3",1),0)){
+if(full_patch_step(0x0044055du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044055eu;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L0044055e:{ /* mov edi, edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044055eu,"\x8b\xff",2),0)){
+if(full_patch_step(0x0044055eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440560u;
+setreg(4,7,getreg(4,7));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440560;
+}
+L00440560:{ /* or al, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440560u,"\x0c\x04",2),0)){
+if(full_patch_step(0x00440560u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440562u;
+uint32_t a=getreg(1,0),b=0x00000004u;
+uint32_t r=ALU(1,a,b,1);
+setreg(1,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440562;
+}
+L00440562:{ /* inc esp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440562u,"\x44",1),0)){
+if(full_patch_step(0x00440562u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440563u;
+setreg(4,4,incdec(0,getreg(4,4),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440563;
+}
+L00440563:{ /* add byte ptr [esi], bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440563u,"\x00\x1e",2),0)){
+if(full_patch_step(0x00440563u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440565u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,3);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440565;
+}
+L00440565:{ /* add al, 0x44 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440565u,"\x04\x44",2),0)){
+if(full_patch_step(0x00440565u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440567u;
+uint32_t a=getreg(1,0),b=0x00000044u;
+uint32_t r=ALU(0,a,b,1);
+setreg(1,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440567;
+}
+L00440567:{ /* add byte ptr [esi], bh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440567u,"\x00\x3e",2),0)){
+if(full_patch_step(0x00440567u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440569u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,7);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440569;
+}
+L00440569:{ /* add al, 0x44 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440569u,"\x04\x44",2),0)){
+if(full_patch_step(0x00440569u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044056bu;
+uint32_t a=getreg(1,0),b=0x00000044u;
+uint32_t r=ALU(0,a,b,1);
+setreg(1,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044056b;
+}
+L0044056b:{ /* add byte ptr [ebp + 4], ah */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044056bu,"\x00\x65\x04",3),0)){
+if(full_patch_step(0x0044056bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044056eu;
+uint32_t ea=(uint32_t)(0x00000004u+cpu.r[5]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,4);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044056e;
+}
+L0044056e:{ /* inc esp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044056eu,"\x44",1),0)){
+if(full_patch_step(0x0044056eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044056fu;
+setreg(4,4,incdec(0,getreg(4,4),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044056f;
+}
+L0044056f:{ /* add byte ptr [ebx - 0x7cf7dbbc], cl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044056fu,"\x00\x8b\x44\x24\x08\x83",6),0)){
+if(full_patch_step(0x0044056fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440575u;
+uint32_t ea=(uint32_t)(0x83082444u+cpu.r[3]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,1);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440575;
+}
+L00440570:{ /* mov eax, dword ptr [esp + 8] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440570u,"\x8b\x44\x24\x08",4),0)){
+if(full_patch_step(0x00440570u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440574u;
+uint32_t ea=(uint32_t)(0x00000008u+cpu.r[4]*1u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440574;
+}
+L00440574:{ /* sub eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440574u,"\x83\xe8\x02",3),0)){
+if(full_patch_step(0x00440574u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440577u;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440577;
+}
+L00440575:{ /* call 0x2d50797c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440575u,"\xe8\x02\x74\x0c\x2d",5),0)){
+if(full_patch_step(0x00440575u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044057au;
+uint32_t target=0x2d50797cu;
+push32(0x0044057au);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440577:{ /* je 0x440585 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440577u,"\x74\x0c",2),0)){
+if(full_patch_step(0x00440577u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440579u;
+if(cond(4))cpu.eip=0x00440585u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440585u)goto L00440585;
+goto L00440579;
+}
+L00440579:{ /* sub eax, 0x10e */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440579u,"\x2d\x0e\x01\x00\x00",5),0)){
+if(full_patch_step(0x00440579u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044057eu;
+uint32_t a=getreg(4,0),b=0x0000010eu;
+uint32_t r=ALU(5,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044057e;
+}
+L0044057a:{ /* push cs */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044057au,"\x0e",1),0)){
+if(full_patch_step(0x0044057au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044057bu;
+full_stop(0x0044057au,"unsupported core opcode 0e");return n;}
+L0044057b:{ /* add dword ptr [eax], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044057bu,"\x01\x00",2),0)){
+if(full_patch_step(0x0044057bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044057du;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(0,a,b,4);
+wrm(4,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044057d;
+}
+L0044057d:{ /* add byte ptr [edi + ecx + 0x33], dh */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044057du,"\x00\x74\x0f\x33",4),0)){
+if(full_patch_step(0x0044057du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440581u;
+uint32_t ea=(uint32_t)(0x00000033u+cpu.r[7]*1u+cpu.r[1]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,6);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440581;
+}
+L0044057e:{ /* je 0x44058f */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044057eu,"\x74\x0f",2),0)){
+if(full_patch_step(0x0044057eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440580u;
+if(cond(4))cpu.eip=0x0044058fu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044058fu)goto L0044058f;
+goto L00440580;
+}
+L00440580:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440580u,"\x33\xc0",2),0)){
+if(full_patch_step(0x00440580u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440582u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440582;
+}
+L00440581:{ /* rol dl, 0x10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440581u,"\xc0\xc2\x10",3),0)){
+if(full_patch_step(0x00440581u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440584u;
+setreg(1,2,shiftop(0,getreg(1,2),0x00000010u,1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440584;
+}
+L00440582:{ /* ret 0x10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440582u,"\xc2\x10\x00",3),0)){
+if(full_patch_step(0x00440582u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440585u;
+cpu.eip=pop32();
+cpu.r[ESP]+=16u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440584:{ /* add bh, al */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440584u,"\x00\xc7",2),0)){
+if(full_patch_step(0x00440584u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440586u;
+uint32_t a=getreg(1,7),b=getreg(1,0);
+uint32_t r=ALU(0,a,b,1);
+setreg(1,7,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440586;
+}
+L00440585:{ /* mov dword ptr [0xbc9300], 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440585u,"\xc7\x05\x00\x93\xbc\x00\x00\x00\x00\x00",10),0)){
+if(full_patch_step(0x00440585u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044058fu;
+uint32_t ea=(uint32_t)(0x00bc9300u);
+wrm(4,ea,0x00000000u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044058f;
+}
+L00440586:{ /* add eax, 0xbc9300 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440586u,"\x05\x00\x93\xbc\x00",5),0)){
+if(full_patch_step(0x00440586u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044058bu;
+uint32_t a=getreg(4,0),b=0x00bc9300u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044058b;
+}
+L0044058b:{ /* add byte ptr [eax], al */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044058bu,"\x00\x00",2),0)){
+if(full_patch_step(0x0044058bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044058du;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,0);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044058d;
+}
+L0044058d:{ /* add byte ptr [eax], al */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044058du,"\x00\x00",2),0)){
+if(full_patch_step(0x0044058du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044058fu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+uint32_t a=rdm(1,ea),b=getreg(1,0);
+uint32_t r=ALU(0,a,b,1);
+wrm(1,ea,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044058f;
+}
+L0044058f:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044058fu,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x0044058fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440594u;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440594;
+}
+L00440594:{ /* ret 0x10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440594u,"\xc2\x10\x00",3),0)){
+if(full_patch_step(0x00440594u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440597u;
+cpu.eip=pop32();
+cpu.r[ESP]+=16u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440597:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440597u,"\x90",1),0)){
+if(full_patch_step(0x00440597u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440598u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440598;
+}
+L00440598:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440598u,"\x90",1),0)){
+if(full_patch_step(0x00440598u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440599u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440599;
+}
+L00440599:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440599u,"\x90",1),0)){
+if(full_patch_step(0x00440599u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044059au;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044059a;
+}
+L0044059a:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044059au,"\x90",1),0)){
+if(full_patch_step(0x0044059au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044059bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044059b;
+}
+L0044059b:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044059bu,"\x90",1),0)){
+if(full_patch_step(0x0044059bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044059cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044059c;
+}
+L0044059c:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044059cu,"\x90",1),0)){
+if(full_patch_step(0x0044059cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044059du;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044059d;
+}
+L0044059d:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044059du,"\x90",1),0)){
+if(full_patch_step(0x0044059du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044059eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044059e;
+}
+L0044059e:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044059eu,"\x90",1),0)){
+if(full_patch_step(0x0044059eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044059fu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044059f;
+}
+L0044059f:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044059fu,"\x90",1),0)){
+if(full_patch_step(0x0044059fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405a0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405a0;
+}
+L004405a0:{ /* mov eax, dword ptr [0x256c098] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405a0u,"\xa1\x98\xc0\x56\x02",5),0)){
+if(full_patch_step(0x004405a0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405a5u;
+uint32_t ea=(uint32_t)(0x0256c098u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405a5;
+}
+L004405a5:{ /* mov ecx, dword ptr [0x256c094] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405a5u,"\x8b\x0d\x94\xc0\x56\x02",6),0)){
+if(full_patch_step(0x004405a5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405abu;
+uint32_t ea=(uint32_t)(0x0256c094u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405ab;
+}
+L004405ab:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405abu,"\x6a\x00",2),0)){
+if(full_patch_step(0x004405abu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405adu;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405ad;
+}
+L004405ad:{ /* push 0x440570 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405adu,"\x68\x70\x05\x44\x00",5),0)){
+if(full_patch_step(0x004405adu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405b2u;
+uint32_t v=0x00440570u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405b2;
+}
+L004405b2:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405b2u,"\x50",1),0)){
+if(full_patch_step(0x004405b2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405b3u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405b3;
+}
+L004405b3:{ /* push 0x7a */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405b3u,"\x6a\x7a",2),0)){
+if(full_patch_step(0x004405b3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405b5u;
+uint32_t v=0x0000007au;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405b5;
+}
+L004405b5:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405b5u,"\x51",1),0)){
+if(full_patch_step(0x004405b5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405b6u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405b6;
+}
+L004405b6:{ /* call dword ptr [0x486208] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405b6u,"\xff\x15\x08\x62\x48\x00",6),0)){
+if(full_patch_step(0x004405b6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405bcu;
+uint32_t ea=(uint32_t)(0x00486208u);
+uint32_t target=rdm(4,ea);
+push32(0x004405bcu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004405bc:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405bcu,"\x85\xc0",2),0)){
+if(full_patch_step(0x004405bcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405beu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405be;
+}
+L004405be:{ /* mov dword ptr [0xbc9300], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405beu,"\xa3\x00\x93\xbc\x00",5),0)){
+if(full_patch_step(0x004405beu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405c3u;
+uint32_t ea=(uint32_t)(0x00bc9300u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405c3;
+}
+L004405c3:{ /* jne 0x4405c6 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405c3u,"\x75\x01",2),0)){
+if(full_patch_step(0x004405c3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405c5u;
+if(cond(5))cpu.eip=0x004405c6u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004405c6u)goto L004405c6;
+goto L004405c5;
+}
+L004405c5:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405c5u,"\xc3",1),0)){
+if(full_patch_step(0x004405c5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405c6u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004405c6:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405c6u,"\x50",1),0)){
+if(full_patch_step(0x004405c6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405c7u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405c7;
+}
+L004405c7:{ /* call 0x4786c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405c7u,"\xe8\xf4\x80\x03\x00",5),0)){
+if(full_patch_step(0x004405c7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405ccu;
+uint32_t target=0x004786c0u;
+push32(0x004405ccu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004405cc:{ /* mov edx, dword ptr [0xbc9300] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405ccu,"\x8b\x15\x00\x93\xbc\x00",6),0)){
+if(full_patch_step(0x004405ccu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405d2u;
+uint32_t ea=(uint32_t)(0x00bc9300u);
+setreg(4,2,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405d2;
+}
+L004405d2:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405d2u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x004405d2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405d5u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405d5;
+}
+L004405d5:{ /* push 5 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405d5u,"\x6a\x05",2),0)){
+if(full_patch_step(0x004405d5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405d7u;
+uint32_t v=0x00000005u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405d7;
+}
+L004405d7:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405d7u,"\x52",1),0)){
+if(full_patch_step(0x004405d7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405d8u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405d8;
+}
+L004405d8:{ /* call dword ptr [0x486220] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405d8u,"\xff\x15\x20\x62\x48\x00",6),0)){
+if(full_patch_step(0x004405d8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405deu;
+uint32_t ea=(uint32_t)(0x00486220u);
+uint32_t target=rdm(4,ea);
+push32(0x004405deu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004405de:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405deu,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x004405deu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405e3u;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405e3;
+}
+L004405e3:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405e3u,"\xc3",1),0)){
+if(full_patch_step(0x004405e3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405e4u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004405e4:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405e4u,"\x90",1),0)){
+if(full_patch_step(0x004405e4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405e5u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405e5;
+}
+L004405e5:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405e5u,"\x90",1),0)){
+if(full_patch_step(0x004405e5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405e6u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405e6;
+}
+L004405e6:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405e6u,"\x90",1),0)){
+if(full_patch_step(0x004405e6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405e7u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405e7;
+}
+L004405e7:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405e7u,"\x90",1),0)){
+if(full_patch_step(0x004405e7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405e8u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405e8;
+}
+L004405e8:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405e8u,"\x90",1),0)){
+if(full_patch_step(0x004405e8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405e9u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405e9;
+}
+L004405e9:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405e9u,"\x90",1),0)){
+if(full_patch_step(0x004405e9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405eau;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405ea;
+}
+L004405ea:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405eau,"\x90",1),0)){
+if(full_patch_step(0x004405eau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405ebu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405eb;
+}
+L004405eb:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405ebu,"\x90",1),0)){
+if(full_patch_step(0x004405ebu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405ecu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405ec;
+}
+L004405ec:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405ecu,"\x90",1),0)){
+if(full_patch_step(0x004405ecu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405edu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405ed;
+}
+L004405ed:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405edu,"\x90",1),0)){
+if(full_patch_step(0x004405edu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405eeu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405ee;
+}
+L004405ee:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405eeu,"\x90",1),0)){
+if(full_patch_step(0x004405eeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405efu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405ef;
+}
+L004405ef:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405efu,"\x90",1),0)){
+if(full_patch_step(0x004405efu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405f0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405f0;
+}
+L004405f0:{ /* mov eax, dword ptr [0xbc9300] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405f0u,"\xa1\x00\x93\xbc\x00",5),0)){
+if(full_patch_step(0x004405f0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405f5u;
+uint32_t ea=(uint32_t)(0x00bc9300u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405f5;
+}
+L004405f5:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405f5u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004405f5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405f7u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405f7;
+}
+L004405f7:{ /* je 0x440600 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405f7u,"\x74\x07",2),0)){
+if(full_patch_step(0x004405f7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405f9u;
+if(cond(4))cpu.eip=0x00440600u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440600u)goto L00440600;
+goto L004405f9;
+}
+L004405f9:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405f9u,"\x50",1),0)){
+if(full_patch_step(0x004405f9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004405fau;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405fa;
+}
+L004405fa:{ /* call dword ptr [0x48624c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004405fau,"\xff\x15\x4c\x62\x48\x00",6),0)){
+if(full_patch_step(0x004405fau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440600u;
+uint32_t ea=(uint32_t)(0x0048624cu);
+uint32_t target=rdm(4,ea);
+push32(0x00440600u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440600:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440600u,"\xc3",1),0)){
+if(full_patch_step(0x00440600u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440601u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440601:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440601u,"\x90",1),0)){
+if(full_patch_step(0x00440601u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440602u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440602;
+}
+L00440602:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440602u,"\x90",1),0)){
+if(full_patch_step(0x00440602u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440603u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440603;
+}
+L00440603:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440603u,"\x90",1),0)){
+if(full_patch_step(0x00440603u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440604u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440604;
+}
+L00440604:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440604u,"\x90",1),0)){
+if(full_patch_step(0x00440604u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440605u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440605;
+}
+L00440605:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440605u,"\x90",1),0)){
+if(full_patch_step(0x00440605u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440606u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440606;
+}
+L00440606:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440606u,"\x90",1),0)){
+if(full_patch_step(0x00440606u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440607u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440607;
+}
+L00440607:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440607u,"\x90",1),0)){
+if(full_patch_step(0x00440607u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440608u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440608;
+}
+L00440608:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440608u,"\x90",1),0)){
+if(full_patch_step(0x00440608u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440609u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440609;
+}
+L00440609:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440609u,"\x90",1),0)){
+if(full_patch_step(0x00440609u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044060au;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044060a;
+}
+L0044060a:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044060au,"\x90",1),0)){
+if(full_patch_step(0x0044060au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044060bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044060b;
+}
+L0044060b:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044060bu,"\x90",1),0)){
+if(full_patch_step(0x0044060bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044060cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044060c;
+}
+L0044060c:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044060cu,"\x90",1),0)){
+if(full_patch_step(0x0044060cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044060du;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044060d;
+}
+L0044060d:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044060du,"\x90",1),0)){
+if(full_patch_step(0x0044060du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044060eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044060e;
+}
+L0044060e:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044060eu,"\x90",1),0)){
+if(full_patch_step(0x0044060eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044060fu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044060f;
+}
+L0044060f:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044060fu,"\x90",1),0)){
+if(full_patch_step(0x0044060fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440610u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440610;
+}
+L00440610:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440610u,"\x53",1),0)){
+if(full_patch_step(0x00440610u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440611u;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440611;
+}
+L00440611:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440611u,"\x56",1),0)){
+if(full_patch_step(0x00440611u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440612u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440612;
+}
+L00440612:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440612u,"\x57",1),0)){
+if(full_patch_step(0x00440612u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440613u;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440613;
+}
+L00440613:{ /* call 0x417bd0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440613u,"\xe8\xb8\x75\xfd\xff",5),0)){
+if(full_patch_step(0x00440613u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440618u;
+uint32_t target=0x00417bd0u;
+push32(0x00440618u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440618:{ /* mov esi, dword ptr [0xa35d54] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440618u,"\x8b\x35\x54\x5d\xa3\x00",6),0)){
+if(full_patch_step(0x00440618u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044061eu;
+uint32_t ea=(uint32_t)(0x00a35d54u);
+setreg(4,6,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044061e;
+}
+L0044061e:{ /* xor edx, edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044061eu,"\x33\xd2",2),0)){
+if(full_patch_step(0x0044061eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440620u;
+uint32_t a=getreg(4,2),b=getreg(4,2);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,2,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440620;
+}
+L00440620:{ /* test esi, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440620u,"\x85\xf6",2),0)){
+if(full_patch_step(0x00440620u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440622u;
+uint32_t a=getreg(4,6),b=getreg(4,6);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440622;
+}
+L00440622:{ /* jbe 0x440653 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440622u,"\x76\x2f",2),0)){
+if(full_patch_step(0x00440622u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440624u;
+if(cond(6))cpu.eip=0x00440653u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440653u)goto L00440653;
+goto L00440624;
+}
+L00440624:{ /* mov edi, dword ptr [0x497510] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440624u,"\x8b\x3d\x10\x75\x49\x00",6),0)){
+if(full_patch_step(0x00440624u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044062au;
+uint32_t ea=(uint32_t)(0x00497510u);
+setreg(4,7,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044062a;
+}
+L0044062a:{ /* mov ebx, dword ptr [0x497514] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044062au,"\x8b\x1d\x14\x75\x49\x00",6),0)){
+if(full_patch_step(0x0044062au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440630u;
+uint32_t ea=(uint32_t)(0x00497514u);
+setreg(4,3,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440630;
+}
+L00440630:{ /* mov eax, 0xa35d60 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440630u,"\xb8\x60\x5d\xa3\x00",5),0)){
+if(full_patch_step(0x00440630u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440635u;
+setreg(4,0,0x00a35d60u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440635;
+}
+L00440635:{ /* cmp edi, dword ptr [eax - 8] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440635u,"\x3b\x78\xf8",3),0)){
+if(full_patch_step(0x00440635u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440638u;
+uint32_t ea=(uint32_t)(0xfffffff8u+cpu.r[0]*1u);
+uint32_t a=getreg(4,7),b=rdm(4,ea);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440638;
+}
+L00440638:{ /* jne 0x44064b */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440638u,"\x75\x11",2),0)){
+if(full_patch_step(0x00440638u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044063au;
+if(cond(5))cpu.eip=0x0044064bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044064bu)goto L0044064b;
+goto L0044063a;
+}
+L0044063a:{ /* cmp ebx, dword ptr [eax - 4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044063au,"\x3b\x58\xfc",3),0)){
+if(full_patch_step(0x0044063au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044063du;
+uint32_t ea=(uint32_t)(0xfffffffcu+cpu.r[0]*1u);
+uint32_t a=getreg(4,3),b=rdm(4,ea);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044063d;
+}
+L0044063d:{ /* jne 0x44064b */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044063du,"\x75\x0c",2),0)){
+if(full_patch_step(0x0044063du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044063fu;
+if(cond(5))cpu.eip=0x0044064bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044064bu)goto L0044064b;
+goto L0044063f;
+}
+L0044063f:{ /* mov ecx, dword ptr [eax] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044063fu,"\x8b\x08",2),0)){
+if(full_patch_step(0x0044063fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440641u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440641;
+}
+L00440641:{ /* cmp ecx, 0x10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440641u,"\x83\xf9\x10",3),0)){
+if(full_patch_step(0x00440641u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440644u;
+uint32_t a=getreg(4,1),b=0x00000010u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440644;
+}
+L00440644:{ /* je 0x440681 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440644u,"\x74\x3b",2),0)){
+if(full_patch_step(0x00440644u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440646u;
+if(cond(4))cpu.eip=0x00440681u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440681u)goto L00440681;
+goto L00440646;
+}
+L00440646:{ /* cmp ecx, 0x20 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440646u,"\x83\xf9\x20",3),0)){
+if(full_patch_step(0x00440646u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440649u;
+uint32_t a=getreg(4,1),b=0x00000020u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440649;
+}
+L00440649:{ /* je 0x440681 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440649u,"\x74\x36",2),0)){
+if(full_patch_step(0x00440649u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044064bu;
+if(cond(4))cpu.eip=0x00440681u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440681u)goto L00440681;
+goto L0044064b;
+}
+L0044064b:{ /* inc edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044064bu,"\x42",1),0)){
+if(full_patch_step(0x0044064bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044064cu;
+setreg(4,2,incdec(0,getreg(4,2),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044064c;
+}
+L0044064c:{ /* add eax, 0xc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044064cu,"\x83\xc0\x0c",3),0)){
+if(full_patch_step(0x0044064cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044064fu;
+uint32_t a=getreg(4,0),b=0x0000000cu;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044064f;
+}
+L0044064f:{ /* cmp edx, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044064fu,"\x3b\xd6",2),0)){
+if(full_patch_step(0x0044064fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440651u;
+uint32_t a=getreg(4,2),b=getreg(4,6);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440651;
+}
+L00440651:{ /* jb 0x440635 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440651u,"\x72\xe2",2),0)){
+if(full_patch_step(0x00440651u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440653u;
+if(cond(2))cpu.eip=0x00440635u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440635u)goto L00440635;
+goto L00440653;
+}
+L00440653:{ /* push 0x14 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440653u,"\x6a\x14",2),0)){
+if(full_patch_step(0x00440653u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440655u;
+uint32_t v=0x00000014u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440655;
+}
+L00440655:{ /* push 0x4976a8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440655u,"\x68\xa8\x76\x49\x00",5),0)){
+if(full_patch_step(0x00440655u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044065au;
+uint32_t v=0x004976a8u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044065a;
+}
+L0044065a:{ /* push 0x497658 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044065au,"\x68\x58\x76\x49\x00",5),0)){
+if(full_patch_step(0x0044065au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044065fu;
+uint32_t v=0x00497658u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044065f;
+}
+L0044065f:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044065fu,"\x6a\x00",2),0)){
+if(full_patch_step(0x0044065fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440661u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440661;
+}
+L00440661:{ /* call dword ptr [0x4861d4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440661u,"\xff\x15\xd4\x61\x48\x00",6),0)){
+if(full_patch_step(0x00440661u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440667u;
+uint32_t ea=(uint32_t)(0x004861d4u);
+uint32_t target=rdm(4,ea);
+push32(0x00440667u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440667:{ /* cmp eax, 7 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440667u,"\x83\xf8\x07",3),0)){
+if(full_patch_step(0x00440667u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044066au;
+uint32_t a=getreg(4,0),b=0x00000007u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044066a;
+}
+L0044066a:{ /* jne 0x440672 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044066au,"\x75\x06",2),0)){
+if(full_patch_step(0x0044066au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044066cu;
+if(cond(5))cpu.eip=0x00440672u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440672u)goto L00440672;
+goto L0044066c;
+}
+L0044066c:{ /* pop edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044066cu,"\x5f",1),0)){
+if(full_patch_step(0x0044066cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044066du;
+uint32_t v=pop32();setreg(4,7,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044066d;
+}
+L0044066d:{ /* pop esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044066du,"\x5e",1),0)){
+if(full_patch_step(0x0044066du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044066eu;
+uint32_t v=pop32();setreg(4,6,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044066e;
+}
+L0044066e:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044066eu,"\x33\xc0",2),0)){
+if(full_patch_step(0x0044066eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440670u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440670;
+}
+L00440670:{ /* pop ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440670u,"\x5b",1),0)){
+if(full_patch_step(0x00440670u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440671u;
+uint32_t v=pop32();setreg(4,3,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440671;
+}
+L00440671:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440671u,"\xc3",1),0)){
+if(full_patch_step(0x00440671u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440672u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440672:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440672u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440672u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440674u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440674;
+}
+L00440674:{ /* call 0x405660 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440674u,"\xe8\xe7\x4f\xfc\xff",5),0)){
+if(full_patch_step(0x00440674u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440679u;
+uint32_t target=0x00405660u;
+push32(0x00440679u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440679:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440679u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440679u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044067cu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044067c;
+}
+L0044067c:{ /* call 0x43e850 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044067cu,"\xe8\xcf\xe1\xff\xff",5),0)){
+if(full_patch_step(0x0044067cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440681u;
+uint32_t target=0x0043e850u;
+push32(0x00440681u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440681:{ /* pop edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440681u,"\x5f",1),0)){
+if(full_patch_step(0x00440681u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440682u;
+uint32_t v=pop32();setreg(4,7,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440682;
+}
+L00440682:{ /* pop esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440682u,"\x5e",1),0)){
+if(full_patch_step(0x00440682u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440683u;
+uint32_t v=pop32();setreg(4,6,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440683;
+}
+L00440683:{ /* mov eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440683u,"\xb8\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x00440683u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440688u;
+setreg(4,0,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440688;
+}
+L00440688:{ /* pop ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440688u,"\x5b",1),0)){
+if(full_patch_step(0x00440688u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440689u;
+uint32_t v=pop32();setreg(4,3,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440689;
+}
+L00440689:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440689u,"\xc3",1),0)){
+if(full_patch_step(0x00440689u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044068au;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L0044068a:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044068au,"\x90",1),0)){
+if(full_patch_step(0x0044068au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044068bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044068b;
+}
+L0044068b:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044068bu,"\x90",1),0)){
+if(full_patch_step(0x0044068bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044068cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044068c;
+}
+L0044068c:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044068cu,"\x90",1),0)){
+if(full_patch_step(0x0044068cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044068du;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044068d;
+}
+L0044068d:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044068du,"\x90",1),0)){
+if(full_patch_step(0x0044068du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044068eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044068e;
+}
+L0044068e:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044068eu,"\x90",1),0)){
+if(full_patch_step(0x0044068eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044068fu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044068f;
+}
+L0044068f:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044068fu,"\x90",1),0)){
+if(full_patch_step(0x0044068fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440690u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440690;
+}
+L00440690:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440690u,"\x53",1),0)){
+if(full_patch_step(0x00440690u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440691u;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440691;
+}
+L00440691:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440691u,"\x56",1),0)){
+if(full_patch_step(0x00440691u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440692u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440692;
+}
+L00440692:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440692u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440692u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440694u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440694;
+}
+L00440694:{ /* call dword ptr [0x486280] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440694u,"\xff\x15\x80\x62\x48\x00",6),0)){
+if(full_patch_step(0x00440694u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044069au;
+uint32_t ea=(uint32_t)(0x00486280u);
+uint32_t target=rdm(4,ea);
+push32(0x0044069au);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L0044069a:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044069au,"\x85\xc0",2),0)){
+if(full_patch_step(0x0044069au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044069cu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044069c;
+}
+L0044069c:{ /* mov ebx, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044069cu,"\xbb\x01\x00\x00\x00",5),0)){
+if(full_patch_step(0x0044069cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406a1u;
+setreg(4,3,0x00000001u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406a1;
+}
+L004406a1:{ /* jl 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406a1u,"\x0f\x8c\x23\x04\x00\x00",6),0)){
+if(full_patch_step(0x004406a1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406a7u;
+if(cond(12))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L004406a7;
+}
+L004406a7:{ /* push 0x492f0c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406a7u,"\x68\x0c\x2f\x49\x00",5),0)){
+if(full_patch_step(0x004406a7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406acu;
+uint32_t v=0x00492f0cu;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406ac;
+}
+L004406ac:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406acu,"\x6a\x00",2),0)){
+if(full_patch_step(0x004406acu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406aeu;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406ae;
+}
+L004406ae:{ /* call 0x440b50 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406aeu,"\xe8\x9d\x04\x00\x00",5),0)){
+if(full_patch_step(0x004406aeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406b3u;
+uint32_t target=0x00440b50u;
+push32(0x004406b3u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b50;
+}
+L004406b3:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406b3u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x004406b3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406b6u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406b6;
+}
+L004406b6:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406b6u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004406b6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406b8u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406b8;
+}
+L004406b8:{ /* jne 0x4406c8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406b8u,"\x75\x0e",2),0)){
+if(full_patch_step(0x004406b8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406bau;
+if(cond(5))cpu.eip=0x004406c8u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004406c8u)goto L004406c8;
+goto L004406ba;
+}
+L004406ba:{ /* push 0x4976bc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406bau,"\x68\xbc\x76\x49\x00",5),0)){
+if(full_patch_step(0x004406bau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406bfu;
+uint32_t v=0x004976bcu;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406bf;
+}
+L004406bf:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406bfu,"\x50",1),0)){
+if(full_patch_step(0x004406bfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406c0u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406c0;
+}
+L004406c0:{ /* call 0x440b50 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406c0u,"\xe8\x8b\x04\x00\x00",5),0)){
+if(full_patch_step(0x004406c0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406c5u;
+uint32_t target=0x00440b50u;
+push32(0x004406c5u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b50;
+}
+L004406c5:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406c5u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x004406c5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406c8u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406c8;
+}
+L004406c8:{ /* call 0x43ea40 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406c8u,"\xe8\x73\xe3\xff\xff",5),0)){
+if(full_patch_step(0x004406c8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406cdu;
+uint32_t target=0x0043ea40u;
+push32(0x004406cdu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004406cd:{ /* push -1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406cdu,"\x6a\xff",2),0)){
+if(full_patch_step(0x004406cdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406cfu;
+uint32_t v=0xffffffffu;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406cf;
+}
+L004406cf:{ /* mov dword ptr [0xbc92f0], 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406cfu,"\xc7\x05\xf0\x92\xbc\x00\x00\x00\x00\x00",10),0)){
+if(full_patch_step(0x004406cfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406d9u;
+uint32_t ea=(uint32_t)(0x00bc92f0u);
+wrm(4,ea,0x00000000u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406d9;
+}
+L004406d9:{ /* call 0x4373a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406d9u,"\xe8\xc2\x6c\xff\xff",5),0)){
+if(full_patch_step(0x004406d9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406deu;
+uint32_t target=0x004373a0u;
+push32(0x004406deu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004406de:{ /* push -1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406deu,"\x6a\xff",2),0)){
+if(full_patch_step(0x004406deu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406e0u;
+uint32_t v=0xffffffffu;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406e0;
+}
+L004406e0:{ /* call 0x4373d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406e0u,"\xe8\xeb\x6c\xff\xff",5),0)){
+if(full_patch_step(0x004406e0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406e5u;
+uint32_t target=0x004373d0u;
+push32(0x004406e5u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004406e5:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406e5u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x004406e5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406e8u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406e8;
+}
+L004406e8:{ /* call 0x43b2f0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406e8u,"\xe8\x03\xac\xff\xff",5),0)){
+if(full_patch_step(0x004406e8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406edu;
+uint32_t target=0x0043b2f0u;
+push32(0x004406edu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004406ed:{ /* call 0x4402d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406edu,"\xe8\xde\xfb\xff\xff",5),0)){
+if(full_patch_step(0x004406edu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406f2u;
+uint32_t target=0x004402d0u;
+push32(0x004406f2u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004402d0;
+}
+L004406f2:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406f2u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004406f2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406f4u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004406f4;
+}
+L004406f4:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406f4u,"\x0f\x84\xd0\x03\x00\x00",6),0)){
+if(full_patch_step(0x004406f4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406fau;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L004406fa;
+}
+L004406fa:{ /* call 0x4403d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406fau,"\xe8\xd1\xfc\xff\xff",5),0)){
+if(full_patch_step(0x004406fau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004406ffu;
+uint32_t target=0x004403d0u;
+push32(0x004406ffu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004403d0;
+}
+L004406ff:{ /* call 0x436230 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004406ffu,"\xe8\x2c\x5b\xff\xff",5),0)){
+if(full_patch_step(0x004406ffu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440704u;
+uint32_t target=0x00436230u;
+push32(0x00440704u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440704:{ /* mov dword ptr [0xbc91c0], ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440704u,"\x89\x1d\xc0\x91\xbc\x00",6),0)){
+if(full_patch_step(0x00440704u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044070au;
+uint32_t ea=(uint32_t)(0x00bc91c0u);
+wrm(4,ea,getreg(4,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044070a;
+}
+L0044070a:{ /* call 0x405430 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044070au,"\xe8\x21\x4d\xfc\xff",5),0)){
+if(full_patch_step(0x0044070au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044070fu;
+uint32_t target=0x00405430u;
+push32(0x0044070fu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044070f:{ /* call 0x4054c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044070fu,"\xe8\xac\x4d\xfc\xff",5),0)){
+if(full_patch_step(0x0044070fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440714u;
+uint32_t target=0x004054c0u;
+push32(0x00440714u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440714:{ /* mov dword ptr [0xbc91c4], ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440714u,"\x89\x1d\xc4\x91\xbc\x00",6),0)){
+if(full_patch_step(0x00440714u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044071au;
+uint32_t ea=(uint32_t)(0x00bc91c4u);
+wrm(4,ea,getreg(4,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044071a;
+}
+L0044071a:{ /* call 0x4058f0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044071au,"\xe8\xd1\x51\xfc\xff",5),0)){
+if(full_patch_step(0x0044071au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044071fu;
+uint32_t target=0x004058f0u;
+push32(0x0044071fu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044071f:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044071fu,"\x50",1),0)){
+if(full_patch_step(0x0044071fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440720u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440720;
+}
+L00440720:{ /* call 0x40fcc0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440720u,"\xe8\x9b\xf5\xfc\xff",5),0)){
+if(full_patch_step(0x00440720u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440725u;
+uint32_t target=0x0040fcc0u;
+push32(0x00440725u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440725:{ /* call 0x4058f0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440725u,"\xe8\xc6\x51\xfc\xff",5),0)){
+if(full_patch_step(0x00440725u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044072au;
+uint32_t target=0x004058f0u;
+push32(0x0044072au);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044072a:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044072au,"\x50",1),0)){
+if(full_patch_step(0x0044072au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044072bu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044072b;
+}
+L0044072b:{ /* call 0x40fcd0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044072bu,"\xe8\xa0\xf5\xfc\xff",5),0)){
+if(full_patch_step(0x0044072bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440730u;
+uint32_t target=0x0040fcd0u;
+push32(0x00440730u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440730:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440730u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440730u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440733u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440733;
+}
+L00440733:{ /* call 0x4058b0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440733u,"\xe8\x78\x51\xfc\xff",5),0)){
+if(full_patch_step(0x00440733u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440738u;
+uint32_t target=0x004058b0u;
+push32(0x00440738u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440738:{ /* cmp eax, 0x3c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440738u,"\x83\xf8\x3c",3),0)){
+if(full_patch_step(0x00440738u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044073bu;
+uint32_t a=getreg(4,0),b=0x0000003cu;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044073b;
+}
+L0044073b:{ /* je 0x44074b */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044073bu,"\x74\x0e",2),0)){
+if(full_patch_step(0x0044073bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044073du;
+if(cond(4))cpu.eip=0x0044074bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044074bu)goto L0044074b;
+goto L0044073d;
+}
+L0044073d:{ /* call 0x4058b0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044073du,"\xe8\x6e\x51\xfc\xff",5),0)){
+if(full_patch_step(0x0044073du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440742u;
+uint32_t target=0x004058b0u;
+push32(0x00440742u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440742:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440742u,"\x50",1),0)){
+if(full_patch_step(0x00440742u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440743u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440743;
+}
+L00440743:{ /* call 0x4373d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440743u,"\xe8\x88\x6c\xff\xff",5),0)){
+if(full_patch_step(0x00440743u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440748u;
+uint32_t target=0x004373d0u;
+push32(0x00440748u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440748:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440748u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440748u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044074bu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044074b;
+}
+L0044074b:{ /* mov eax, dword ptr [0x256c098] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044074bu,"\xa1\x98\xc0\x56\x02",5),0)){
+if(full_patch_step(0x0044074bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440750u;
+uint32_t ea=(uint32_t)(0x0256c098u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440750;
+}
+L00440750:{ /* mov ecx, dword ptr [0x256c094] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440750u,"\x8b\x0d\x94\xc0\x56\x02",6),0)){
+if(full_patch_step(0x00440750u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440756u;
+uint32_t ea=(uint32_t)(0x0256c094u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440756;
+}
+L00440756:{ /* push 0xbc8cc0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440756u,"\x68\xc0\x8c\xbc\x00",5),0)){
+if(full_patch_step(0x00440756u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044075bu;
+uint32_t v=0x00bc8cc0u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044075b;
+}
+L0044075b:{ /* mov dword ptr [0xbc8d38], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044075bu,"\xa3\x38\x8d\xbc\x00",5),0)){
+if(full_patch_step(0x0044075bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440760u;
+uint32_t ea=(uint32_t)(0x00bc8d38u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440760;
+}
+L00440760:{ /* mov dword ptr [0xbc8d34], ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440760u,"\x89\x0d\x34\x8d\xbc\x00",6),0)){
+if(full_patch_step(0x00440760u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440766u;
+uint32_t ea=(uint32_t)(0x00bc8d34u);
+wrm(4,ea,getreg(4,1));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440766;
+}
+L00440766:{ /* call 0x478b00 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440766u,"\xe8\x95\x83\x03\x00",5),0)){
+if(full_patch_step(0x00440766u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044076bu;
+uint32_t target=0x00478b00u;
+push32(0x0044076bu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044076b:{ /* push 0x43f290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044076bu,"\x68\x90\xf2\x43\x00",5),0)){
+if(full_patch_step(0x0044076bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440770u;
+uint32_t v=0x0043f290u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440770;
+}
+L00440770:{ /* call 0x47a120 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440770u,"\xe8\xab\x99\x03\x00",5),0)){
+if(full_patch_step(0x00440770u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440775u;
+uint32_t target=0x0047a120u;
+push32(0x00440775u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440775:{ /* mov edx, dword ptr [0xbc8d34] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440775u,"\x8b\x15\x34\x8d\xbc\x00",6),0)){
+if(full_patch_step(0x00440775u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044077bu;
+uint32_t ea=(uint32_t)(0x00bc8d34u);
+setreg(4,2,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044077b;
+}
+L0044077b:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044077bu,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x0044077bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044077eu;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044077e;
+}
+L0044077e:{ /* push 0x65 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044077eu,"\x6a\x65",2),0)){
+if(full_patch_step(0x0044077eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440780u;
+uint32_t v=0x00000065u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440780;
+}
+L00440780:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440780u,"\x52",1),0)){
+if(full_patch_step(0x00440780u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440781u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440781;
+}
+L00440781:{ /* call dword ptr [0x486250] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440781u,"\xff\x15\x50\x62\x48\x00",6),0)){
+if(full_patch_step(0x00440781u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440787u;
+uint32_t ea=(uint32_t)(0x00486250u);
+uint32_t target=rdm(4,ea);
+push32(0x00440787u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440787:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440787u,"\x50",1),0)){
+if(full_patch_step(0x00440787u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440788u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440788;
+}
+L00440788:{ /* mov eax, dword ptr [0xbc8d38] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440788u,"\xa1\x38\x8d\xbc\x00",5),0)){
+if(full_patch_step(0x00440788u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044078du;
+uint32_t ea=(uint32_t)(0x00bc8d38u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044078d;
+}
+L0044078d:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044078du,"\x53",1),0)){
+if(full_patch_step(0x0044078du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044078eu;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044078e;
+}
+L0044078e:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044078eu,"\x50",1),0)){
+if(full_patch_step(0x0044078eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044078fu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044078f;
+}
+L0044078f:{ /* call 0x478b90 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044078fu,"\xe8\xfc\x83\x03\x00",5),0)){
+if(full_patch_step(0x0044078fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440794u;
+uint32_t target=0x00478b90u;
+push32(0x00440794u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440794:{ /* push 0x492f0c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440794u,"\x68\x0c\x2f\x49\x00",5),0)){
+if(full_patch_step(0x00440794u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440799u;
+uint32_t v=0x00492f0cu;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440799;
+}
+L00440799:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440799u,"\x53",1),0)){
+if(full_patch_step(0x00440799u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044079au;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044079a;
+}
+L0044079a:{ /* call 0x440b50 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044079au,"\xe8\xb1\x03\x00\x00",5),0)){
+if(full_patch_step(0x0044079au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044079fu;
+uint32_t target=0x00440b50u;
+push32(0x0044079fu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b50;
+}
+L0044079f:{ /* add esp, 0x14 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044079fu,"\x83\xc4\x14",3),0)){
+if(full_patch_step(0x0044079fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407a2u;
+uint32_t a=getreg(4,4),b=0x00000014u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407a2;
+}
+L004407a2:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407a2u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004407a2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407a4u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407a4;
+}
+L004407a4:{ /* jne 0x4407b4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407a4u,"\x75\x0e",2),0)){
+if(full_patch_step(0x004407a4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407a6u;
+if(cond(5))cpu.eip=0x004407b4u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004407b4u)goto L004407b4;
+goto L004407a6;
+}
+L004407a6:{ /* push 0x4976bc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407a6u,"\x68\xbc\x76\x49\x00",5),0)){
+if(full_patch_step(0x004407a6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407abu;
+uint32_t v=0x004976bcu;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407ab;
+}
+L004407ab:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407abu,"\x53",1),0)){
+if(full_patch_step(0x004407abu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407acu;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407ac;
+}
+L004407ac:{ /* call 0x440b50 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407acu,"\xe8\x9f\x03\x00\x00",5),0)){
+if(full_patch_step(0x004407acu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407b1u;
+uint32_t target=0x00440b50u;
+push32(0x004407b1u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b50;
+}
+L004407b1:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407b1u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x004407b1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407b4u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407b4;
+}
+L004407b4:{ /* push 0xbc9198 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407b4u,"\x68\x98\x91\xbc\x00",5),0)){
+if(full_patch_step(0x004407b4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407b9u;
+uint32_t v=0x00bc9198u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407b9;
+}
+L004407b9:{ /* push 0xbc91a8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407b9u,"\x68\xa8\x91\xbc\x00",5),0)){
+if(full_patch_step(0x004407b9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407beu;
+uint32_t v=0x00bc91a8u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407be;
+}
+L004407be:{ /* push 0xbc91bc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407beu,"\x68\xbc\x91\xbc\x00",5),0)){
+if(full_patch_step(0x004407beu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407c3u;
+uint32_t v=0x00bc91bcu;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407c3;
+}
+L004407c3:{ /* call 0x416cf0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407c3u,"\xe8\x28\x65\xfd\xff",5),0)){
+if(full_patch_step(0x004407c3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407c8u;
+uint32_t target=0x00416cf0u;
+push32(0x004407c8u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004407c8:{ /* add esp, 0xc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407c8u,"\x83\xc4\x0c",3),0)){
+if(full_patch_step(0x004407c8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407cbu;
+uint32_t a=getreg(4,4),b=0x0000000cu;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407cb;
+}
+L004407cb:{ /* call 0x43eed0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407cbu,"\xe8\x00\xe7\xff\xff",5),0)){
+if(full_patch_step(0x004407cbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407d0u;
+uint32_t target=0x0043eed0u;
+push32(0x004407d0u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004407d0:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407d0u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004407d0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407d2u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407d2;
+}
+L004407d2:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407d2u,"\x0f\x84\xf2\x02\x00\x00",6),0)){
+if(full_patch_step(0x004407d2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407d8u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L004407d8;
+}
+L004407d8:{ /* call 0x43f220 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407d8u,"\xe8\x43\xea\xff\xff",5),0)){
+if(full_patch_step(0x004407d8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407ddu;
+uint32_t target=0x0043f220u;
+push32(0x004407ddu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004407dd:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407ddu,"\x85\xc0",2),0)){
+if(full_patch_step(0x004407ddu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407dfu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407df;
+}
+L004407df:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407dfu,"\x0f\x84\xe5\x02\x00\x00",6),0)){
+if(full_patch_step(0x004407dfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407e5u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L004407e5;
+}
+L004407e5:{ /* call 0x43ecd0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407e5u,"\xe8\xe6\xe4\xff\xff",5),0)){
+if(full_patch_step(0x004407e5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407eau;
+uint32_t target=0x0043ecd0u;
+push32(0x004407eau);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004407ea:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407eau,"\x85\xc0",2),0)){
+if(full_patch_step(0x004407eau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407ecu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407ec;
+}
+L004407ec:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407ecu,"\x0f\x84\xd8\x02\x00\x00",6),0)){
+if(full_patch_step(0x004407ecu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407f2u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L004407f2;
+}
+L004407f2:{ /* call 0x433f10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407f2u,"\xe8\x19\x37\xff\xff",5),0)){
+if(full_patch_step(0x004407f2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407f7u;
+uint32_t target=0x00433f10u;
+push32(0x004407f7u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004407f7:{ /* mov ecx, dword ptr [0xbc8d34] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407f7u,"\x8b\x0d\x34\x8d\xbc\x00",6),0)){
+if(full_patch_step(0x004407f7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004407fdu;
+uint32_t ea=(uint32_t)(0x00bc8d34u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004407fd;
+}
+L004407fd:{ /* mov edx, dword ptr [0xbc8d38] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004407fdu,"\x8b\x15\x38\x8d\xbc\x00",6),0)){
+if(full_patch_step(0x004407fdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440803u;
+uint32_t ea=(uint32_t)(0x00bc8d38u);
+setreg(4,2,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440803;
+}
+L00440800:{ /* lea edi, [eax + eax - 0x917adaf] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440800u,"\x8d\xbc\x00\x51\x52\xe8\xf6",7),0)){
+if(full_patch_step(0x00440800u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440807u;
+uint32_t ea=(uint32_t)(0xf6e85251u+cpu.r[0]*1u+cpu.r[0]*1u);
+setreg(4,7,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440807;
+}
+L00440803:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440803u,"\x51",1),0)){
+if(full_patch_step(0x00440803u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440804u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440804;
+}
+L00440804:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440804u,"\x52",1),0)){
+if(full_patch_step(0x00440804u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440805u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440805;
+}
+L00440805:{ /* call 0x427900 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440805u,"\xe8\xf6\x70\xfe\xff",5),0)){
+if(full_patch_step(0x00440805u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044080au;
+uint32_t target=0x00427900u;
+push32(0x0044080au);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440807:{ /* jo 0x440807 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440807u,"\x70\xfe",2),0)){
+if(full_patch_step(0x00440807u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440809u;
+if(cond(0))cpu.eip=0x00440807u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440807u)goto L00440807;
+goto L00440809;
+}
+L00440809:{ /* inc dword ptr [ebx - 0x3f7af73c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440809u,"\xff\x83\xc4\x08\x85\xc0",6),0)){
+if(full_patch_step(0x00440809u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044080fu;
+uint32_t ea=(uint32_t)(0xc08508c4u+cpu.r[3]*1u);
+wrm(4,ea,incdec(0,rdm(4,ea),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044080f;
+}
+L0044080a:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044080au,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x0044080au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044080du;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044080d;
+}
+L0044080d:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044080du,"\x85\xc0",2),0)){
+if(full_patch_step(0x0044080du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044080fu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044080f;
+}
+L0044080f:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044080fu,"\x0f\x84\xb5\x02\x00\x00",6),0)){
+if(full_patch_step(0x0044080fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440815u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L00440815;
+}
+L00440815:{ /* call 0x434e90 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440815u,"\xe8\x76\x46\xff\xff",5),0)){
+if(full_patch_step(0x00440815u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044081au;
+uint32_t target=0x00434e90u;
+push32(0x0044081au);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044081a:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044081au,"\x85\xc0",2),0)){
+if(full_patch_step(0x0044081au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044081cu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044081c;
+}
+L0044081c:{ /* je 0x440827 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044081cu,"\x74\x09",2),0)){
+if(full_patch_step(0x0044081cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044081eu;
+if(cond(4))cpu.eip=0x00440827u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440827u)goto L00440827;
+goto L0044081e;
+}
+L0044081e:{ /* call 0x4356d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044081eu,"\xe8\xad\x4e\xff\xff",5),0)){
+if(full_patch_step(0x0044081eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440823u;
+uint32_t target=0x004356d0u;
+push32(0x00440823u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440823:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440823u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440823u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440825u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440825;
+}
+L00440825:{ /* jne 0x440841 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440825u,"\x75\x1a",2),0)){
+if(full_patch_step(0x00440825u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440827u;
+if(cond(5))cpu.eip=0x00440841u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440841u)goto L00440841;
+goto L00440827;
+}
+L00440827:{ /* call 0x4405a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440827u,"\xe8\x74\xfd\xff\xff",5),0)){
+if(full_patch_step(0x00440827u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044082cu;
+uint32_t target=0x004405a0u;
+push32(0x0044082cu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405a0;
+}
+L0044082c:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044082cu,"\x85\xc0",2),0)){
+if(full_patch_step(0x0044082cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044082eu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044082e;
+}
+L0044082e:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044082eu,"\x0f\x84\x96\x02\x00\x00",6),0)){
+if(full_patch_step(0x0044082eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440834u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L00440834;
+}
+L00440834:{ /* call 0x479e80 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440834u,"\xe8\x47\x96\x03\x00",5),0)){
+if(full_patch_step(0x00440834u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440839u;
+uint32_t target=0x00479e80u;
+push32(0x00440839u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440839:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440839u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440839u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044083bu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044083b;
+}
+L0044083b:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044083bu,"\x0f\x84\x89\x02\x00\x00",6),0)){
+if(full_patch_step(0x0044083bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440841u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L00440841;
+}
+L00440841:{ /* call 0x434ae0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440841u,"\xe8\x9a\x42\xff\xff",5),0)){
+if(full_patch_step(0x00440841u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440846u;
+uint32_t target=0x00434ae0u;
+push32(0x00440846u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440846:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440846u,"\x53",1),0)){
+if(full_patch_step(0x00440846u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440847u;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440847;
+}
+L00440847:{ /* call 0x43b540 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440847u,"\xe8\xf4\xac\xff\xff",5),0)){
+if(full_patch_step(0x00440847u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044084cu;
+uint32_t target=0x0043b540u;
+push32(0x0044084cu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044084c:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044084cu,"\x50",1),0)){
+if(full_patch_step(0x0044084cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044084du;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044084d;
+}
+L0044084d:{ /* call 0x434c00 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044084du,"\xe8\xae\x43\xff\xff",5),0)){
+if(full_patch_step(0x0044084du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440852u;
+uint32_t target=0x00434c00u;
+push32(0x00440852u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440852:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440852u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440852u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440855u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440855;
+}
+L00440855:{ /* mov dword ptr [0xbc91d4], ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440855u,"\x89\x1d\xd4\x91\xbc\x00",6),0)){
+if(full_patch_step(0x00440855u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044085bu;
+uint32_t ea=(uint32_t)(0x00bc91d4u);
+wrm(4,ea,getreg(4,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044085b;
+}
+L0044085b:{ /* call 0x435750 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044085bu,"\xe8\xf0\x4e\xff\xff",5),0)){
+if(full_patch_step(0x0044085bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440860u;
+uint32_t target=0x00435750u;
+push32(0x00440860u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440860:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440860u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440860u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440862u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440862;
+}
+L00440862:{ /* jne 0x440896 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440862u,"\x75\x32",2),0)){
+if(full_patch_step(0x00440862u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440864u;
+if(cond(5))cpu.eip=0x00440896u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440896u)goto L00440896;
+goto L00440864;
+}
+L00440864:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440864u,"\x50",1),0)){
+if(full_patch_step(0x00440864u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440865u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440865;
+}
+L00440865:{ /* push 6 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440865u,"\x6a\x06",2),0)){
+if(full_patch_step(0x00440865u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440867u;
+uint32_t v=0x00000006u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440867;
+}
+L00440867:{ /* push 0x48fe28 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440867u,"\x68\x28\xfe\x48\x00",5),0)){
+if(full_patch_step(0x00440867u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044086cu;
+uint32_t v=0x0048fe28u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044086c;
+}
+L0044086c:{ /* call 0x40f8a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044086cu,"\xe8\x2f\xf0\xfc\xff",5),0)){
+if(full_patch_step(0x0044086cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440871u;
+uint32_t target=0x0040f8a0u;
+push32(0x00440871u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440871:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440871u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440871u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440874u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440874;
+}
+L00440874:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440874u,"\x50",1),0)){
+if(full_patch_step(0x00440874u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440875u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440875;
+}
+L00440875:{ /* push 7 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440875u,"\x6a\x07",2),0)){
+if(full_patch_step(0x00440875u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440877u;
+uint32_t v=0x00000007u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440877;
+}
+L00440877:{ /* push 0x48fea8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440877u,"\x68\xa8\xfe\x48\x00",5),0)){
+if(full_patch_step(0x00440877u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044087cu;
+uint32_t v=0x0048fea8u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044087c;
+}
+L0044087c:{ /* call 0x40f8a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044087cu,"\xe8\x1f\xf0\xfc\xff",5),0)){
+if(full_patch_step(0x0044087cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440881u;
+uint32_t target=0x0040f8a0u;
+push32(0x00440881u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440881:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440881u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440881u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440884u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440884;
+}
+L00440884:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440884u,"\x50",1),0)){
+if(full_patch_step(0x00440884u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440885u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440885;
+}
+L00440885:{ /* mov eax, dword ptr [0x256c098] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440885u,"\xa1\x98\xc0\x56\x02",5),0)){
+if(full_patch_step(0x00440885u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044088au;
+uint32_t ea=(uint32_t)(0x0256c098u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044088a;
+}
+L0044088a:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044088au,"\x50",1),0)){
+if(full_patch_step(0x0044088au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044088bu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044088b;
+}
+L0044088b:{ /* call dword ptr [0x4861d4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044088bu,"\xff\x15\xd4\x61\x48\x00",6),0)){
+if(full_patch_step(0x0044088bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440891u;
+uint32_t ea=(uint32_t)(0x004861d4u);
+uint32_t target=rdm(4,ea);
+push32(0x00440891u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440891:{ /* jmp 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440891u,"\xe9\x34\x02\x00\x00",5),0)){
+if(full_patch_step(0x00440891u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440896u;
+uint32_t target=0x00440acau;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440aca;
+}
+L00440896:{ /* mov dword ptr [0xbc91c8], ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440896u,"\x89\x1d\xc8\x91\xbc\x00",6),0)){
+if(full_patch_step(0x00440896u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044089cu;
+uint32_t ea=(uint32_t)(0x00bc91c8u);
+wrm(4,ea,getreg(4,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044089c;
+}
+L0044089c:{ /* call 0x434f10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044089cu,"\xe8\x6f\x46\xff\xff",5),0)){
+if(full_patch_step(0x0044089cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408a1u;
+uint32_t target=0x00434f10u;
+push32(0x004408a1u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004408a1:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408a1u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004408a1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408a3u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408a3;
+}
+L004408a3:{ /* jne 0x4408d8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408a3u,"\x75\x33",2),0)){
+if(full_patch_step(0x004408a3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408a5u;
+if(cond(5))cpu.eip=0x004408d8u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004408d8u)goto L004408d8;
+goto L004408a5;
+}
+L004408a5:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408a5u,"\x50",1),0)){
+if(full_patch_step(0x004408a5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408a6u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408a6;
+}
+L004408a6:{ /* push 6 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408a6u,"\x6a\x06",2),0)){
+if(full_patch_step(0x004408a6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408a8u;
+uint32_t v=0x00000006u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408a8;
+}
+L004408a8:{ /* push 0x48fe28 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408a8u,"\x68\x28\xfe\x48\x00",5),0)){
+if(full_patch_step(0x004408a8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408adu;
+uint32_t v=0x0048fe28u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408ad;
+}
+L004408ad:{ /* call 0x40f8a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408adu,"\xe8\xee\xef\xfc\xff",5),0)){
+if(full_patch_step(0x004408adu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408b2u;
+uint32_t target=0x0040f8a0u;
+push32(0x004408b2u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004408b2:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408b2u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x004408b2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408b5u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408b5;
+}
+L004408b5:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408b5u,"\x50",1),0)){
+if(full_patch_step(0x004408b5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408b6u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408b6;
+}
+L004408b6:{ /* push 0xd */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408b6u,"\x6a\x0d",2),0)){
+if(full_patch_step(0x004408b6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408b8u;
+uint32_t v=0x0000000du;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408b8;
+}
+L004408b8:{ /* push 0x4901a8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408b8u,"\x68\xa8\x01\x49\x00",5),0)){
+if(full_patch_step(0x004408b8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408bdu;
+uint32_t v=0x004901a8u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408bd;
+}
+L004408bd:{ /* call 0x40f8a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408bdu,"\xe8\xde\xef\xfc\xff",5),0)){
+if(full_patch_step(0x004408bdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408c2u;
+uint32_t target=0x0040f8a0u;
+push32(0x004408c2u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004408c2:{ /* mov ecx, dword ptr [0x256c098] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408c2u,"\x8b\x0d\x98\xc0\x56\x02",6),0)){
+if(full_patch_step(0x004408c2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408c8u;
+uint32_t ea=(uint32_t)(0x0256c098u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408c8;
+}
+L004408c8:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408c8u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x004408c8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408cbu;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408cb;
+}
+L004408cb:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408cbu,"\x50",1),0)){
+if(full_patch_step(0x004408cbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408ccu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408cc;
+}
+L004408cc:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408ccu,"\x51",1),0)){
+if(full_patch_step(0x004408ccu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408cdu;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408cd;
+}
+L004408cd:{ /* call dword ptr [0x4861d4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408cdu,"\xff\x15\xd4\x61\x48\x00",6),0)){
+if(full_patch_step(0x004408cdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408d3u;
+uint32_t ea=(uint32_t)(0x004861d4u);
+uint32_t target=rdm(4,ea);
+push32(0x004408d3u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L004408d3:{ /* jmp 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408d3u,"\xe9\xf2\x01\x00\x00",5),0)){
+if(full_patch_step(0x004408d3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408d8u;
+uint32_t target=0x00440acau;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440aca;
+}
+L004408d8:{ /* mov dword ptr [0xbc91cc], ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408d8u,"\x89\x1d\xcc\x91\xbc\x00",6),0)){
+if(full_patch_step(0x004408d8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408deu;
+uint32_t ea=(uint32_t)(0x00bc91ccu);
+wrm(4,ea,getreg(4,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408de;
+}
+L004408de:{ /* call 0x4405f0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408deu,"\xe8\x0d\xfd\xff\xff",5),0)){
+if(full_patch_step(0x004408deu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408e3u;
+uint32_t target=0x004405f0u;
+push32(0x004408e3u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004405f0;
+}
+L004408e3:{ /* call 0x434320 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408e3u,"\xe8\x38\x3a\xff\xff",5),0)){
+if(full_patch_step(0x004408e3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408e8u;
+uint32_t target=0x00434320u;
+push32(0x004408e8u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004408e8:{ /* mov dword ptr [0xbc91d0], ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408e8u,"\x89\x1d\xd0\x91\xbc\x00",6),0)){
+if(full_patch_step(0x004408e8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408eeu;
+uint32_t ea=(uint32_t)(0x00bc91d0u);
+wrm(4,ea,getreg(4,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408ee;
+}
+L004408ee:{ /* call 0x43e850 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408eeu,"\xe8\x5d\xdf\xff\xff",5),0)){
+if(full_patch_step(0x004408eeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408f3u;
+uint32_t target=0x0043e850u;
+push32(0x004408f3u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004408f3:{ /* call 0x440610 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408f3u,"\xe8\x18\xfd\xff\xff",5),0)){
+if(full_patch_step(0x004408f3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408f8u;
+uint32_t target=0x00440610u;
+push32(0x004408f8u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440610;
+}
+L004408f8:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408f8u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004408f8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004408fau;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004408fa;
+}
+L004408fa:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004408fau,"\x0f\x84\xca\x01\x00\x00",6),0)){
+if(full_patch_step(0x004408fau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440900u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L00440900;
+}
+L00440900:{ /* call 0x405650 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440900u,"\xe8\x4b\x4d\xfc\xff",5),0)){
+if(full_patch_step(0x00440900u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440905u;
+uint32_t target=0x00405650u;
+push32(0x00440905u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440905:{ /* cmp eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440905u,"\x3b\xc3",2),0)){
+if(full_patch_step(0x00440905u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440907u;
+uint32_t a=getreg(4,0),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440907;
+}
+L00440907:{ /* jne 0x440913 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440907u,"\x75\x0a",2),0)){
+if(full_patch_step(0x00440907u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440909u;
+if(cond(5))cpu.eip=0x00440913u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440913u)goto L00440913;
+goto L00440909;
+}
+L00440909:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440909u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440909u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044090bu;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044090b;
+}
+L0044090b:{ /* call 0x478a40 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044090bu,"\xe8\x30\x81\x03\x00",5),0)){
+if(full_patch_step(0x0044090bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440910u;
+uint32_t target=0x00478a40u;
+push32(0x00440910u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440910:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440910u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440910u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440913u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440913;
+}
+L00440913:{ /* call 0x405790 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440913u,"\xe8\x78\x4e\xfc\xff",5),0)){
+if(full_patch_step(0x00440913u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440918u;
+uint32_t target=0x00405790u;
+push32(0x00440918u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440918:{ /* mov edx, dword ptr [0x497514] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440918u,"\x8b\x15\x14\x75\x49\x00",6),0)){
+if(full_patch_step(0x00440918u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044091eu;
+uint32_t ea=(uint32_t)(0x00497514u);
+setreg(4,2,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044091e;
+}
+L0044091e:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044091eu,"\x50",1),0)){
+if(full_patch_step(0x0044091eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044091fu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044091f;
+}
+L0044091f:{ /* mov eax, dword ptr [0x497510] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044091fu,"\xa1\x10\x75\x49\x00",5),0)){
+if(full_patch_step(0x0044091fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440924u;
+uint32_t ea=(uint32_t)(0x00497510u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440924;
+}
+L00440924:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440924u,"\x52",1),0)){
+if(full_patch_step(0x00440924u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440925u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440925;
+}
+L00440925:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440925u,"\x50",1),0)){
+if(full_patch_step(0x00440925u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440926u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440926;
+}
+L00440926:{ /* push 0x11000000 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440926u,"\x68\x00\x00\x00\x11",5),0)){
+if(full_patch_step(0x00440926u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044092bu;
+uint32_t v=0x11000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044092b;
+}
+L0044092b:{ /* call 0x405650 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044092bu,"\xe8\x20\x4d\xfc\xff",5),0)){
+if(full_patch_step(0x0044092bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440930u;
+uint32_t target=0x00405650u;
+push32(0x00440930u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440930:{ /* mov ecx, dword ptr [0x256c098] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440930u,"\x8b\x0d\x98\xc0\x56\x02",6),0)){
+if(full_patch_step(0x00440930u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440936u;
+uint32_t ea=(uint32_t)(0x0256c098u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440936;
+}
+L00440936:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440936u,"\x50",1),0)){
+if(full_patch_step(0x00440936u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440937u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440937;
+}
+L00440937:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440937u,"\x51",1),0)){
+if(full_patch_step(0x00440937u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440938u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440938;
+}
+L00440938:{ /* call 0x4100d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440938u,"\xe8\x93\xf7\xfc\xff",5),0)){
+if(full_patch_step(0x00440938u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044093du;
+uint32_t target=0x004100d0u;
+push32(0x0044093du);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044093d:{ /* add esp, 0x18 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044093du,"\x83\xc4\x18",3),0)){
+if(full_patch_step(0x0044093du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440940u;
+uint32_t a=getreg(4,4),b=0x00000018u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440940;
+}
+L00440940:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440940u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440940u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440942u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440942;
+}
+L00440942:{ /* jne 0x440951 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440942u,"\x75\x0d",2),0)){
+if(full_patch_step(0x00440942u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440944u;
+if(cond(5))cpu.eip=0x00440951u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440951u)goto L00440951;
+goto L00440944;
+}
+L00440944:{ /* call 0x43f620 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440944u,"\xe8\xd7\xec\xff\xff",5),0)){
+if(full_patch_step(0x00440944u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440949u;
+uint32_t target=0x0043f620u;
+push32(0x00440949u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440949:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440949u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440949u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044094bu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044094b;
+}
+L0044094b:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044094bu,"\x0f\x84\x79\x01\x00\x00",6),0)){
+if(full_patch_step(0x0044094bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440951u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L00440951;
+}
+L00440951:{ /* call 0x43f530 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440951u,"\xe8\xda\xeb\xff\xff",5),0)){
+if(full_patch_step(0x00440951u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440956u;
+uint32_t target=0x0043f530u;
+push32(0x00440956u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440956:{ /* call 0x43f610 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440956u,"\xe8\xb5\xec\xff\xff",5),0)){
+if(full_patch_step(0x00440956u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044095bu;
+uint32_t target=0x0043f610u;
+push32(0x0044095bu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044095b:{ /* call 0x405650 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044095bu,"\xe8\xf0\x4c\xfc\xff",5),0)){
+if(full_patch_step(0x0044095bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440960u;
+uint32_t target=0x00405650u;
+push32(0x00440960u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440960:{ /* cmp eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440960u,"\x3b\xc3",2),0)){
+if(full_patch_step(0x00440960u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440962u;
+uint32_t a=getreg(4,0),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440962;
+}
+L00440962:{ /* jne 0x44096e */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440962u,"\x75\x0a",2),0)){
+if(full_patch_step(0x00440962u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440964u;
+if(cond(5))cpu.eip=0x0044096eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x0044096eu)goto L0044096e;
+goto L00440964;
+}
+L00440964:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440964u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440964u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440966u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440966;
+}
+L00440966:{ /* call 0x478a40 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440966u,"\xe8\xd5\x80\x03\x00",5),0)){
+if(full_patch_step(0x00440966u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044096bu;
+uint32_t target=0x00478a40u;
+push32(0x0044096bu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044096b:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044096bu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x0044096bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044096eu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044096e;
+}
+L0044096e:{ /* call 0x415470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044096eu,"\xe8\xfd\x4a\xfd\xff",5),0)){
+if(full_patch_step(0x0044096eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440973u;
+uint32_t target=0x00415470u;
+push32(0x00440973u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440973:{ /* call 0x476b30 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440973u,"\xe8\xb8\x61\x03\x00",5),0)){
+if(full_patch_step(0x00440973u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440978u;
+uint32_t target=0x00476b30u;
+push32(0x00440978u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440978:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440978u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440978u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044097au;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L0044097a;
+}
+L0044097a:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044097au,"\x0f\x84\x4a\x01\x00\x00",6),0)){
+if(full_patch_step(0x0044097au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440980u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L00440980;
+}
+L00440980:{ /* call 0x455770 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440980u,"\xe8\xeb\x4d\x01\x00",5),0)){
+if(full_patch_step(0x00440980u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440985u;
+uint32_t target=0x00455770u;
+push32(0x00440985u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440985:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440985u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440985u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440987u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440987;
+}
+L00440987:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440987u,"\x0f\x84\x3d\x01\x00\x00",6),0)){
+if(full_patch_step(0x00440987u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044098du;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L0044098d;
+}
+L0044098d:{ /* call 0x43a6d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044098du,"\xe8\x3e\x9d\xff\xff",5),0)){
+if(full_patch_step(0x0044098du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440992u;
+uint32_t target=0x0043a6d0u;
+push32(0x00440992u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440992:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440992u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440992u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440994u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440994;
+}
+L00440994:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440994u,"\x0f\x84\x30\x01\x00\x00",6),0)){
+if(full_patch_step(0x00440994u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044099au;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L0044099a;
+}
+L0044099a:{ /* call 0x43acf0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044099au,"\xe8\x51\xa3\xff\xff",5),0)){
+if(full_patch_step(0x0044099au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x0044099fu;
+uint32_t target=0x0043acf0u;
+push32(0x0044099fu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L0044099f:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x0044099fu,"\x85\xc0",2),0)){
+if(full_patch_step(0x0044099fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409a1u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409a1;
+}
+L004409a1:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409a1u,"\x0f\x84\x23\x01\x00\x00",6),0)){
+if(full_patch_step(0x004409a1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409a7u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L004409a7;
+}
+L004409a7:{ /* call 0x435ae0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409a7u,"\xe8\x34\x51\xff\xff",5),0)){
+if(full_patch_step(0x004409a7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409acu;
+uint32_t target=0x00435ae0u;
+push32(0x004409acu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004409ac:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409acu,"\x85\xc0",2),0)){
+if(full_patch_step(0x004409acu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409aeu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409ae;
+}
+L004409ae:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409aeu,"\x0f\x84\x16\x01\x00\x00",6),0)){
+if(full_patch_step(0x004409aeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409b4u;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L004409b4;
+}
+L004409b4:{ /* push 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409b4u,"\x6a\x02",2),0)){
+if(full_patch_step(0x004409b4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409b6u;
+uint32_t v=0x00000002u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409b6;
+}
+L004409b6:{ /* call 0x43b540 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409b6u,"\xe8\x85\xab\xff\xff",5),0)){
+if(full_patch_step(0x004409b6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409bbu;
+uint32_t target=0x0043b540u;
+push32(0x004409bbu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004409bb:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409bbu,"\x50",1),0)){
+if(full_patch_step(0x004409bbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409bcu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409bc;
+}
+L004409bc:{ /* call 0x456f40 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409bcu,"\xe8\x7f\x65\x01\x00",5),0)){
+if(full_patch_step(0x004409bcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409c1u;
+uint32_t target=0x00456f40u;
+push32(0x004409c1u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004409c1:{ /* push 0x78 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409c1u,"\x6a\x78",2),0)){
+if(full_patch_step(0x004409c1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409c3u;
+uint32_t v=0x00000078u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409c3;
+}
+L004409c3:{ /* push 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409c3u,"\x6a\x02",2),0)){
+if(full_patch_step(0x004409c3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409c5u;
+uint32_t v=0x00000002u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409c5;
+}
+L004409c5:{ /* call 0x437350 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409c5u,"\xe8\x86\x69\xff\xff",5),0)){
+if(full_patch_step(0x004409c5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409cau;
+uint32_t target=0x00437350u;
+push32(0x004409cau);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004409ca:{ /* add esp, 0x10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409cau,"\x83\xc4\x10",3),0)){
+if(full_patch_step(0x004409cau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409cdu;
+uint32_t a=getreg(4,4),b=0x00000010u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409cd;
+}
+L004409cd:{ /* call 0x439290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409cdu,"\xe8\xbe\x88\xff\xff",5),0)){
+if(full_patch_step(0x004409cdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409d2u;
+uint32_t target=0x00439290u;
+push32(0x004409d2u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004409d2:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409d2u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004409d2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409d4u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409d4;
+}
+L004409d4:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409d4u,"\x0f\x84\xf0\x00\x00\x00",6),0)){
+if(full_patch_step(0x004409d4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409dau;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L004409da;
+}
+L004409da:{ /* mov edx, dword ptr [0x497578] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409dau,"\x8b\x15\x78\x75\x49\x00",6),0)){
+if(full_patch_step(0x004409dau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409e0u;
+uint32_t ea=(uint32_t)(0x00497578u);
+setreg(4,2,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409e0;
+}
+L004409e0:{ /* mov dword ptr [0xbc91a0], 0xffffffff */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409e0u,"\xc7\x05\xa0\x91\xbc\x00\xff\xff\xff\xff",10),0)){
+if(full_patch_step(0x004409e0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409eau;
+uint32_t ea=(uint32_t)(0x00bc91a0u);
+wrm(4,ea,0xffffffffu);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409ea;
+}
+L004409ea:{ /* mov dword ptr [0xbc91a4], edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409eau,"\x89\x15\xa4\x91\xbc\x00",6),0)){
+if(full_patch_step(0x004409eau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409f0u;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,getreg(4,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409f0;
+}
+L004409f0:{ /* call 0x479e80 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409f0u,"\xe8\x8b\x94\x03\x00",5),0)){
+if(full_patch_step(0x004409f0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409f5u;
+uint32_t target=0x00479e80u;
+push32(0x004409f5u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L004409f5:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409f5u,"\x85\xc0",2),0)){
+if(full_patch_step(0x004409f5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409f7u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409f7;
+}
+L004409f7:{ /* mov esi, 0xff */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409f7u,"\xbe\xff\x00\x00\x00",5),0)){
+if(full_patch_step(0x004409f7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409fcu;
+setreg(4,6,0x000000ffu);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L004409fc;
+}
+L004409fc:{ /* jne 0x440a07 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409fcu,"\x75\x09",2),0)){
+if(full_patch_step(0x004409fcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x004409feu;
+if(cond(5))cpu.eip=0x00440a07u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a07u)goto L00440a07;
+goto L004409fe;
+}
+L004409fe:{ /* mov eax, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x004409feu,"\x8b\xc6",2),0)){
+if(full_patch_step(0x004409feu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a00u;
+setreg(4,0,getreg(4,6));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a00;
+}
+L00440a00:{ /* mov dword ptr [0xbc91a4], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a00u,"\xa3\xa4\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440a00u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a05u;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a05;
+}
+L00440a05:{ /* jmp 0x440a0c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a05u,"\xeb\x05",2),0)){
+if(full_patch_step(0x00440a05u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a07u;
+uint32_t target=0x00440a0cu;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a0c;
+}
+L00440a07:{ /* mov eax, dword ptr [0xbc91a4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a07u,"\xa1\xa4\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440a07u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a0cu;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a0c;
+}
+L00440a0c:{ /* cmp eax, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a0cu,"\x3b\xc6",2),0)){
+if(full_patch_step(0x00440a0cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a0eu;
+uint32_t a=getreg(4,0),b=getreg(4,6);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a0e;
+}
+L00440a0e:{ /* mov dword ptr [0xbc92f8], ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a0eu,"\x89\x1d\xf8\x92\xbc\x00",6),0)){
+if(full_patch_step(0x00440a0eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a14u;
+uint32_t ea=(uint32_t)(0x00bc92f8u);
+wrm(4,ea,getreg(4,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a14;
+}
+L00440a14:{ /* je 0x440aca */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a14u,"\x0f\x84\xb0\x00\x00\x00",6),0)){
+if(full_patch_step(0x00440a14u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a1au;
+if(cond(4))cpu.eip=0x00440acau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440acau)goto L00440aca;
+goto L00440a1a;
+}
+L00440a1a:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a1au,"\x57",1),0)){
+if(full_patch_step(0x00440a1au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a1bu;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a1b;
+}
+L00440a1b:{ /* mov edi, dword ptr [0x48624c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a1bu,"\x8b\x3d\x4c\x62\x48\x00",6),0)){
+if(full_patch_step(0x00440a1bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a21u;
+uint32_t ea=(uint32_t)(0x0048624cu);
+setreg(4,7,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a21;
+}
+L00440a21:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a21u,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440a21u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a23u;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a23;
+}
+L00440a23:{ /* mov dword ptr [0xbc91a0], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a23u,"\xa3\xa0\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440a23u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a28u;
+uint32_t ea=(uint32_t)(0x00bc91a0u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a28;
+}
+L00440a28:{ /* call 0x43f750 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a28u,"\xe8\x23\xed\xff\xff",5),0)){
+if(full_patch_step(0x00440a28u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a2du;
+uint32_t target=0x0043f750u;
+push32(0x00440a2du);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440a2d:{ /* mov eax, dword ptr [0xbc91a0] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a2du,"\xa1\xa0\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440a2du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a32u;
+uint32_t ea=(uint32_t)(0x00bc91a0u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a32;
+}
+L00440a32:{ /* mov ecx, dword ptr [0xbc91a4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a32u,"\x8b\x0d\xa4\x91\xbc\x00",6),0)){
+if(full_patch_step(0x00440a32u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a38u;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a38;
+}
+L00440a38:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a38u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440a38u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a3bu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a3b;
+}
+L00440a3b:{ /* cmp eax, ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a3bu,"\x3b\xc1",2),0)){
+if(full_patch_step(0x00440a3bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a3du;
+uint32_t a=getreg(4,0),b=getreg(4,1);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a3d;
+}
+L00440a3d:{ /* jne 0x440a9c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a3du,"\x75\x5d",2),0)){
+if(full_patch_step(0x00440a3du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a3fu;
+if(cond(5))cpu.eip=0x00440a9cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a9cu)goto L00440a9c;
+goto L00440a3f;
+}
+L00440a3f:{ /* mov eax, dword ptr [0xbc91dc] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a3fu,"\xa1\xdc\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440a3fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a44u;
+uint32_t ea=(uint32_t)(0x00bc91dcu);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a44;
+}
+L00440a44:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a44u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440a44u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a46u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a46;
+}
+L00440a46:{ /* je 0x440a53 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a46u,"\x74\x0b",2),0)){
+if(full_patch_step(0x00440a46u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a48u;
+if(cond(4))cpu.eip=0x00440a53u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a53u)goto L00440a53;
+goto L00440a48;
+}
+L00440a48:{ /* call 0x478ac0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a48u,"\xe8\x73\x80\x03\x00",5),0)){
+if(full_patch_step(0x00440a48u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a4du;
+uint32_t target=0x00478ac0u;
+push32(0x00440a4du);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440a4d:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a4du,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440a4du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a4fu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a4f;
+}
+L00440a4f:{ /* je 0x440a96 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a4fu,"\x74\x45",2),0)){
+if(full_patch_step(0x00440a4fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a51u;
+if(cond(4))cpu.eip=0x00440a96u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a96u)goto L00440a96;
+goto L00440a51;
+}
+L00440a51:{ /* jmp 0x440a5c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a51u,"\xeb\x09",2),0)){
+if(full_patch_step(0x00440a51u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a53u;
+uint32_t target=0x00440a5cu;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a5c;
+}
+L00440a53:{ /* call 0x479e80 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a53u,"\xe8\x28\x94\x03\x00",5),0)){
+if(full_patch_step(0x00440a53u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a58u;
+uint32_t target=0x00479e80u;
+push32(0x00440a58u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440a58:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a58u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440a58u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a5au;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a5a;
+}
+L00440a5a:{ /* je 0x440a96 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a5au,"\x74\x3a",2),0)){
+if(full_patch_step(0x00440a5au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a5cu;
+if(cond(4))cpu.eip=0x00440a96u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a96u)goto L00440a96;
+goto L00440a5c;
+}
+L00440a5c:{ /* mov eax, dword ptr [0xbc92f8] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a5cu,"\xa1\xf8\x92\xbc\x00",5),0)){
+if(full_patch_step(0x00440a5cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a61u;
+uint32_t ea=(uint32_t)(0x00bc92f8u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a61;
+}
+L00440a61:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a61u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440a61u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a63u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a63;
+}
+L00440a63:{ /* jl 0x440a96 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a63u,"\x7c\x31",2),0)){
+if(full_patch_step(0x00440a63u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a65u;
+if(cond(12))cpu.eip=0x00440a96u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a96u)goto L00440a96;
+goto L00440a65;
+}
+L00440a65:{ /* mov eax, dword ptr [0xbc92f0] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a65u,"\xa1\xf0\x92\xbc\x00",5),0)){
+if(full_patch_step(0x00440a65u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a6au;
+uint32_t ea=(uint32_t)(0x00bc92f0u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a6a;
+}
+L00440a6a:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a6au,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440a6au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a6cu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a6c;
+}
+L00440a6c:{ /* jne 0x440a7a */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a6cu,"\x75\x0c",2),0)){
+if(full_patch_step(0x00440a6cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a6eu;
+if(cond(5))cpu.eip=0x00440a7au;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a7au)goto L00440a7a;
+goto L00440a6e;
+}
+L00440a6e:{ /* call 0x43d350 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a6eu,"\xe8\xdd\xc8\xff\xff",5),0)){
+if(full_patch_step(0x00440a6eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a73u;
+uint32_t target=0x0043d350u;
+push32(0x00440a73u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440a73:{ /* call 0x43fab0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a73u,"\xe8\x38\xf0\xff\xff",5),0)){
+if(full_patch_step(0x00440a73u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a78u;
+uint32_t target=0x0043fab0u;
+push32(0x00440a78u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440a78:{ /* jmp 0x440a83 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a78u,"\xeb\x09",2),0)){
+if(full_patch_step(0x00440a78u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a7au;
+uint32_t target=0x00440a83u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a83;
+}
+L00440a7a:{ /* call 0x440290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a7au,"\xe8\x11\xf8\xff\xff",5),0)){
+if(full_patch_step(0x00440a7au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a7fu;
+uint32_t target=0x00440290u;
+push32(0x00440a7fu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440290;
+}
+L00440a7f:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a7fu,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440a7fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a81u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a81;
+}
+L00440a81:{ /* je 0x440a9c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a81u,"\x74\x19",2),0)){
+if(full_patch_step(0x00440a81u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a83u;
+if(cond(4))cpu.eip=0x00440a9cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a9cu)goto L00440a9c;
+goto L00440a83;
+}
+L00440a83:{ /* mov eax, dword ptr [0xbc91a4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a83u,"\xa1\xa4\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440a83u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a88u;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a88;
+}
+L00440a88:{ /* cmp eax, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a88u,"\x3b\xc6",2),0)){
+if(full_patch_step(0x00440a88u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a8au;
+uint32_t a=getreg(4,0),b=getreg(4,6);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a8a;
+}
+L00440a8a:{ /* je 0x440a9c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a8au,"\x74\x10",2),0)){
+if(full_patch_step(0x00440a8au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a8cu;
+if(cond(4))cpu.eip=0x00440a9cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a9cu)goto L00440a9c;
+goto L00440a8c;
+}
+L00440a8c:{ /* cmp dword ptr [0xbc91a0], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a8cu,"\x39\x05\xa0\x91\xbc\x00",6),0)){
+if(full_patch_step(0x00440a8cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a92u;
+uint32_t ea=(uint32_t)(0x00bc91a0u);
+uint32_t a=rdm(4,ea),b=getreg(4,0);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a92;
+}
+L00440a92:{ /* je 0x440a3f */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a92u,"\x74\xab",2),0)){
+if(full_patch_step(0x00440a92u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a94u;
+if(cond(4))cpu.eip=0x00440a3fu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a3fu)goto L00440a3f;
+goto L00440a94;
+}
+L00440a94:{ /* jmp 0x440a9c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a94u,"\xeb\x06",2),0)){
+if(full_patch_step(0x00440a94u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a96u;
+uint32_t target=0x00440a9cu;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a9c;
+}
+L00440a96:{ /* mov dword ptr [0xbc91a4], esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a96u,"\x89\x35\xa4\x91\xbc\x00",6),0)){
+if(full_patch_step(0x00440a96u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a9cu;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+wrm(4,ea,getreg(4,6));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a9c;
+}
+L00440a9c:{ /* push 0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a9cu,"\x6a\x00",2),0)){
+if(full_patch_step(0x00440a9cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440a9eu;
+uint32_t v=0x00000000u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440a9e;
+}
+L00440a9e:{ /* call 0x43f9c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440a9eu,"\xe8\x1d\xef\xff\xff",5),0)){
+if(full_patch_step(0x00440a9eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440aa3u;
+uint32_t target=0x0043f9c0u;
+push32(0x00440aa3u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440aa3:{ /* mov eax, dword ptr [0xbc91a4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440aa3u,"\xa1\xa4\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440aa3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440aa8u;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440aa8;
+}
+L00440aa8:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440aa8u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440aa8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440aabu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440aab;
+}
+L00440aab:{ /* cmp eax, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440aabu,"\x3b\xc6",2),0)){
+if(full_patch_step(0x00440aabu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440aadu;
+uint32_t a=getreg(4,0),b=getreg(4,6);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440aad;
+}
+L00440aad:{ /* jne 0x440a21 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440aadu,"\x0f\x85\x6e\xff\xff\xff",6),0)){
+if(full_patch_step(0x00440aadu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ab3u;
+if(cond(5))cpu.eip=0x00440a21u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a21u)goto L00440a21;
+goto L00440ab3;
+}
+L00440ab3:{ /* mov ecx, dword ptr [0x256c098] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ab3u,"\x8b\x0d\x98\xc0\x56\x02",6),0)){
+if(full_patch_step(0x00440ab3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ab9u;
+uint32_t ea=(uint32_t)(0x0256c098u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ab9;
+}
+L00440ab9:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ab9u,"\x51",1),0)){
+if(full_patch_step(0x00440ab9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440abau;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440aba;
+}
+L00440aba:{ /* call edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440abau,"\xff\xd7",2),0)){
+if(full_patch_step(0x00440abau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440abcu;
+uint32_t target=getreg(4,7);
+push32(0x00440abcu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440abc:{ /* mov eax, dword ptr [0xbc91a4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440abcu,"\xa1\xa4\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440abcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ac1u;
+uint32_t ea=(uint32_t)(0x00bc91a4u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ac1;
+}
+L00440ac1:{ /* cmp eax, esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ac1u,"\x3b\xc6",2),0)){
+if(full_patch_step(0x00440ac1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ac3u;
+uint32_t a=getreg(4,0),b=getreg(4,6);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ac3;
+}
+L00440ac3:{ /* jne 0x440a21 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ac3u,"\x0f\x85\x58\xff\xff\xff",6),0)){
+if(full_patch_step(0x00440ac3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ac9u;
+if(cond(5))cpu.eip=0x00440a21u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440a21u)goto L00440a21;
+goto L00440ac9;
+}
+L00440ac9:{ /* pop edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ac9u,"\x5f",1),0)){
+if(full_patch_step(0x00440ac9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440acau;
+uint32_t v=pop32();setreg(4,7,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440aca;
+}
+L00440aca:{ /* call 0x4392e0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440acau,"\xe8\x11\x88\xff\xff",5),0)){
+if(full_patch_step(0x00440acau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440acfu;
+uint32_t target=0x004392e0u;
+push32(0x00440acfu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440acf:{ /* call 0x43a490 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440acfu,"\xe8\xbc\x99\xff\xff",5),0)){
+if(full_patch_step(0x00440acfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ad4u;
+uint32_t target=0x0043a490u;
+push32(0x00440ad4u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440ad4:{ /* call 0x435bc0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ad4u,"\xe8\xe7\x50\xff\xff",5),0)){
+if(full_patch_step(0x00440ad4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ad9u;
+uint32_t target=0x00435bc0u;
+push32(0x00440ad9u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440ad9:{ /* mov eax, dword ptr [0xbc91d4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ad9u,"\xa1\xd4\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440ad9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440adeu;
+uint32_t ea=(uint32_t)(0x00bc91d4u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ade;
+}
+L00440ade:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440adeu,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440adeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ae0u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ae0;
+}
+L00440ae0:{ /* je 0x440ae7 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ae0u,"\x74\x05",2),0)){
+if(full_patch_step(0x00440ae0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ae2u;
+if(cond(4))cpu.eip=0x00440ae7u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440ae7u)goto L00440ae7;
+goto L00440ae2;
+}
+L00440ae2:{ /* call 0x434b00 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ae2u,"\xe8\x19\x40\xff\xff",5),0)){
+if(full_patch_step(0x00440ae2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ae7u;
+uint32_t target=0x00434b00u;
+push32(0x00440ae7u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440ae7:{ /* mov eax, dword ptr [0xbc91c0] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ae7u,"\xa1\xc0\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440ae7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440aecu;
+uint32_t ea=(uint32_t)(0x00bc91c0u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440aec;
+}
+L00440aec:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440aecu,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440aecu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440aeeu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440aee;
+}
+L00440aee:{ /* je 0x440af5 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440aeeu,"\x74\x05",2),0)){
+if(full_patch_step(0x00440aeeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440af0u;
+if(cond(4))cpu.eip=0x00440af5u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440af5u)goto L00440af5;
+goto L00440af0;
+}
+L00440af0:{ /* call 0x4363a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440af0u,"\xe8\xab\x58\xff\xff",5),0)){
+if(full_patch_step(0x00440af0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440af5u;
+uint32_t target=0x004363a0u;
+push32(0x00440af5u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440af5:{ /* mov eax, dword ptr [0xbc91c8] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440af5u,"\xa1\xc8\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440af5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440afau;
+uint32_t ea=(uint32_t)(0x00bc91c8u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440afa;
+}
+L00440afa:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440afau,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440afau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440afcu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440afc;
+}
+L00440afc:{ /* je 0x440b03 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440afcu,"\x74\x05",2),0)){
+if(full_patch_step(0x00440afcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440afeu;
+if(cond(4))cpu.eip=0x00440b03u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440b03u)goto L00440b03;
+goto L00440afe;
+}
+L00440afe:{ /* call 0x4358a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440afeu,"\xe8\x9d\x4d\xff\xff",5),0)){
+if(full_patch_step(0x00440afeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b03u;
+uint32_t target=0x004358a0u;
+push32(0x00440b03u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440b03:{ /* mov eax, dword ptr [0xbc91cc] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b03u,"\xa1\xcc\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440b03u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b08u;
+uint32_t ea=(uint32_t)(0x00bc91ccu);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b08;
+}
+L00440b08:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b08u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440b08u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b0au;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b0a;
+}
+L00440b0a:{ /* je 0x440b11 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b0au,"\x74\x05",2),0)){
+if(full_patch_step(0x00440b0au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b0cu;
+if(cond(4))cpu.eip=0x00440b11u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440b11u)goto L00440b11;
+goto L00440b0c;
+}
+L00440b0c:{ /* call 0x4350e0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b0cu,"\xe8\xcf\x45\xff\xff",5),0)){
+if(full_patch_step(0x00440b0cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b11u;
+uint32_t target=0x004350e0u;
+push32(0x00440b11u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440b11:{ /* mov eax, dword ptr [0xbc91d0] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b11u,"\xa1\xd0\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440b11u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b16u;
+uint32_t ea=(uint32_t)(0x00bc91d0u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b16;
+}
+L00440b16:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b16u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440b16u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b18u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b18;
+}
+L00440b18:{ /* je 0x440b1f */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b18u,"\x74\x05",2),0)){
+if(full_patch_step(0x00440b18u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b1au;
+if(cond(4))cpu.eip=0x00440b1fu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440b1fu)goto L00440b1f;
+goto L00440b1a;
+}
+L00440b1a:{ /* call 0x4343d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b1au,"\xe8\xb1\x38\xff\xff",5),0)){
+if(full_patch_step(0x00440b1au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b1fu;
+uint32_t target=0x004343d0u;
+push32(0x00440b1fu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440b1f:{ /* call 0x43eaa0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b1fu,"\xe8\x7c\xdf\xff\xff",5),0)){
+if(full_patch_step(0x00440b1fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b24u;
+uint32_t target=0x0043eaa0u;
+push32(0x00440b24u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440b24:{ /* mov eax, dword ptr [0xbc91c4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b24u,"\xa1\xc4\x91\xbc\x00",5),0)){
+if(full_patch_step(0x00440b24u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b29u;
+uint32_t ea=(uint32_t)(0x00bc91c4u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b29;
+}
+L00440b29:{ /* test eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b29u,"\x85\xc0",2),0)){
+if(full_patch_step(0x00440b29u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b2bu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(4,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b2b;
+}
+L00440b2b:{ /* je 0x440b32 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b2bu,"\x74\x05",2),0)){
+if(full_patch_step(0x00440b2bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b2du;
+if(cond(4))cpu.eip=0x00440b32u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440b32u)goto L00440b32;
+goto L00440b2d;
+}
+L00440b2d:{ /* call 0x4055e0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b2du,"\xe8\xae\x4a\xfc\xff",5),0)){
+if(full_patch_step(0x00440b2du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b32u;
+uint32_t target=0x004055e0u;
+push32(0x00440b32u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440b32:{ /* call 0x43f230 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b32u,"\xe8\xf9\xe6\xff\xff",5),0)){
+if(full_patch_step(0x00440b32u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b37u;
+uint32_t target=0x0043f230u;
+push32(0x00440b37u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440b37:{ /* call dword ptr [0x48628c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b37u,"\xff\x15\x8c\x62\x48\x00",6),0)){
+if(full_patch_step(0x00440b37u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b3du;
+uint32_t ea=(uint32_t)(0x0048628cu);
+uint32_t target=rdm(4,ea);
+push32(0x00440b3du);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440b3d:{ /* mov eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b3du,"\x8b\xc3",2),0)){
+if(full_patch_step(0x00440b3du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b3fu;
+setreg(4,0,getreg(4,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b3f;
+}
+L00440b3f:{ /* pop esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b3fu,"\x5e",1),0)){
+if(full_patch_step(0x00440b3fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b40u;
+uint32_t v=pop32();setreg(4,6,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b40;
+}
+L00440b40:{ /* pop ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b40u,"\x5b",1),0)){
+if(full_patch_step(0x00440b40u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b41u;
+uint32_t v=pop32();setreg(4,3,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b41;
+}
+L00440b41:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b41u,"\xc3",1),0)){
+if(full_patch_step(0x00440b41u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b42u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440b42:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b42u,"\x90",1),0)){
+if(full_patch_step(0x00440b42u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b43u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b43;
+}
+L00440b43:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b43u,"\x90",1),0)){
+if(full_patch_step(0x00440b43u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b44u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b44;
+}
+L00440b44:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b44u,"\x90",1),0)){
+if(full_patch_step(0x00440b44u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b45u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b45;
+}
+L00440b45:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b45u,"\x90",1),0)){
+if(full_patch_step(0x00440b45u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b46u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b46;
+}
+L00440b46:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b46u,"\x90",1),0)){
+if(full_patch_step(0x00440b46u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b47u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b47;
+}
+L00440b47:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b47u,"\x90",1),0)){
+if(full_patch_step(0x00440b47u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b48u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b48;
+}
+L00440b48:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b48u,"\x90",1),0)){
+if(full_patch_step(0x00440b48u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b49u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b49;
+}
+L00440b49:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b49u,"\x90",1),0)){
+if(full_patch_step(0x00440b49u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b4au;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b4a;
+}
+L00440b4a:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b4au,"\x90",1),0)){
+if(full_patch_step(0x00440b4au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b4bu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b4b;
+}
+L00440b4b:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b4bu,"\x90",1),0)){
+if(full_patch_step(0x00440b4bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b4cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b4c;
+}
+L00440b4c:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b4cu,"\x90",1),0)){
+if(full_patch_step(0x00440b4cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b4du;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b4d;
+}
+L00440b4d:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b4du,"\x90",1),0)){
+if(full_patch_step(0x00440b4du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b4eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b4e;
+}
+L00440b4e:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b4eu,"\x90",1),0)){
+if(full_patch_step(0x00440b4eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b4fu;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b4f;
+}
+L00440b4f:{ /* nop  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b4fu,"\x90",1),0)){
+if(full_patch_step(0x00440b4fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b50u;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b50;
+}
+L00440b50:{ /* mov eax, 0x2088 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b50u,"\xb8\x88\x20\x00\x00",5),0)){
+if(full_patch_step(0x00440b50u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b55u;
+setreg(4,0,0x00002088u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b55;
+}
+L00440b55:{ /* call 0x47c310 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b55u,"\xe8\xb6\xb7\x03\x00",5),0)){
+if(full_patch_step(0x00440b55u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b5au;
+uint32_t target=0x0047c310u;
+push32(0x00440b5au);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440b5a:{ /* mov eax, dword ptr [esp + 0x208c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b5au,"\x8b\x84\x24\x8c\x20\x00\x00",7),0)){
+if(full_patch_step(0x00440b5au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b61u;
+uint32_t ea=(uint32_t)(0x0000208cu+cpu.r[4]*1u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b61;
+}
+L00440b61:{ /* push ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b61u,"\x53",1),0)){
+if(full_patch_step(0x00440b61u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b62u;
+uint32_t v=getreg(4,3);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b62;
+}
+L00440b62:{ /* push ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b62u,"\x55",1),0)){
+if(full_patch_step(0x00440b62u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b63u;
+uint32_t v=getreg(4,5);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b63;
+}
+L00440b63:{ /* xor ebx, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b63u,"\x33\xdb",2),0)){
+if(full_patch_step(0x00440b63u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b65u;
+uint32_t a=getreg(4,3),b=getreg(4,3);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,3,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b65;
+}
+L00440b65:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b65u,"\x56",1),0)){
+if(full_patch_step(0x00440b65u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b66u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b66;
+}
+L00440b66:{ /* cmp eax, 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b66u,"\x83\xf8\x01",3),0)){
+if(full_patch_step(0x00440b66u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b69u;
+uint32_t a=getreg(4,0),b=0x00000001u;
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b69;
+}
+L00440b69:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b69u,"\x57",1),0)){
+if(full_patch_step(0x00440b69u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b6au;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b6a;
+}
+L00440b6a:{ /* jne 0x440bce */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b6au,"\x75\x62",2),0)){
+if(full_patch_step(0x00440b6au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b6cu;
+if(cond(5))cpu.eip=0x00440bceu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440bceu)goto L00440bce;
+goto L00440b6c;
+}
+L00440b6c:{ /* mov edi, dword ptr [esp + 0x20a0] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b6cu,"\x8b\xbc\x24\xa0\x20\x00\x00",7),0)){
+if(full_patch_step(0x00440b6cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b73u;
+uint32_t ea=(uint32_t)(0x000020a0u+cpu.r[4]*1u);
+setreg(4,7,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b73;
+}
+L00440b73:{ /* mov ebp, dword ptr [0x48625c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b73u,"\x8b\x2d\x5c\x62\x48\x00",6),0)){
+if(full_patch_step(0x00440b73u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b79u;
+uint32_t ea=(uint32_t)(0x0048625cu);
+setreg(4,5,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b79;
+}
+L00440b79:{ /* push 0x497a0c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b79u,"\x68\x0c\x7a\x49\x00",5),0)){
+if(full_patch_step(0x00440b79u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b7eu;
+uint32_t v=0x00497a0cu;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b7e;
+}
+L00440b7e:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b7eu,"\x57",1),0)){
+if(full_patch_step(0x00440b7eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b7fu;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b7f;
+}
+L00440b7f:{ /* lea eax, [esp + 0x9c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b7fu,"\x8d\x84\x24\x9c\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440b7fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b86u;
+uint32_t ea=(uint32_t)(0x0000009cu+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b86;
+}
+L00440b86:{ /* push 0x497a04 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b86u,"\x68\x04\x7a\x49\x00",5),0)){
+if(full_patch_step(0x00440b86u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b8bu;
+uint32_t v=0x00497a04u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b8b;
+}
+L00440b8b:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b8bu,"\x50",1),0)){
+if(full_patch_step(0x00440b8bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b8cu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b8c;
+}
+L00440b8c:{ /* call ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b8cu,"\xff\xd5",2),0)){
+if(full_patch_step(0x00440b8cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b8eu;
+uint32_t target=getreg(4,5);
+push32(0x00440b8eu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440b8e:{ /* lea ecx, [esp + 0xa4] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b8eu,"\x8d\x8c\x24\xa4\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440b8eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b95u;
+uint32_t ea=(uint32_t)(0x000000a4u+cpu.r[4]*1u);
+setreg(4,1,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b95;
+}
+L00440b95:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b95u,"\x51",1),0)){
+if(full_patch_step(0x00440b95u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b96u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b96;
+}
+L00440b96:{ /* call 0x426770 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b96u,"\xe8\xd5\x5b\xfe\xff",5),0)){
+if(full_patch_step(0x00440b96u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b9bu;
+uint32_t target=0x00426770u;
+push32(0x00440b9bu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440b9b:{ /* mov esi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b9bu,"\x8b\xf0",2),0)){
+if(full_patch_step(0x00440b9bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440b9du;
+setreg(4,6,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440b9d;
+}
+L00440b9d:{ /* add esp, 0x14 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440b9du,"\x83\xc4\x14",3),0)){
+if(full_patch_step(0x00440b9du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ba0u;
+uint32_t a=getreg(4,4),b=0x00000014u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ba0;
+}
+L00440ba0:{ /* cmp esi, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ba0u,"\x3b\xf3",2),0)){
+if(full_patch_step(0x00440ba0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ba2u;
+uint32_t a=getreg(4,6),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ba2;
+}
+L00440ba2:{ /* je 0x440bae */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ba2u,"\x74\x0a",2),0)){
+if(full_patch_step(0x00440ba2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ba4u;
+if(cond(4))cpu.eip=0x00440baeu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440baeu)goto L00440bae;
+goto L00440ba4;
+}
+L00440ba4:{ /* push 1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ba4u,"\x6a\x01",2),0)){
+if(full_patch_step(0x00440ba4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ba6u;
+uint32_t v=0x00000001u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ba6;
+}
+L00440ba6:{ /* call 0x466420 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ba6u,"\xe8\x75\x58\x02\x00",5),0)){
+if(full_patch_step(0x00440ba6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440babu;
+uint32_t target=0x00466420u;
+push32(0x00440babu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440bab:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440babu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440babu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440baeu;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bae;
+}
+L00440bae:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440baeu,"\x56",1),0)){
+if(full_patch_step(0x00440baeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bafu;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440baf;
+}
+L00440baf:{ /* call 0x426830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bafu,"\xe8\x7c\x5c\xfe\xff",5),0)){
+if(full_patch_step(0x00440bafu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bb4u;
+uint32_t target=0x00426830u;
+push32(0x00440bb4u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440bb4:{ /* push 0x4979f4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bb4u,"\x68\xf4\x79\x49\x00",5),0)){
+if(full_patch_step(0x00440bb4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bb9u;
+uint32_t v=0x004979f4u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bb9;
+}
+L00440bb9:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bb9u,"\x57",1),0)){
+if(full_patch_step(0x00440bb9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bbau;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bba;
+}
+L00440bba:{ /* lea edx, [esp + 0xa0] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bbau,"\x8d\x94\x24\xa0\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440bbau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bc1u;
+uint32_t ea=(uint32_t)(0x000000a0u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bc1;
+}
+L00440bc1:{ /* push 0x497a04 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bc1u,"\x68\x04\x7a\x49\x00",5),0)){
+if(full_patch_step(0x00440bc1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bc6u;
+uint32_t v=0x00497a04u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bc6;
+}
+L00440bc6:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bc6u,"\x52",1),0)){
+if(full_patch_step(0x00440bc6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bc7u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bc7;
+}
+L00440bc7:{ /* call ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bc7u,"\xff\xd5",2),0)){
+if(full_patch_step(0x00440bc7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bc9u;
+uint32_t target=getreg(4,5);
+push32(0x00440bc9u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440bc9:{ /* add esp, 0x14 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bc9u,"\x83\xc4\x14",3),0)){
+if(full_patch_step(0x00440bc9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bccu;
+uint32_t a=getreg(4,4),b=0x00000014u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bcc;
+}
+L00440bcc:{ /* jmp 0x440bf1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bccu,"\xeb\x23",2),0)){
+if(full_patch_step(0x00440bccu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bceu;
+uint32_t target=0x00440bf1u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bf1;
+}
+L00440bce:{ /* mov eax, dword ptr [esp + 0x20a0] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bceu,"\x8b\x84\x24\xa0\x20\x00\x00",7),0)){
+if(full_patch_step(0x00440bceu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bd5u;
+uint32_t ea=(uint32_t)(0x000020a0u+cpu.r[4]*1u);
+setreg(4,0,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bd5;
+}
+L00440bd5:{ /* push 0x4979e0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bd5u,"\x68\xe0\x79\x49\x00",5),0)){
+if(full_patch_step(0x00440bd5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bdau;
+uint32_t v=0x004979e0u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bda;
+}
+L00440bda:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bdau,"\x50",1),0)){
+if(full_patch_step(0x00440bdau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bdbu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bdb;
+}
+L00440bdb:{ /* lea ecx, [esp + 0x9c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bdbu,"\x8d\x8c\x24\x9c\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440bdbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440be2u;
+uint32_t ea=(uint32_t)(0x0000009cu+cpu.r[4]*1u);
+setreg(4,1,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440be2;
+}
+L00440be2:{ /* push 0x497a04 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440be2u,"\x68\x04\x7a\x49\x00",5),0)){
+if(full_patch_step(0x00440be2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440be7u;
+uint32_t v=0x00497a04u;push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440be7;
+}
+L00440be7:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440be7u,"\x51",1),0)){
+if(full_patch_step(0x00440be7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440be8u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440be8;
+}
+L00440be8:{ /* call dword ptr [0x48625c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440be8u,"\xff\x15\x5c\x62\x48\x00",6),0)){
+if(full_patch_step(0x00440be8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440beeu;
+uint32_t ea=(uint32_t)(0x0048625cu);
+uint32_t target=rdm(4,ea);
+push32(0x00440beeu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440bee:{ /* add esp, 0x10 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440beeu,"\x83\xc4\x10",3),0)){
+if(full_patch_step(0x00440beeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bf1u;
+uint32_t a=getreg(4,4),b=0x00000010u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bf1;
+}
+L00440bf1:{ /* lea edx, [esp + 0x94] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bf1u,"\x8d\x94\x24\x94\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440bf1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bf8u;
+uint32_t ea=(uint32_t)(0x00000094u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bf8;
+}
+L00440bf8:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bf8u,"\x52",1),0)){
+if(full_patch_step(0x00440bf8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bf9u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440bf9;
+}
+L00440bf9:{ /* call 0x426770 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bf9u,"\xe8\x72\x5b\xfe\xff",5),0)){
+if(full_patch_step(0x00440bf9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440bfeu;
+uint32_t target=0x00426770u;
+push32(0x00440bfeu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440bfe:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440bfeu,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440bfeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c00u;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c00;
+}
+L00440c00:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c00u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440c00u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c03u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c03;
+}
+L00440c03:{ /* cmp edi, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c03u,"\x3b\xfb",2),0)){
+if(full_patch_step(0x00440c03u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c05u;
+uint32_t a=getreg(4,7),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c05;
+}
+L00440c05:{ /* jne 0x440c14 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c05u,"\x75\x0d",2),0)){
+if(full_patch_step(0x00440c05u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c07u;
+if(cond(5))cpu.eip=0x00440c14u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440c14u)goto L00440c14;
+goto L00440c07;
+}
+L00440c07:{ /* pop edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c07u,"\x5f",1),0)){
+if(full_patch_step(0x00440c07u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c08u;
+uint32_t v=pop32();setreg(4,7,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c08;
+}
+L00440c08:{ /* pop esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c08u,"\x5e",1),0)){
+if(full_patch_step(0x00440c08u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c09u;
+uint32_t v=pop32();setreg(4,6,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c09;
+}
+L00440c09:{ /* pop ebp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c09u,"\x5d",1),0)){
+if(full_patch_step(0x00440c09u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c0au;
+uint32_t v=pop32();setreg(4,5,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c0a;
+}
+L00440c0a:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c0au,"\x33\xc0",2),0)){
+if(full_patch_step(0x00440c0au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c0cu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c0c;
+}
+L00440c0c:{ /* pop ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c0cu,"\x5b",1),0)){
+if(full_patch_step(0x00440c0cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c0du;
+uint32_t v=pop32();setreg(4,3,v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c0d;
+}
+L00440c0d:{ /* add esp, 0x2088 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c0du,"\x81\xc4\x88\x20\x00\x00",6),0)){
+if(full_patch_step(0x00440c0du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c13u;
+uint32_t a=getreg(4,4),b=0x00002088u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c13;
+}
+L00440c13:{ /* ret  */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c13u,"\xc3",1),0)){
+if(full_patch_step(0x00440c13u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c14u;
+cpu.eip=pop32();
+cpu.icount++;n++;if(cpu.halted)return n;
+if((cpu.eip&0xfffff000u)==0x00440000u)goto dispatch;return n;
+}
+L00440c14:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c14u,"\x57",1),0)){
+if(full_patch_step(0x00440c14u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c15u;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c15;
+}
+L00440c15:{ /* call 0x426860 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c15u,"\xe8\x46\x5c\xfe\xff",5),0)){
+if(full_patch_step(0x00440c15u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c1au;
+uint32_t target=0x00426860u;
+push32(0x00440c1au);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440c1a:{ /* mov esi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c1au,"\x8b\xf0",2),0)){
+if(full_patch_step(0x00440c1au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c1cu;
+setreg(4,6,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c1c;
+}
+L00440c1c:{ /* lea eax, [esp + 0x98] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c1cu,"\x8d\x84\x24\x98\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440c1cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c23u;
+uint32_t ea=(uint32_t)(0x00000098u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c23;
+}
+L00440c23:{ /* add esi, 0xa */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c23u,"\x83\xc6\x0a",3),0)){
+if(full_patch_step(0x00440c23u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c26u;
+uint32_t a=getreg(4,6),b=0x0000000au;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,6,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c26;
+}
+L00440c26:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c26u,"\x56",1),0)){
+if(full_patch_step(0x00440c26u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c27u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c27;
+}
+L00440c27:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c27u,"\x50",1),0)){
+if(full_patch_step(0x00440c27u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c28u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c28;
+}
+L00440c28:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c28u,"\x57",1),0)){
+if(full_patch_step(0x00440c28u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c29u;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c29;
+}
+L00440c29:{ /* call 0x4267d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c29u,"\xe8\xa2\x5b\xfe\xff",5),0)){
+if(full_patch_step(0x00440c29u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c2eu;
+uint32_t target=0x004267d0u;
+push32(0x00440c2eu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440c2e:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c2eu,"\x57",1),0)){
+if(full_patch_step(0x00440c2eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c2fu;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c2f;
+}
+L00440c2f:{ /* call 0x426830 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c2fu,"\xe8\xfc\x5b\xfe\xff",5),0)){
+if(full_patch_step(0x00440c2fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c34u;
+uint32_t target=0x00426830u;
+push32(0x00440c34u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440c34:{ /* mov byte ptr [esp + esi + 0xa8], bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c34u,"\x88\x9c\x34\xa8\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440c34u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c3bu;
+uint32_t ea=(uint32_t)(0x000000a8u+cpu.r[4]*1u+cpu.r[6]*1u);
+wrm(1,ea,getreg(1,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c3b;
+}
+L00440c3b:{ /* mov byte ptr [esp + esi + 0xa9], bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c3bu,"\x88\x9c\x34\xa9\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440c3bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c42u;
+uint32_t ea=(uint32_t)(0x000000a9u+cpu.r[4]*1u+cpu.r[6]*1u);
+wrm(1,ea,getreg(1,3));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c42;
+}
+L00440c42:{ /* mov al, byte ptr [esp + 0xa8] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c42u,"\x8a\x84\x24\xa8\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440c42u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c49u;
+uint32_t ea=(uint32_t)(0x000000a8u+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c49;
+}
+L00440c49:{ /* add esp, 0x14 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c49u,"\x83\xc4\x14",3),0)){
+if(full_patch_step(0x00440c49u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c4cu;
+uint32_t a=getreg(4,4),b=0x00000014u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c4c;
+}
+L00440c4c:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c4cu,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440c4cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c4eu;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c4e;
+}
+L00440c4e:{ /* lea edi, [esp + 0x94] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c4eu,"\x8d\xbc\x24\x94\x00\x00\x00",7),0)){
+if(full_patch_step(0x00440c4eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c55u;
+uint32_t ea=(uint32_t)(0x00000094u+cpu.r[4]*1u);
+setreg(4,7,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c55;
+}
+L00440c55:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c55u,"\x0f\x84\x05\x04\x00\x00",6),0)){
+if(full_patch_step(0x00440c55u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c5bu;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440c5b;
+}
+L00440c5b:{ /* lea ecx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c5bu,"\x8d\x4c\x24\x14",4),0)){
+if(full_patch_step(0x00440c5bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c5fu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,1,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c5f;
+}
+L00440c5f:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c5fu,"\x51",1),0)){
+if(full_patch_step(0x00440c5fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c60u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c60;
+}
+L00440c60:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c60u,"\x57",1),0)){
+if(full_patch_step(0x00440c60u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c61u;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c61;
+}
+L00440c61:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c61u,"\xe8\x2a\x96\x02\x00",5),0)){
+if(full_patch_step(0x00440c61u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c66u;
+uint32_t target=0x0046a290u;
+push32(0x00440c66u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440c66:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c66u,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440c66u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c68u;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c68;
+}
+L00440c68:{ /* mov al, byte ptr [esp + 0x1c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c68u,"\x8a\x44\x24\x1c",4),0)){
+if(full_patch_step(0x00440c68u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c6cu;
+uint32_t ea=(uint32_t)(0x0000001cu+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c6c;
+}
+L00440c6c:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c6cu,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440c6cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c6fu;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c6f;
+}
+L00440c6f:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c6fu,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440c6fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c71u;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c71;
+}
+L00440c71:{ /* mov dword ptr [esp + 0x10], edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c71u,"\x89\x7c\x24\x10",4),0)){
+if(full_patch_step(0x00440c71u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c75u;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+wrm(4,ea,getreg(4,7));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c75;
+}
+L00440c75:{ /* je 0x441058 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c75u,"\x0f\x84\xdd\x03\x00\x00",6),0)){
+if(full_patch_step(0x00440c75u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c7bu;
+if(cond(4))cpu.eip=0x00441058u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441058u)return n;
+goto L00440c7b;
+}
+L00440c7b:{ /* mov esi, 0x4979cc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c7bu,"\xbe\xcc\x79\x49\x00",5),0)){
+if(full_patch_step(0x00440c7bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c80u;
+setreg(4,6,0x004979ccu);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c80;
+}
+L00440c80:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c80u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440c80u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c84u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c84;
+}
+L00440c84:{ /* mov dl, byte ptr [eax] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c84u,"\x8a\x10",2),0)){
+if(full_patch_step(0x00440c84u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c86u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c86;
+}
+L00440c86:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c86u,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440c86u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c88u;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c88;
+}
+L00440c88:{ /* cmp dl, byte ptr [esi] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c88u,"\x3a\x16",2),0)){
+if(full_patch_step(0x00440c88u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c8au;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c8a;
+}
+L00440c8a:{ /* jne 0x440ca8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c8au,"\x75\x1c",2),0)){
+if(full_patch_step(0x00440c8au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c8cu;
+if(cond(5))cpu.eip=0x00440ca8u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440ca8u)goto L00440ca8;
+goto L00440c8c;
+}
+L00440c8c:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c8cu,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440c8cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c8eu;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c8e;
+}
+L00440c8e:{ /* je 0x440ca4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c8eu,"\x74\x14",2),0)){
+if(full_patch_step(0x00440c8eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c90u;
+if(cond(4))cpu.eip=0x00440ca4u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440ca4u)goto L00440ca4;
+goto L00440c90;
+}
+L00440c90:{ /* mov dl, byte ptr [eax + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c90u,"\x8a\x50\x01",3),0)){
+if(full_patch_step(0x00440c90u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c93u;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c93;
+}
+L00440c93:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c93u,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440c93u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c95u;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c95;
+}
+L00440c95:{ /* cmp dl, byte ptr [esi + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c95u,"\x3a\x56\x01",3),0)){
+if(full_patch_step(0x00440c95u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c98u;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c98;
+}
+L00440c98:{ /* jne 0x440ca8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c98u,"\x75\x0e",2),0)){
+if(full_patch_step(0x00440c98u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c9au;
+if(cond(5))cpu.eip=0x00440ca8u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440ca8u)goto L00440ca8;
+goto L00440c9a;
+}
+L00440c9a:{ /* add eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c9au,"\x83\xc0\x02",3),0)){
+if(full_patch_step(0x00440c9au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440c9du;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440c9d;
+}
+L00440c9d:{ /* add esi, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440c9du,"\x83\xc6\x02",3),0)){
+if(full_patch_step(0x00440c9du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ca0u;
+uint32_t a=getreg(4,6),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,6,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ca0;
+}
+L00440ca0:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ca0u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440ca0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ca2u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ca2;
+}
+L00440ca2:{ /* jne 0x440c84 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ca2u,"\x75\xe0",2),0)){
+if(full_patch_step(0x00440ca2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ca4u;
+if(cond(5))cpu.eip=0x00440c84u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440c84u)goto L00440c84;
+goto L00440ca4;
+}
+L00440ca4:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ca4u,"\x33\xc0",2),0)){
+if(full_patch_step(0x00440ca4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ca6u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ca6;
+}
+L00440ca6:{ /* jmp 0x440cad */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ca6u,"\xeb\x05",2),0)){
+if(full_patch_step(0x00440ca6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ca8u;
+uint32_t target=0x00440cadu;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cad;
+}
+L00440ca8:{ /* sbb eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ca8u,"\x1b\xc0",2),0)){
+if(full_patch_step(0x00440ca8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440caau;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440caa;
+}
+L00440caa:{ /* sbb eax, -1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440caau,"\x83\xd8\xff",3),0)){
+if(full_patch_step(0x00440caau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cadu;
+uint32_t a=getreg(4,0),b=0xffffffffu;
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cad;
+}
+L00440cad:{ /* cmp eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cadu,"\x3b\xc3",2),0)){
+if(full_patch_step(0x00440cadu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cafu;
+uint32_t a=getreg(4,0),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440caf;
+}
+L00440caf:{ /* jne 0x440d43 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cafu,"\x0f\x85\x8e\x00\x00\x00",6),0)){
+if(full_patch_step(0x00440cafu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cb5u;
+if(cond(5))cpu.eip=0x00440d43u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440d43u)goto L00440d43;
+goto L00440cb5;
+}
+L00440cb5:{ /* mov ecx, dword ptr [esp + 0x10] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cb5u,"\x8b\x4c\x24\x10",4),0)){
+if(full_patch_step(0x00440cb5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cb9u;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cb9;
+}
+L00440cb9:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cb9u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440cb9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cbdu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cbd;
+}
+L00440cbd:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cbdu,"\x50",1),0)){
+if(full_patch_step(0x00440cbdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cbeu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cbe;
+}
+L00440cbe:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cbeu,"\x51",1),0)){
+if(full_patch_step(0x00440cbeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cbfu;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cbf;
+}
+L00440cbf:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cbfu,"\xe8\xcc\x95\x02\x00",5),0)){
+if(full_patch_step(0x00440cbfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cc4u;
+uint32_t target=0x0046a290u;
+push32(0x00440cc4u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440cc4:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cc4u,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440cc4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cc6u;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cc6;
+}
+L00440cc6:{ /* mov al, byte ptr [esp + 0x1c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cc6u,"\x8a\x44\x24\x1c",4),0)){
+if(full_patch_step(0x00440cc6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ccau;
+uint32_t ea=(uint32_t)(0x0000001cu+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cca;
+}
+L00440cca:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ccau,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440ccau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ccdu;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ccd;
+}
+L00440ccd:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ccdu,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440ccdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ccfu;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ccf;
+}
+L00440ccf:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ccfu,"\x0f\x84\x8b\x03\x00\x00",6),0)){
+if(full_patch_step(0x00440ccfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cd5u;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440cd5;
+}
+L00440cd5:{ /* lea edx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cd5u,"\x8d\x54\x24\x14",4),0)){
+if(full_patch_step(0x00440cd5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cd9u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cd9;
+}
+L00440cd9:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cd9u,"\x52",1),0)){
+if(full_patch_step(0x00440cd9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cdau;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cda;
+}
+L00440cda:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cdau,"\xe8\x91\xc7\x03\x00",5),0)){
+if(full_patch_step(0x00440cdau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cdfu;
+uint32_t target=0x0047d470u;
+push32(0x00440cdfu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440cdf:{ /* mov esi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cdfu,"\x8b\xf0",2),0)){
+if(full_patch_step(0x00440cdfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ce1u;
+setreg(4,6,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ce1;
+}
+L00440ce1:{ /* lea eax, [esp + 0x18] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ce1u,"\x8d\x44\x24\x18",4),0)){
+if(full_patch_step(0x00440ce1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ce5u;
+uint32_t ea=(uint32_t)(0x00000018u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ce5;
+}
+L00440ce5:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ce5u,"\x50",1),0)){
+if(full_patch_step(0x00440ce5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ce6u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ce6;
+}
+L00440ce6:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ce6u,"\x57",1),0)){
+if(full_patch_step(0x00440ce6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ce7u;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ce7;
+}
+L00440ce7:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ce7u,"\xe8\xa4\x95\x02\x00",5),0)){
+if(full_patch_step(0x00440ce7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cecu;
+uint32_t target=0x0046a290u;
+push32(0x00440cecu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440cec:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cecu,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440cecu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ceeu;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cee;
+}
+L00440cee:{ /* mov al, byte ptr [esp + 0x20] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ceeu,"\x8a\x44\x24\x20",4),0)){
+if(full_patch_step(0x00440ceeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cf2u;
+uint32_t ea=(uint32_t)(0x00000020u+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cf2;
+}
+L00440cf2:{ /* add esp, 0xc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cf2u,"\x83\xc4\x0c",3),0)){
+if(full_patch_step(0x00440cf2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cf5u;
+uint32_t a=getreg(4,4),b=0x0000000cu;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cf5;
+}
+L00440cf5:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cf5u,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440cf5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cf7u;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440cf7;
+}
+L00440cf7:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cf7u,"\x0f\x84\x63\x03\x00\x00",6),0)){
+if(full_patch_step(0x00440cf7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440cfdu;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440cfd;
+}
+L00440cfd:{ /* lea ecx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440cfdu,"\x8d\x4c\x24\x14",4),0)){
+if(full_patch_step(0x00440cfdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d01u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,1,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d01;
+}
+L00440d01:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d01u,"\x51",1),0)){
+if(full_patch_step(0x00440d01u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d02u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d02;
+}
+L00440d02:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d02u,"\xe8\x69\xc7\x03\x00",5),0)){
+if(full_patch_step(0x00440d02u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d07u;
+uint32_t target=0x0047d470u;
+push32(0x00440d07u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440d07:{ /* lea edx, [esp + 0x18] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d07u,"\x8d\x54\x24\x18",4),0)){
+if(full_patch_step(0x00440d07u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d0bu;
+uint32_t ea=(uint32_t)(0x00000018u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d0b;
+}
+L00440d0b:{ /* mov dword ptr [esi*4 + 0x497568], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d0bu,"\x89\x04\xb5\x68\x75\x49\x00",7),0)){
+if(full_patch_step(0x00440d0bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d12u;
+uint32_t ea=(uint32_t)(0x00497568u+cpu.r[6]*4u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d12;
+}
+L00440d12:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d12u,"\x52",1),0)){
+if(full_patch_step(0x00440d12u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d13u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d13;
+}
+L00440d13:{ /* push edi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d13u,"\x57",1),0)){
+if(full_patch_step(0x00440d13u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d14u;
+uint32_t v=getreg(4,7);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d14;
+}
+L00440d14:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d14u,"\xe8\x77\x95\x02\x00",5),0)){
+if(full_patch_step(0x00440d14u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d19u;
+uint32_t target=0x0046a290u;
+push32(0x00440d19u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440d19:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d19u,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440d19u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d1bu;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d1b;
+}
+L00440d1b:{ /* mov al, byte ptr [esp + 0x20] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d1bu,"\x8a\x44\x24\x20",4),0)){
+if(full_patch_step(0x00440d1bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d1fu;
+uint32_t ea=(uint32_t)(0x00000020u+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d1f;
+}
+L00440d1f:{ /* add esp, 0xc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d1fu,"\x83\xc4\x0c",3),0)){
+if(full_patch_step(0x00440d1fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d22u;
+uint32_t a=getreg(4,4),b=0x0000000cu;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d22;
+}
+L00440d22:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d22u,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440d22u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d24u;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d24;
+}
+L00440d24:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d24u,"\x0f\x84\x36\x03\x00\x00",6),0)){
+if(full_patch_step(0x00440d24u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d2au;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440d2a;
+}
+L00440d2a:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d2au,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440d2au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d2eu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d2e;
+}
+L00440d2e:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d2eu,"\x50",1),0)){
+if(full_patch_step(0x00440d2eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d2fu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d2f;
+}
+L00440d2f:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d2fu,"\xe8\x3c\xc7\x03\x00",5),0)){
+if(full_patch_step(0x00440d2fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d34u;
+uint32_t target=0x0047d470u;
+push32(0x00440d34u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440d34:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d34u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440d34u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d37u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d37;
+}
+L00440d37:{ /* mov dword ptr [esi*4 + 0xbc8cb0], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d37u,"\x89\x04\xb5\xb0\x8c\xbc\x00",7),0)){
+if(full_patch_step(0x00440d37u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d3eu;
+uint32_t ea=(uint32_t)(0x00bc8cb0u+cpu.r[6]*4u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d3e;
+}
+L00440d3e:{ /* jmp 0x441058 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d3eu,"\xe9\x15\x03\x00\x00",5),0)){
+if(full_patch_step(0x00440d3eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d43u;
+uint32_t target=0x00441058u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440d43:{ /* mov esi, 0x4979c0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d43u,"\xbe\xc0\x79\x49\x00",5),0)){
+if(full_patch_step(0x00440d43u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d48u;
+setreg(4,6,0x004979c0u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d48;
+}
+L00440d48:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d48u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440d48u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d4cu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d4c;
+}
+L00440d4c:{ /* mov dl, byte ptr [eax] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d4cu,"\x8a\x10",2),0)){
+if(full_patch_step(0x00440d4cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d4eu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d4e;
+}
+L00440d4e:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d4eu,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440d4eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d50u;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d50;
+}
+L00440d50:{ /* cmp dl, byte ptr [esi] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d50u,"\x3a\x16",2),0)){
+if(full_patch_step(0x00440d50u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d52u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d52;
+}
+L00440d52:{ /* jne 0x440d70 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d52u,"\x75\x1c",2),0)){
+if(full_patch_step(0x00440d52u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d54u;
+if(cond(5))cpu.eip=0x00440d70u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440d70u)goto L00440d70;
+goto L00440d54;
+}
+L00440d54:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d54u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440d54u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d56u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d56;
+}
+L00440d56:{ /* je 0x440d6c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d56u,"\x74\x14",2),0)){
+if(full_patch_step(0x00440d56u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d58u;
+if(cond(4))cpu.eip=0x00440d6cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440d6cu)goto L00440d6c;
+goto L00440d58;
+}
+L00440d58:{ /* mov dl, byte ptr [eax + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d58u,"\x8a\x50\x01",3),0)){
+if(full_patch_step(0x00440d58u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d5bu;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d5b;
+}
+L00440d5b:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d5bu,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440d5bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d5du;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d5d;
+}
+L00440d5d:{ /* cmp dl, byte ptr [esi + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d5du,"\x3a\x56\x01",3),0)){
+if(full_patch_step(0x00440d5du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d60u;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d60;
+}
+L00440d60:{ /* jne 0x440d70 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d60u,"\x75\x0e",2),0)){
+if(full_patch_step(0x00440d60u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d62u;
+if(cond(5))cpu.eip=0x00440d70u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440d70u)goto L00440d70;
+goto L00440d62;
+}
+L00440d62:{ /* add eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d62u,"\x83\xc0\x02",3),0)){
+if(full_patch_step(0x00440d62u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d65u;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d65;
+}
+L00440d65:{ /* add esi, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d65u,"\x83\xc6\x02",3),0)){
+if(full_patch_step(0x00440d65u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d68u;
+uint32_t a=getreg(4,6),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,6,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d68;
+}
+L00440d68:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d68u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440d68u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d6au;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d6a;
+}
+L00440d6a:{ /* jne 0x440d4c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d6au,"\x75\xe0",2),0)){
+if(full_patch_step(0x00440d6au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d6cu;
+if(cond(5))cpu.eip=0x00440d4cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440d4cu)goto L00440d4c;
+goto L00440d6c;
+}
+L00440d6c:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d6cu,"\x33\xc0",2),0)){
+if(full_patch_step(0x00440d6cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d6eu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d6e;
+}
+L00440d6e:{ /* jmp 0x440d75 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d6eu,"\xeb\x05",2),0)){
+if(full_patch_step(0x00440d6eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d70u;
+uint32_t target=0x00440d75u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d75;
+}
+L00440d70:{ /* sbb eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d70u,"\x1b\xc0",2),0)){
+if(full_patch_step(0x00440d70u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d72u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d72;
+}
+L00440d72:{ /* sbb eax, -1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d72u,"\x83\xd8\xff",3),0)){
+if(full_patch_step(0x00440d72u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d75u;
+uint32_t a=getreg(4,0),b=0xffffffffu;
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d75;
+}
+L00440d75:{ /* cmp eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d75u,"\x3b\xc3",2),0)){
+if(full_patch_step(0x00440d75u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d77u;
+uint32_t a=getreg(4,0),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d77;
+}
+L00440d77:{ /* jne 0x440ddb */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d77u,"\x75\x62",2),0)){
+if(full_patch_step(0x00440d77u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d79u;
+if(cond(5))cpu.eip=0x00440ddbu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440ddbu)goto L00440ddb;
+goto L00440d79;
+}
+L00440d79:{ /* mov ecx, dword ptr [esp + 0x10] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d79u,"\x8b\x4c\x24\x10",4),0)){
+if(full_patch_step(0x00440d79u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d7du;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d7d;
+}
+L00440d7d:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d7du,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440d7du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d81u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d81;
+}
+L00440d81:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d81u,"\x50",1),0)){
+if(full_patch_step(0x00440d81u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d82u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d82;
+}
+L00440d82:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d82u,"\x51",1),0)){
+if(full_patch_step(0x00440d82u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d83u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d83;
+}
+L00440d83:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d83u,"\xe8\x08\x95\x02\x00",5),0)){
+if(full_patch_step(0x00440d83u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d88u;
+uint32_t target=0x0046a290u;
+push32(0x00440d88u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440d88:{ /* mov esi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d88u,"\x8b\xf0",2),0)){
+if(full_patch_step(0x00440d88u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d8au;
+setreg(4,6,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d8a;
+}
+L00440d8a:{ /* mov al, byte ptr [esp + 0x1c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d8au,"\x8a\x44\x24\x1c",4),0)){
+if(full_patch_step(0x00440d8au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d8eu;
+uint32_t ea=(uint32_t)(0x0000001cu+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d8e;
+}
+L00440d8b:{ /* inc esp */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d8bu,"\x44",1),0)){
+if(full_patch_step(0x00440d8bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d8cu;
+setreg(4,4,incdec(0,getreg(4,4),4));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d8c;
+}
+L00440d8c:{ /* and al, 0x1c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d8cu,"\x24\x1c",2),0)){
+if(full_patch_step(0x00440d8cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d8eu;
+uint32_t a=getreg(1,0),b=0x0000001cu;
+uint32_t r=ALU(4,a,b,1);
+setreg(1,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d8e;
+}
+L00440d8e:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d8eu,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440d8eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d91u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d91;
+}
+L00440d91:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d91u,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440d91u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d93u;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d93;
+}
+L00440d93:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d93u,"\x0f\x84\xc7\x02\x00\x00",6),0)){
+if(full_patch_step(0x00440d93u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d99u;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440d99;
+}
+L00440d99:{ /* lea edx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d99u,"\x8d\x54\x24\x14",4),0)){
+if(full_patch_step(0x00440d99u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d9du;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d9d;
+}
+L00440d9d:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d9du,"\x52",1),0)){
+if(full_patch_step(0x00440d9du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440d9eu;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440d9e;
+}
+L00440d9e:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440d9eu,"\xe8\xcd\xc6\x03\x00",5),0)){
+if(full_patch_step(0x00440d9eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440da3u;
+uint32_t target=0x0047d470u;
+push32(0x00440da3u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440da3:{ /* mov dword ptr [0x49756c], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440da3u,"\xa3\x6c\x75\x49\x00",5),0)){
+if(full_patch_step(0x00440da3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440da8u;
+uint32_t ea=(uint32_t)(0x0049756cu);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440da8;
+}
+L00440da8:{ /* lea eax, [esp + 0x18] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440da8u,"\x8d\x44\x24\x18",4),0)){
+if(full_patch_step(0x00440da8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dacu;
+uint32_t ea=(uint32_t)(0x00000018u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dac;
+}
+L00440dac:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dacu,"\x50",1),0)){
+if(full_patch_step(0x00440dacu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dadu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dad;
+}
+L00440dad:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dadu,"\x56",1),0)){
+if(full_patch_step(0x00440dadu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440daeu;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dae;
+}
+L00440dae:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440daeu,"\xe8\xdd\x94\x02\x00",5),0)){
+if(full_patch_step(0x00440daeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440db3u;
+uint32_t target=0x0046a290u;
+push32(0x00440db3u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440db3:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440db3u,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440db3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440db5u;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440db5;
+}
+L00440db5:{ /* mov al, byte ptr [esp + 0x20] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440db5u,"\x8a\x44\x24\x20",4),0)){
+if(full_patch_step(0x00440db5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440db9u;
+uint32_t ea=(uint32_t)(0x00000020u+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440db9;
+}
+L00440db9:{ /* add esp, 0xc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440db9u,"\x83\xc4\x0c",3),0)){
+if(full_patch_step(0x00440db9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dbcu;
+uint32_t a=getreg(4,4),b=0x0000000cu;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dbc;
+}
+L00440dbc:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dbcu,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440dbcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dbeu;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dbe;
+}
+L00440dbe:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dbeu,"\x0f\x84\x9c\x02\x00\x00",6),0)){
+if(full_patch_step(0x00440dbeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dc4u;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440dc4;
+}
+L00440dc4:{ /* lea ecx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dc4u,"\x8d\x4c\x24\x14",4),0)){
+if(full_patch_step(0x00440dc4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dc8u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,1,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dc8;
+}
+L00440dc8:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dc8u,"\x51",1),0)){
+if(full_patch_step(0x00440dc8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dc9u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dc9;
+}
+L00440dc9:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dc9u,"\xe8\xa2\xc6\x03\x00",5),0)){
+if(full_patch_step(0x00440dc9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dceu;
+uint32_t target=0x0047d470u;
+push32(0x00440dceu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440dce:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dceu,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440dceu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dd1u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dd1;
+}
+L00440dd1:{ /* mov dword ptr [0xbc8cb4], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dd1u,"\xa3\xb4\x8c\xbc\x00",5),0)){
+if(full_patch_step(0x00440dd1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dd6u;
+uint32_t ea=(uint32_t)(0x00bc8cb4u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dd6;
+}
+L00440dd6:{ /* jmp 0x441058 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dd6u,"\xe9\x7d\x02\x00\x00",5),0)){
+if(full_patch_step(0x00440dd6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ddbu;
+uint32_t target=0x00441058u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440ddb:{ /* mov esi, 0x4979b4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ddbu,"\xbe\xb4\x79\x49\x00",5),0)){
+if(full_patch_step(0x00440ddbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440de0u;
+setreg(4,6,0x004979b4u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440de0;
+}
+L00440de0:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440de0u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440de0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440de4u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440de4;
+}
+L00440de4:{ /* mov dl, byte ptr [eax] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440de4u,"\x8a\x10",2),0)){
+if(full_patch_step(0x00440de4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440de6u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440de6;
+}
+L00440de6:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440de6u,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440de6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440de8u;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440de8;
+}
+L00440de8:{ /* cmp dl, byte ptr [esi] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440de8u,"\x3a\x16",2),0)){
+if(full_patch_step(0x00440de8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440deau;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dea;
+}
+L00440dea:{ /* jne 0x440e08 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440deau,"\x75\x1c",2),0)){
+if(full_patch_step(0x00440deau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440decu;
+if(cond(5))cpu.eip=0x00440e08u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440e08u)goto L00440e08;
+goto L00440dec;
+}
+L00440dec:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440decu,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440decu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440deeu;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dee;
+}
+L00440dee:{ /* je 0x440e04 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440deeu,"\x74\x14",2),0)){
+if(full_patch_step(0x00440deeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440df0u;
+if(cond(4))cpu.eip=0x00440e04u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440e04u)goto L00440e04;
+goto L00440df0;
+}
+L00440df0:{ /* mov dl, byte ptr [eax + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440df0u,"\x8a\x50\x01",3),0)){
+if(full_patch_step(0x00440df0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440df3u;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440df3;
+}
+L00440df3:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440df3u,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440df3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440df5u;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440df5;
+}
+L00440df5:{ /* cmp dl, byte ptr [esi + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440df5u,"\x3a\x56\x01",3),0)){
+if(full_patch_step(0x00440df5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440df8u;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440df8;
+}
+L00440df8:{ /* jne 0x440e08 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440df8u,"\x75\x0e",2),0)){
+if(full_patch_step(0x00440df8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dfau;
+if(cond(5))cpu.eip=0x00440e08u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440e08u)goto L00440e08;
+goto L00440dfa;
+}
+L00440dfa:{ /* add eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dfau,"\x83\xc0\x02",3),0)){
+if(full_patch_step(0x00440dfau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440dfdu;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440dfd;
+}
+L00440dfd:{ /* add esi, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440dfdu,"\x83\xc6\x02",3),0)){
+if(full_patch_step(0x00440dfdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e00u;
+uint32_t a=getreg(4,6),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,6,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e00;
+}
+L00440e00:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e00u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440e00u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e02u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e02;
+}
+L00440e02:{ /* jne 0x440de4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e02u,"\x75\xe0",2),0)){
+if(full_patch_step(0x00440e02u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e04u;
+if(cond(5))cpu.eip=0x00440de4u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440de4u)goto L00440de4;
+goto L00440e04;
+}
+L00440e04:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e04u,"\x33\xc0",2),0)){
+if(full_patch_step(0x00440e04u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e06u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e06;
+}
+L00440e06:{ /* jmp 0x440e0d */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e06u,"\xeb\x05",2),0)){
+if(full_patch_step(0x00440e06u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e08u;
+uint32_t target=0x00440e0du;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e0d;
+}
+L00440e08:{ /* sbb eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e08u,"\x1b\xc0",2),0)){
+if(full_patch_step(0x00440e08u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e0au;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e0a;
+}
+L00440e0a:{ /* sbb eax, -1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e0au,"\x83\xd8\xff",3),0)){
+if(full_patch_step(0x00440e0au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e0du;
+uint32_t a=getreg(4,0),b=0xffffffffu;
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e0d;
+}
+L00440e0d:{ /* cmp eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e0du,"\x3b\xc3",2),0)){
+if(full_patch_step(0x00440e0du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e0fu;
+uint32_t a=getreg(4,0),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e0f;
+}
+L00440e0f:{ /* jne 0x440e73 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e0fu,"\x75\x62",2),0)){
+if(full_patch_step(0x00440e0fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e11u;
+if(cond(5))cpu.eip=0x00440e73u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440e73u)goto L00440e73;
+goto L00440e11;
+}
+L00440e11:{ /* mov ecx, dword ptr [esp + 0x10] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e11u,"\x8b\x4c\x24\x10",4),0)){
+if(full_patch_step(0x00440e11u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e15u;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e15;
+}
+L00440e15:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e15u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440e15u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e19u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e19;
+}
+L00440e19:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e19u,"\x50",1),0)){
+if(full_patch_step(0x00440e19u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e1au;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e1a;
+}
+L00440e1a:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e1au,"\x51",1),0)){
+if(full_patch_step(0x00440e1au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e1bu;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e1b;
+}
+L00440e1b:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e1bu,"\xe8\x70\x94\x02\x00",5),0)){
+if(full_patch_step(0x00440e1bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e20u;
+uint32_t target=0x0046a290u;
+push32(0x00440e20u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440e20:{ /* mov esi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e20u,"\x8b\xf0",2),0)){
+if(full_patch_step(0x00440e20u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e22u;
+setreg(4,6,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e22;
+}
+L00440e22:{ /* mov al, byte ptr [esp + 0x1c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e22u,"\x8a\x44\x24\x1c",4),0)){
+if(full_patch_step(0x00440e22u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e26u;
+uint32_t ea=(uint32_t)(0x0000001cu+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e26;
+}
+L00440e26:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e26u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440e26u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e29u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e29;
+}
+L00440e29:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e29u,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440e29u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e2bu;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e2b;
+}
+L00440e2b:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e2bu,"\x0f\x84\x2f\x02\x00\x00",6),0)){
+if(full_patch_step(0x00440e2bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e31u;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440e31;
+}
+L00440e31:{ /* lea edx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e31u,"\x8d\x54\x24\x14",4),0)){
+if(full_patch_step(0x00440e31u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e35u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e35;
+}
+L00440e35:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e35u,"\x52",1),0)){
+if(full_patch_step(0x00440e35u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e36u;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e36;
+}
+L00440e36:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e36u,"\xe8\x35\xc6\x03\x00",5),0)){
+if(full_patch_step(0x00440e36u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e3bu;
+uint32_t target=0x0047d470u;
+push32(0x00440e3bu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440e3b:{ /* mov dword ptr [0x497570], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e3bu,"\xa3\x70\x75\x49\x00",5),0)){
+if(full_patch_step(0x00440e3bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e40u;
+uint32_t ea=(uint32_t)(0x00497570u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e40;
+}
+L00440e40:{ /* lea eax, [esp + 0x18] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e40u,"\x8d\x44\x24\x18",4),0)){
+if(full_patch_step(0x00440e40u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e44u;
+uint32_t ea=(uint32_t)(0x00000018u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e44;
+}
+L00440e44:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e44u,"\x50",1),0)){
+if(full_patch_step(0x00440e44u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e45u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e45;
+}
+L00440e45:{ /* push esi */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e45u,"\x56",1),0)){
+if(full_patch_step(0x00440e45u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e46u;
+uint32_t v=getreg(4,6);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e46;
+}
+L00440e46:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e46u,"\xe8\x45\x94\x02\x00",5),0)){
+if(full_patch_step(0x00440e46u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e4bu;
+uint32_t target=0x0046a290u;
+push32(0x00440e4bu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440e4b:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e4bu,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440e4bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e4du;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e4d;
+}
+L00440e4d:{ /* mov al, byte ptr [esp + 0x20] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e4du,"\x8a\x44\x24\x20",4),0)){
+if(full_patch_step(0x00440e4du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e51u;
+uint32_t ea=(uint32_t)(0x00000020u+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e51;
+}
+L00440e51:{ /* add esp, 0xc */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e51u,"\x83\xc4\x0c",3),0)){
+if(full_patch_step(0x00440e51u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e54u;
+uint32_t a=getreg(4,4),b=0x0000000cu;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e54;
+}
+L00440e54:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e54u,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440e54u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e56u;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e56;
+}
+L00440e56:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e56u,"\x0f\x84\x04\x02\x00\x00",6),0)){
+if(full_patch_step(0x00440e56u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e5cu;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440e5c;
+}
+L00440e5c:{ /* lea ecx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e5cu,"\x8d\x4c\x24\x14",4),0)){
+if(full_patch_step(0x00440e5cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e60u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,1,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e60;
+}
+L00440e60:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e60u,"\x51",1),0)){
+if(full_patch_step(0x00440e60u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e61u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e61;
+}
+L00440e61:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e61u,"\xe8\x0a\xc6\x03\x00",5),0)){
+if(full_patch_step(0x00440e61u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e66u;
+uint32_t target=0x0047d470u;
+push32(0x00440e66u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440e66:{ /* add esp, 4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e66u,"\x83\xc4\x04",3),0)){
+if(full_patch_step(0x00440e66u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e69u;
+uint32_t a=getreg(4,4),b=0x00000004u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e69;
+}
+L00440e69:{ /* mov dword ptr [0xbc8cb8], eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e69u,"\xa3\xb8\x8c\xbc\x00",5),0)){
+if(full_patch_step(0x00440e69u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e6eu;
+uint32_t ea=(uint32_t)(0x00bc8cb8u);
+wrm(4,ea,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e6e;
+}
+L00440e6e:{ /* jmp 0x441058 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e6eu,"\xe9\xe5\x01\x00\x00",5),0)){
+if(full_patch_step(0x00440e6eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e73u;
+uint32_t target=0x00441058u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440e73:{ /* mov esi, 0x4979a4 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e73u,"\xbe\xa4\x79\x49\x00",5),0)){
+if(full_patch_step(0x00440e73u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e78u;
+setreg(4,6,0x004979a4u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e78;
+}
+L00440e78:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e78u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440e78u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e7cu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e7c;
+}
+L00440e7c:{ /* mov dl, byte ptr [eax] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e7cu,"\x8a\x10",2),0)){
+if(full_patch_step(0x00440e7cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e7eu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e7e;
+}
+L00440e7e:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e7eu,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440e7eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e80u;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e80;
+}
+L00440e80:{ /* cmp dl, byte ptr [esi] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e80u,"\x3a\x16",2),0)){
+if(full_patch_step(0x00440e80u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e82u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e82;
+}
+L00440e82:{ /* jne 0x440ea0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e82u,"\x75\x1c",2),0)){
+if(full_patch_step(0x00440e82u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e84u;
+if(cond(5))cpu.eip=0x00440ea0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440ea0u)goto L00440ea0;
+goto L00440e84;
+}
+L00440e84:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e84u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440e84u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e86u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e86;
+}
+L00440e86:{ /* je 0x440e9c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e86u,"\x74\x14",2),0)){
+if(full_patch_step(0x00440e86u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e88u;
+if(cond(4))cpu.eip=0x00440e9cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440e9cu)goto L00440e9c;
+goto L00440e88;
+}
+L00440e88:{ /* mov dl, byte ptr [eax + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e88u,"\x8a\x50\x01",3),0)){
+if(full_patch_step(0x00440e88u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e8bu;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e8b;
+}
+L00440e8b:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e8bu,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440e8bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e8du;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e8d;
+}
+L00440e8d:{ /* cmp dl, byte ptr [esi + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e8du,"\x3a\x56\x01",3),0)){
+if(full_patch_step(0x00440e8du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e90u;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e90;
+}
+L00440e90:{ /* jne 0x440ea0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e90u,"\x75\x0e",2),0)){
+if(full_patch_step(0x00440e90u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e92u;
+if(cond(5))cpu.eip=0x00440ea0u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440ea0u)goto L00440ea0;
+goto L00440e92;
+}
+L00440e92:{ /* add eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e92u,"\x83\xc0\x02",3),0)){
+if(full_patch_step(0x00440e92u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e95u;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e95;
+}
+L00440e95:{ /* add esi, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e95u,"\x83\xc6\x02",3),0)){
+if(full_patch_step(0x00440e95u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e98u;
+uint32_t a=getreg(4,6),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,6,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e98;
+}
+L00440e98:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e98u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440e98u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e9au;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e9a;
+}
+L00440e9a:{ /* jne 0x440e7c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e9au,"\x75\xe0",2),0)){
+if(full_patch_step(0x00440e9au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e9cu;
+if(cond(5))cpu.eip=0x00440e7cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440e7cu)goto L00440e7c;
+goto L00440e9c;
+}
+L00440e9c:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e9cu,"\x33\xc0",2),0)){
+if(full_patch_step(0x00440e9cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440e9eu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440e9e;
+}
+L00440e9e:{ /* jmp 0x440ea5 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440e9eu,"\xeb\x05",2),0)){
+if(full_patch_step(0x00440e9eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ea0u;
+uint32_t target=0x00440ea5u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ea5;
+}
+L00440ea0:{ /* sbb eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ea0u,"\x1b\xc0",2),0)){
+if(full_patch_step(0x00440ea0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ea2u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ea2;
+}
+L00440ea2:{ /* sbb eax, -1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ea2u,"\x83\xd8\xff",3),0)){
+if(full_patch_step(0x00440ea2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ea5u;
+uint32_t a=getreg(4,0),b=0xffffffffu;
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ea5;
+}
+L00440ea5:{ /* cmp eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ea5u,"\x3b\xc3",2),0)){
+if(full_patch_step(0x00440ea5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ea7u;
+uint32_t a=getreg(4,0),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ea7;
+}
+L00440ea7:{ /* jne 0x440ee1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ea7u,"\x75\x38",2),0)){
+if(full_patch_step(0x00440ea7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ea9u;
+if(cond(5))cpu.eip=0x00440ee1u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440ee1u)goto L00440ee1;
+goto L00440ea9;
+}
+L00440ea9:{ /* mov ecx, dword ptr [esp + 0x10] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ea9u,"\x8b\x4c\x24\x10",4),0)){
+if(full_patch_step(0x00440ea9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440eadu;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ead;
+}
+L00440ead:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440eadu,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440eadu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440eb1u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440eb1;
+}
+L00440eb1:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440eb1u,"\x50",1),0)){
+if(full_patch_step(0x00440eb1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440eb2u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440eb2;
+}
+L00440eb2:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440eb2u,"\x51",1),0)){
+if(full_patch_step(0x00440eb2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440eb3u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440eb3;
+}
+L00440eb3:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440eb3u,"\xe8\xd8\x93\x02\x00",5),0)){
+if(full_patch_step(0x00440eb3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440eb8u;
+uint32_t target=0x0046a290u;
+push32(0x00440eb8u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440eb8:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440eb8u,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440eb8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ebau;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440eba;
+}
+L00440eba:{ /* mov al, byte ptr [esp + 0x1c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ebau,"\x8a\x44\x24\x1c",4),0)){
+if(full_patch_step(0x00440ebau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ebeu;
+uint32_t ea=(uint32_t)(0x0000001cu+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ebe;
+}
+L00440ebe:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ebeu,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440ebeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ec1u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ec1;
+}
+L00440ec1:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ec1u,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440ec1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ec3u;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ec3;
+}
+L00440ec3:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ec3u,"\x0f\x84\x97\x01\x00\x00",6),0)){
+if(full_patch_step(0x00440ec3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ec9u;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440ec9;
+}
+L00440ec9:{ /* lea edx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ec9u,"\x8d\x54\x24\x14",4),0)){
+if(full_patch_step(0x00440ec9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ecdu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ecd;
+}
+L00440ecd:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ecdu,"\x52",1),0)){
+if(full_patch_step(0x00440ecdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440eceu;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ece;
+}
+L00440ece:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440eceu,"\xe8\x9d\xc5\x03\x00",5),0)){
+if(full_patch_step(0x00440eceu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ed3u;
+uint32_t target=0x0047d470u;
+push32(0x00440ed3u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440ed3:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ed3u,"\x50",1),0)){
+if(full_patch_step(0x00440ed3u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ed4u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ed4;
+}
+L00440ed4:{ /* call 0x4373d0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ed4u,"\xe8\xf7\x64\xff\xff",5),0)){
+if(full_patch_step(0x00440ed4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ed9u;
+uint32_t target=0x004373d0u;
+push32(0x00440ed9u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440ed9:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ed9u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440ed9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440edcu;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440edc;
+}
+L00440edc:{ /* jmp 0x441058 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440edcu,"\xe9\x77\x01\x00\x00",5),0)){
+if(full_patch_step(0x00440edcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ee1u;
+uint32_t target=0x00441058u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440ee1:{ /* mov esi, 0x497994 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ee1u,"\xbe\x94\x79\x49\x00",5),0)){
+if(full_patch_step(0x00440ee1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ee6u;
+setreg(4,6,0x00497994u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ee6;
+}
+L00440ee6:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ee6u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440ee6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440eeau;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440eea;
+}
+L00440eea:{ /* mov dl, byte ptr [eax] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440eeau,"\x8a\x10",2),0)){
+if(full_patch_step(0x00440eeau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440eecu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440eec;
+}
+L00440eec:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440eecu,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440eecu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440eeeu;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440eee;
+}
+L00440eee:{ /* cmp dl, byte ptr [esi] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440eeeu,"\x3a\x16",2),0)){
+if(full_patch_step(0x00440eeeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ef0u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ef0;
+}
+L00440ef0:{ /* jne 0x440f0e */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ef0u,"\x75\x1c",2),0)){
+if(full_patch_step(0x00440ef0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ef2u;
+if(cond(5))cpu.eip=0x00440f0eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440f0eu)goto L00440f0e;
+goto L00440ef2;
+}
+L00440ef2:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ef2u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440ef2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ef4u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ef4;
+}
+L00440ef4:{ /* je 0x440f0a */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ef4u,"\x74\x14",2),0)){
+if(full_patch_step(0x00440ef4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ef6u;
+if(cond(4))cpu.eip=0x00440f0au;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440f0au)goto L00440f0a;
+goto L00440ef6;
+}
+L00440ef6:{ /* mov dl, byte ptr [eax + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ef6u,"\x8a\x50\x01",3),0)){
+if(full_patch_step(0x00440ef6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ef9u;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ef9;
+}
+L00440ef9:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ef9u,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440ef9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440efbu;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440efb;
+}
+L00440efb:{ /* cmp dl, byte ptr [esi + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440efbu,"\x3a\x56\x01",3),0)){
+if(full_patch_step(0x00440efbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440efeu;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440efe;
+}
+L00440efe:{ /* jne 0x440f0e */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440efeu,"\x75\x0e",2),0)){
+if(full_patch_step(0x00440efeu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f00u;
+if(cond(5))cpu.eip=0x00440f0eu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440f0eu)goto L00440f0e;
+goto L00440f00;
+}
+L00440f00:{ /* add eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f00u,"\x83\xc0\x02",3),0)){
+if(full_patch_step(0x00440f00u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f03u;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f03;
+}
+L00440f03:{ /* add esi, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f03u,"\x83\xc6\x02",3),0)){
+if(full_patch_step(0x00440f03u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f06u;
+uint32_t a=getreg(4,6),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,6,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f06;
+}
+L00440f06:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f06u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440f06u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f08u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f08;
+}
+L00440f08:{ /* jne 0x440eea */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f08u,"\x75\xe0",2),0)){
+if(full_patch_step(0x00440f08u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f0au;
+if(cond(5))cpu.eip=0x00440eeau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440eeau)goto L00440eea;
+goto L00440f0a;
+}
+L00440f0a:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f0au,"\x33\xc0",2),0)){
+if(full_patch_step(0x00440f0au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f0cu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f0c;
+}
+L00440f0c:{ /* jmp 0x440f13 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f0cu,"\xeb\x05",2),0)){
+if(full_patch_step(0x00440f0cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f0eu;
+uint32_t target=0x00440f13u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f13;
+}
+L00440f0e:{ /* sbb eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f0eu,"\x1b\xc0",2),0)){
+if(full_patch_step(0x00440f0eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f10u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f10;
+}
+L00440f10:{ /* sbb eax, -1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f10u,"\x83\xd8\xff",3),0)){
+if(full_patch_step(0x00440f10u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f13u;
+uint32_t a=getreg(4,0),b=0xffffffffu;
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f13;
+}
+L00440f13:{ /* cmp eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f13u,"\x3b\xc3",2),0)){
+if(full_patch_step(0x00440f13u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f15u;
+uint32_t a=getreg(4,0),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f15;
+}
+L00440f15:{ /* jne 0x440f4f */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f15u,"\x75\x38",2),0)){
+if(full_patch_step(0x00440f15u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f17u;
+if(cond(5))cpu.eip=0x00440f4fu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440f4fu)goto L00440f4f;
+goto L00440f17;
+}
+L00440f17:{ /* mov ecx, dword ptr [esp + 0x10] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f17u,"\x8b\x4c\x24\x10",4),0)){
+if(full_patch_step(0x00440f17u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f1bu;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f1b;
+}
+L00440f1b:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f1bu,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440f1bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f1fu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f1f;
+}
+L00440f1f:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f1fu,"\x50",1),0)){
+if(full_patch_step(0x00440f1fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f20u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f20;
+}
+L00440f20:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f20u,"\x51",1),0)){
+if(full_patch_step(0x00440f20u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f21u;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f21;
+}
+L00440f21:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f21u,"\xe8\x6a\x93\x02\x00",5),0)){
+if(full_patch_step(0x00440f21u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f26u;
+uint32_t target=0x0046a290u;
+push32(0x00440f26u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440f26:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f26u,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440f26u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f28u;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f28;
+}
+L00440f28:{ /* mov al, byte ptr [esp + 0x1c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f28u,"\x8a\x44\x24\x1c",4),0)){
+if(full_patch_step(0x00440f28u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f2cu;
+uint32_t ea=(uint32_t)(0x0000001cu+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f2c;
+}
+L00440f2c:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f2cu,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440f2cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f2fu;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f2f;
+}
+L00440f2f:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f2fu,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440f2fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f31u;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f31;
+}
+L00440f31:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f31u,"\x0f\x84\x29\x01\x00\x00",6),0)){
+if(full_patch_step(0x00440f31u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f37u;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440f37;
+}
+L00440f37:{ /* lea edx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f37u,"\x8d\x54\x24\x14",4),0)){
+if(full_patch_step(0x00440f37u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f3bu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f3b;
+}
+L00440f3b:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f3bu,"\x52",1),0)){
+if(full_patch_step(0x00440f3bu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f3cu;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f3c;
+}
+L00440f3c:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f3cu,"\xe8\x2f\xc5\x03\x00",5),0)){
+if(full_patch_step(0x00440f3cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f41u;
+uint32_t target=0x0047d470u;
+push32(0x00440f41u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440f41:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f41u,"\x50",1),0)){
+if(full_patch_step(0x00440f41u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f42u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f42;
+}
+L00440f42:{ /* call 0x4373a0 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f42u,"\xe8\x59\x64\xff\xff",5),0)){
+if(full_patch_step(0x00440f42u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f47u;
+uint32_t target=0x004373a0u;
+push32(0x00440f47u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440f47:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f47u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440f47u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f4au;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f4a;
+}
+L00440f4a:{ /* jmp 0x441058 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f4au,"\xe9\x09\x01\x00\x00",5),0)){
+if(full_patch_step(0x00440f4au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f4fu;
+uint32_t target=0x00441058u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440f4f:{ /* mov esi, 0x497980 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f4fu,"\xbe\x80\x79\x49\x00",5),0)){
+if(full_patch_step(0x00440f4fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f54u;
+setreg(4,6,0x00497980u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f54;
+}
+L00440f54:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f54u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440f54u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f58u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f58;
+}
+L00440f58:{ /* mov dl, byte ptr [eax] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f58u,"\x8a\x10",2),0)){
+if(full_patch_step(0x00440f58u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f5au;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f5a;
+}
+L00440f5a:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f5au,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440f5au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f5cu;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f5c;
+}
+L00440f5c:{ /* cmp dl, byte ptr [esi] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f5cu,"\x3a\x16",2),0)){
+if(full_patch_step(0x00440f5cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f5eu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f5e;
+}
+L00440f5e:{ /* jne 0x440f7c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f5eu,"\x75\x1c",2),0)){
+if(full_patch_step(0x00440f5eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f60u;
+if(cond(5))cpu.eip=0x00440f7cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440f7cu)goto L00440f7c;
+goto L00440f60;
+}
+L00440f60:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f60u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440f60u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f62u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f62;
+}
+L00440f62:{ /* je 0x440f78 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f62u,"\x74\x14",2),0)){
+if(full_patch_step(0x00440f62u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f64u;
+if(cond(4))cpu.eip=0x00440f78u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440f78u)goto L00440f78;
+goto L00440f64;
+}
+L00440f64:{ /* mov dl, byte ptr [eax + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f64u,"\x8a\x50\x01",3),0)){
+if(full_patch_step(0x00440f64u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f67u;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f67;
+}
+L00440f67:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f67u,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440f67u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f69u;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f69;
+}
+L00440f69:{ /* cmp dl, byte ptr [esi + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f69u,"\x3a\x56\x01",3),0)){
+if(full_patch_step(0x00440f69u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f6cu;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f6c;
+}
+L00440f6c:{ /* jne 0x440f7c */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f6cu,"\x75\x0e",2),0)){
+if(full_patch_step(0x00440f6cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f6eu;
+if(cond(5))cpu.eip=0x00440f7cu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440f7cu)goto L00440f7c;
+goto L00440f6e;
+}
+L00440f6e:{ /* add eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f6eu,"\x83\xc0\x02",3),0)){
+if(full_patch_step(0x00440f6eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f71u;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f71;
+}
+L00440f71:{ /* add esi, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f71u,"\x83\xc6\x02",3),0)){
+if(full_patch_step(0x00440f71u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f74u;
+uint32_t a=getreg(4,6),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,6,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f74;
+}
+L00440f74:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f74u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440f74u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f76u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f76;
+}
+L00440f76:{ /* jne 0x440f58 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f76u,"\x75\xe0",2),0)){
+if(full_patch_step(0x00440f76u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f78u;
+if(cond(5))cpu.eip=0x00440f58u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440f58u)goto L00440f58;
+goto L00440f78;
+}
+L00440f78:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f78u,"\x33\xc0",2),0)){
+if(full_patch_step(0x00440f78u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f7au;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f7a;
+}
+L00440f7a:{ /* jmp 0x440f81 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f7au,"\xeb\x05",2),0)){
+if(full_patch_step(0x00440f7au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f7cu;
+uint32_t target=0x00440f81u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f81;
+}
+L00440f7c:{ /* sbb eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f7cu,"\x1b\xc0",2),0)){
+if(full_patch_step(0x00440f7cu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f7eu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f7e;
+}
+L00440f7e:{ /* sbb eax, -1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f7eu,"\x83\xd8\xff",3),0)){
+if(full_patch_step(0x00440f7eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f81u;
+uint32_t a=getreg(4,0),b=0xffffffffu;
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f81;
+}
+L00440f81:{ /* cmp eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f81u,"\x3b\xc3",2),0)){
+if(full_patch_step(0x00440f81u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f83u;
+uint32_t a=getreg(4,0),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f83;
+}
+L00440f83:{ /* jne 0x440fbd */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f83u,"\x75\x38",2),0)){
+if(full_patch_step(0x00440f83u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f85u;
+if(cond(5))cpu.eip=0x00440fbdu;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440fbdu)goto L00440fbd;
+goto L00440f85;
+}
+L00440f85:{ /* mov ecx, dword ptr [esp + 0x10] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f85u,"\x8b\x4c\x24\x10",4),0)){
+if(full_patch_step(0x00440f85u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f89u;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f89;
+}
+L00440f89:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f89u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440f89u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f8du;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f8d;
+}
+L00440f8d:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f8du,"\x50",1),0)){
+if(full_patch_step(0x00440f8du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f8eu;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f8e;
+}
+L00440f8e:{ /* push ecx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f8eu,"\x51",1),0)){
+if(full_patch_step(0x00440f8eu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f8fu;
+uint32_t v=getreg(4,1);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f8f;
+}
+L00440f8f:{ /* call 0x46a290 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f8fu,"\xe8\xfc\x92\x02\x00",5),0)){
+if(full_patch_step(0x00440f8fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f94u;
+uint32_t target=0x0046a290u;
+push32(0x00440f94u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440f94:{ /* mov edi, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f94u,"\x8b\xf8",2),0)){
+if(full_patch_step(0x00440f94u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f96u;
+setreg(4,7,getreg(4,0));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f96;
+}
+L00440f96:{ /* mov al, byte ptr [esp + 0x1c] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f96u,"\x8a\x44\x24\x1c",4),0)){
+if(full_patch_step(0x00440f96u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f9au;
+uint32_t ea=(uint32_t)(0x0000001cu+cpu.r[4]*1u);
+setreg(1,0,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f9a;
+}
+L00440f9a:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f9au,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440f9au)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f9du;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f9d;
+}
+L00440f9d:{ /* cmp al, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f9du,"\x3a\xc3",2),0)){
+if(full_patch_step(0x00440f9du)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440f9fu;
+uint32_t a=getreg(1,0),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440f9f;
+}
+L00440f9f:{ /* je 0x441060 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440f9fu,"\x0f\x84\xbb\x00\x00\x00",6),0)){
+if(full_patch_step(0x00440f9fu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fa5u;
+if(cond(4))cpu.eip=0x00441060u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00441060u)return n;
+goto L00440fa5;
+}
+L00440fa5:{ /* lea edx, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fa5u,"\x8d\x54\x24\x14",4),0)){
+if(full_patch_step(0x00440fa5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fa9u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,2,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fa9;
+}
+L00440fa9:{ /* push edx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fa9u,"\x52",1),0)){
+if(full_patch_step(0x00440fa9u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440faau;
+uint32_t v=getreg(4,2);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440faa;
+}
+L00440faa:{ /* call 0x47d470 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440faau,"\xe8\xc1\xc4\x03\x00",5),0)){
+if(full_patch_step(0x00440faau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fafu;
+uint32_t target=0x0047d470u;
+push32(0x00440fafu);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440faf:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fafu,"\x50",1),0)){
+if(full_patch_step(0x00440fafu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fb0u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fb0;
+}
+L00440fb0:{ /* call 0x40f940 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fb0u,"\xe8\x8b\xe9\xfc\xff",5),0)){
+if(full_patch_step(0x00440fb0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fb5u;
+uint32_t target=0x0040f940u;
+push32(0x00440fb5u);
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440fb5:{ /* add esp, 8 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fb5u,"\x83\xc4\x08",3),0)){
+if(full_patch_step(0x00440fb5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fb8u;
+uint32_t a=getreg(4,4),b=0x00000008u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,4,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fb8;
+}
+L00440fb8:{ /* jmp 0x441058 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fb8u,"\xe9\x9b\x00\x00\x00",5),0)){
+if(full_patch_step(0x00440fb8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fbdu;
+uint32_t target=0x00441058u;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+L00440fbd:{ /* mov esi, 0x497970 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fbdu,"\xbe\x70\x79\x49\x00",5),0)){
+if(full_patch_step(0x00440fbdu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fc2u;
+setreg(4,6,0x00497970u);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fc2;
+}
+L00440fc2:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fc2u,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440fc2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fc6u;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fc6;
+}
+L00440fc6:{ /* mov dl, byte ptr [eax] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fc6u,"\x8a\x10",2),0)){
+if(full_patch_step(0x00440fc6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fc8u;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fc8;
+}
+L00440fc8:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fc8u,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440fc8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fcau;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fca;
+}
+L00440fca:{ /* cmp dl, byte ptr [esi] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fcau,"\x3a\x16",2),0)){
+if(full_patch_step(0x00440fcau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fccu;
+uint32_t ea=(uint32_t)(0x00000000u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fcc;
+}
+L00440fcc:{ /* jne 0x440fea */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fccu,"\x75\x1c",2),0)){
+if(full_patch_step(0x00440fccu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fceu;
+if(cond(5))cpu.eip=0x00440feau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440feau)goto L00440fea;
+goto L00440fce;
+}
+L00440fce:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fceu,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440fceu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fd0u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fd0;
+}
+L00440fd0:{ /* je 0x440fe6 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fd0u,"\x74\x14",2),0)){
+if(full_patch_step(0x00440fd0u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fd2u;
+if(cond(4))cpu.eip=0x00440fe6u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440fe6u)goto L00440fe6;
+goto L00440fd2;
+}
+L00440fd2:{ /* mov dl, byte ptr [eax + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fd2u,"\x8a\x50\x01",3),0)){
+if(full_patch_step(0x00440fd2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fd5u;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[0]*1u);
+setreg(1,2,rdm(1,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fd5;
+}
+L00440fd5:{ /* mov cl, dl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fd5u,"\x8a\xca",2),0)){
+if(full_patch_step(0x00440fd5u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fd7u;
+setreg(1,1,getreg(1,2));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fd7;
+}
+L00440fd7:{ /* cmp dl, byte ptr [esi + 1] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fd7u,"\x3a\x56\x01",3),0)){
+if(full_patch_step(0x00440fd7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fdau;
+uint32_t ea=(uint32_t)(0x00000001u+cpu.r[6]*1u);
+uint32_t a=getreg(1,2),b=rdm(1,ea);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fda;
+}
+L00440fda:{ /* jne 0x440fea */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fdau,"\x75\x0e",2),0)){
+if(full_patch_step(0x00440fdau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fdcu;
+if(cond(5))cpu.eip=0x00440feau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440feau)goto L00440fea;
+goto L00440fdc;
+}
+L00440fdc:{ /* add eax, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fdcu,"\x83\xc0\x02",3),0)){
+if(full_patch_step(0x00440fdcu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fdfu;
+uint32_t a=getreg(4,0),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fdf;
+}
+L00440fdf:{ /* add esi, 2 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fdfu,"\x83\xc6\x02",3),0)){
+if(full_patch_step(0x00440fdfu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fe2u;
+uint32_t a=getreg(4,6),b=0x00000002u;
+uint32_t r=ALU(0,a,b,4);
+setreg(4,6,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fe2;
+}
+L00440fe2:{ /* cmp cl, bl */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fe2u,"\x3a\xcb",2),0)){
+if(full_patch_step(0x00440fe2u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fe4u;
+uint32_t a=getreg(1,1),b=getreg(1,3);
+uint32_t r=ALU(7,a,b,1);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fe4;
+}
+L00440fe4:{ /* jne 0x440fc6 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fe4u,"\x75\xe0",2),0)){
+if(full_patch_step(0x00440fe4u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fe6u;
+if(cond(5))cpu.eip=0x00440fc6u;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x00440fc6u)goto L00440fc6;
+goto L00440fe6;
+}
+L00440fe6:{ /* xor eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fe6u,"\x33\xc0",2),0)){
+if(full_patch_step(0x00440fe6u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fe8u;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(6,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fe8;
+}
+L00440fe8:{ /* jmp 0x440fef */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fe8u,"\xeb\x05",2),0)){
+if(full_patch_step(0x00440fe8u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440feau;
+uint32_t target=0x00440fefu;
+cpu.eip=target;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fef;
+}
+L00440fea:{ /* sbb eax, eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440feau,"\x1b\xc0",2),0)){
+if(full_patch_step(0x00440feau)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fecu;
+uint32_t a=getreg(4,0),b=getreg(4,0);
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fec;
+}
+L00440fec:{ /* sbb eax, -1 */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fecu,"\x83\xd8\xff",3),0)){
+if(full_patch_step(0x00440fecu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fefu;
+uint32_t a=getreg(4,0),b=0xffffffffu;
+uint32_t r=ALU(3,a,b,4);
+setreg(4,0,r);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fef;
+}
+L00440fef:{ /* cmp eax, ebx */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fefu,"\x3b\xc3",2),0)){
+if(full_patch_step(0x00440fefu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ff1u;
+uint32_t a=getreg(4,0),b=getreg(4,3);
+uint32_t r=ALU(7,a,b,4);
+(void)r;
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ff1;
+}
+L00440ff1:{ /* jne 0x4410aa */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ff1u,"\x0f\x85\xb3\x00\x00\x00",6),0)){
+if(full_patch_step(0x00440ff1u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ff7u;
+if(cond(5))cpu.eip=0x004410aau;
+cpu.icount++;n++;if(cpu.halted)return n;
+if(cpu.eip==0x004410aau)return n;
+goto L00440ff7;
+}
+L00440ff7:{ /* mov ecx, dword ptr [esp + 0x10] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ff7u,"\x8b\x4c\x24\x10",4),0)){
+if(full_patch_step(0x00440ff7u)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440ffbu;
+uint32_t ea=(uint32_t)(0x00000010u+cpu.r[4]*1u);
+setreg(4,1,rdm(4,ea));
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440ffb;
+}
+L00440ffb:{ /* lea eax, [esp + 0x14] */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440ffbu,"\x8d\x44\x24\x14",4),0)){
+if(full_patch_step(0x00440ffbu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00440fffu;
+uint32_t ea=(uint32_t)(0x00000014u+cpu.r[4]*1u);
+setreg(4,0,ea);
+cpu.icount++;n++;if(cpu.halted)return n;
+goto L00440fff;
+}
+L00440fff:{ /* push eax */
+if(n==budget||cpu.eip==stop)return n;
+if(__builtin_expect(full_dirty_pages[63]&&__builtin_memcmp(gmem+0x00440fffu,"\x50",1),0)){
+if(full_patch_step(0x00440fffu)){cpu.icount++;return n+1;}return n;}
+cpu.eip=0x00441000u;
+uint32_t v=getreg(4,0);push32(v);
+cpu.icount++;n++;if(cpu.halted)return n;
+return n;
+}
+}

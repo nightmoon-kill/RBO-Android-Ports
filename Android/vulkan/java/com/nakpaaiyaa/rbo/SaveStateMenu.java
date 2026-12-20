@@ -305,3 +305,4 @@ final class SaveStateMenu {
     private static native int result();
     private static native long savedAt(String file);
 }
+

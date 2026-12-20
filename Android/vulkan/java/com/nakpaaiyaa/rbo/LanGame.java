@@ -171,3 +171,4 @@ public final class LanGame {
     private static native int startNative(String root,String log,boolean widescreen,boolean lan);
     private static native void keyNative(int scan,boolean down);
 }
+

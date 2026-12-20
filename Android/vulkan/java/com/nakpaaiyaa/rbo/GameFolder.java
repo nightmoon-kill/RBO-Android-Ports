@@ -160,3 +160,4 @@ public final class GameFolder {
                 : "Some saves could not be copied. The original saves were kept."), Toast.LENGTH_LONG).show();
     }
 }
+

@@ -12,6 +12,8 @@
 #include "asset_io.h"
 #include "asset_cache.h"
 #include "skill_runtime.h"
+#include "aot_runtime.h"
+#include "full_runtime.h"
 #include "lan_game.h"
 
 void vulkan_d3d_register(void);
@@ -52,6 +54,21 @@ JNIEXPORT void JNICALL Java_com_nakpaaiyaa_rbo_RendererSettings_configurePerform
     fprintf(stderr,"[Performance] asset_cache=%d draw_batching=%d skill_native=%d\n",!!enabled,!!enabled,!!enabled);
 }
 
+JNIEXPORT void JNICALL Java_com_nakpaaiyaa_rbo_RendererSettings_configureAotNative(
+        JNIEnv *env,jclass cls,jboolean enabled) {
+    (void)env;(void)cls;
+    full_enable(0);
+    aot_runtime_enable(enabled);
+    fprintf(stderr,"[AOT] configured=%d\n",!!enabled);
+}
+
+JNIEXPORT void JNICALL Java_com_nakpaaiyaa_rbo_RendererSettings_configureRecompilerNative(
+        JNIEnv *env,jclass cls,jint mode) {
+    (void)env;(void)cls;
+    aot_runtime_enable(mode==1);full_enable(mode==2);
+    fprintf(stderr,"[Recompiler] mode=%s\n",mode==2?"Full AOT":mode==1?"Hybrid AOT":"Off");
+}
+
 JNIEXPORT jint JNICALL JNI_OnLoad(JavaVM *vm, void *reserved) {
     void *library = dlopen("librbo_android.so", RTLD_NOLOAD | RTLD_NOW);
     if (!library) return JNI_ERR;
@@ -73,6 +90,12 @@ JNIEXPORT jint JNICALL JNI_OnLoad(JavaVM *vm, void *reserved) {
         !original.state_flush || !original.report || !original.surface_access ||
         !original.surface_release || !original.audio_tick || !original.register_hle ||
         !original.hooks_resync || !original.init_hle || !original.install_hooks) return JNI_ERR;
+    void *core=dlopen("librbo_core044.so",RTLD_NOLOAD|RTLD_NOW);
+    void (*run_cpu)(uint32_t)=core?dlsym(core,"cpu_run"):NULL;
+    void (*state_cpu)(StateIO*)=core?dlsym(core,"cpu_state"):NULL;
+    int (*profile_cpu)(char*,int)=core?dlsym(core,"cpu_prof_report"):NULL;
+    if(!run_cpu||!state_cpu||!profile_cpu||run_cpu==cpu_run)return JNI_ERR;
+    full_bind(run_cpu,state_cpu,profile_cpu);
     return load(vm, reserved);
 }
 
@@ -102,11 +125,14 @@ __attribute__((visibility("default"))) void hle_init(void) {
     original.init_hle();
     connect_asset_handlers();
     skill_runtime_bind();
+    aot_runtime_bind();
 }
 
 __attribute__((visibility("default"))) void rbo_install_hooks(void) {
     original.install_hooks();
     skill_runtime_install();
+    aot_runtime_install();
+    full_prepare();
 }
 
 __attribute__((visibility("default"))) int hle_register(const char *dll,const char *name,int nargs,hle_fn fn) {
@@ -119,6 +145,8 @@ __attribute__((visibility("default"))) void rbo_hooks_resync(void) {
     asset_io_reset();
     original.hooks_resync();
     skill_runtime_install();
+    aot_runtime_install();
+    full_prepare();
 }
 
 /* The emulator also ticks audio in 2D menus before any 3D actor is created.
@@ -126,6 +154,12 @@ __attribute__((visibility("default"))) void rbo_hooks_resync(void) {
 __attribute__((visibility("default"))) void ds_tick(void) {
     lan_game_tick();
     companion_capture();
+    static int last_aot_report;
+    if(g_frames-last_aot_report>=120){
+        char stats[512];aot_runtime_report(stats,sizeof stats);fprintf(stderr,"%s",stats);
+        full_report(stats,sizeof stats);fprintf(stderr,"%s",stats);
+        last_aot_report=g_frames;
+    }
     original.audio_tick();
 }
 

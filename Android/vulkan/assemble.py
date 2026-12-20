@@ -307,12 +307,12 @@ def patch_manifest(data):
                 name, = unpack_from("<I", manifest, attr + 4)
                 if name < len(resource_ids) and resource_ids[name] == 0x0101021B:
                     assert unpack_from("<I", manifest, attr + 16) == (17,)
-                    pack_into("<I", manifest, attr + 16, 38)
+                    pack_into("<I", manifest, attr + 16, 40)
                     updated += 1
         offset += size
     assert offset == len(manifest) and updated == 1
     import runpy
-    return runpy.run_path(str(root / "lan_manifest.py"))["add_permissions"](manifest, "1.0.1")
+    return runpy.run_path(str(root / "lan_manifest.py"))["add_permissions"](manifest, "2.0.1")
 
 
 def extract_libraries():
@@ -360,3 +360,4 @@ if __name__ == "__main__":
         package()
     else:
         raise SystemExit("Usage: assemble.py extract|smali|apk")
+

@@ -44,7 +44,7 @@ public final class LauncherMenus {
             String name = activity.getPackageManager().getPackageInfo(activity.getPackageName(), 0).versionName;
             version.setText("Version " + name);
         } catch (PackageManager.NameNotFoundException ignored) {
-            version.setText("Version 1.0.1");
+            version.setText("Version 2.0.1");
         }
         root.addView(version, root.indexOfChild(play));
 
@@ -230,3 +230,4 @@ public final class LauncherMenus {
         to.addView(view, index);
     }
 }
+

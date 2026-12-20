@@ -338,6 +338,17 @@ static void fpu(uint8_t op,uint32_t eip0){
             case 1: { double x=ST(1),y=ST(0); fpop(); ST(0)=x*log2(y); return; }
             case 2: ST(0)=tan(ST(0)); fpush(1.0); cpu.fsw_cc&=~(1<<10); return;
             case 3: { double x=ST(0),y=ST(1); fpop(); ST(0)=atan2(y,x); return; }
+            case 5: { /* FPREM1: nearest-even remainder, with bounded partial reduction. */
+                double a=ST(0),b=ST(1);int quotient=0;
+                if(isfinite(a)&&isfinite(b)&&a!=0&&b!=0&&ilogb(a)-ilogb(b)>=64){
+                    int distance=ilogb(a)-ilogb(b);ST(0)=fmod(a,ldexp(b,distance-32));cpu.fsw_cc|=1<<10;
+                }else{
+                    ST(0)=remquo(a,b,&quotient);
+                    cpu.fsw_cc&=~((1<<8)|(1<<9)|(1<<10)|(1<<14));
+                    uint32_t magnitude=quotient<0?0u-(uint32_t)quotient:(uint32_t)quotient;
+                    cpu.fsw_cc|=((magnitude>>2)&1)<<8|(magnitude&1)<<9|((magnitude>>1)&1)<<14;
+                }
+                return; }
             case 6: cpu.top=(cpu.top-1)&7; return;
             case 7: cpu.top=(cpu.top+1)&7; return;
             }
@@ -414,7 +425,7 @@ static void op0f(uint32_t eip0){
         modrm(); uint32_t cnt = (op&1)? cpu.r[ECX] : f8(); cnt&=31;
         uint32_t d=get_rm(sz), s=getreg(sz,reg_); int bits=sz*8; if(!cnt) return;
         uint64_t res;
-        if(op<0xA8){ res=(((uint64_t)d<<bits)|s)<<cnt; cpu.CF=(res>>(2*bits))&1; res=(res>>bits)&szmask(sz); }
+        if(op<0xA8){ uint64_t pair=((uint64_t)d<<bits)|s; cpu.CF=(pair>>(2*bits-cnt))&1; res=((pair<<cnt)>>bits)&szmask(sz); }
         else { res=(((uint64_t)s<<bits)|d)>>cnt; cpu.CF=(((uint64_t)((uint64_t)s<<bits|d))>>(cnt-1))&1; res&=szmask(sz); }
         cpu.OF=((d^(uint32_t)res)&szsign(sz))!=0; setszp((uint32_t)res,sz); set_rm(sz,(uint32_t)res); return; }
     case 0xBC: { modrm(); uint32_t v=get_rm(sz); if(!v){cpu.ZF=1;return;} cpu.ZF=0; int i=0; while(!((v>>i)&1))i++; setreg(sz,reg_,i); return; }
